@@ -93,7 +93,7 @@ insulated,Insulated,Insulated,Insulated,ally,3,False,-,Decrease SkillType.Lightn
 invigorated,Invigorated,Invigorated,Invigorated,ally,0,False,-,Restore some HP and MP when gaining a free turn.,-,-,-,name,-
 jaggededge,JaggedEdge,Jagged Edge,Jagged Edge,party,1,False,-,Critical hits dealt by allies gain an additional 50% increased damage.,-,-,[0.5],name,-
 lethargy,Lethargy,Lethargy,Lethargy,ally,2,True,-,Speed and Agility are decreased by -15.,-,-,[15.0],name,-
-librarian,Librarian,Big Beatdown,-,-,-,-,-,"Use Tank's Beat Down skill with 10 stacks of Resolve on a Boss enemy, and win the battle.",-,-,[0.85;1.25],size+sim,-
+librarian,Librarian,Scholar,Scholar,-,-,-,-,"XP gained is increased by 25%, but receive 15% fewer particles from battles.",-,-,[0.85;1.25],size+sim,-
 lionheart,LionHeart,Lion Heart,Lion Heart,ally,3,False,-,All attributes increased by 15% in Extreme Danger battles.,-,-,[1.15],name,-
 madness,Madness,Madness,Madness,ally,3,False,-,"All attributes increased by +15%, but hero has a 20% chance to lose control and attack a random target, including allies.",-,-,[1.15;20.0;2;7],name,-
 magical,Magical,Magical,Magical,party,0,False,Skeptical,Allies gain 25% increased SkillType.Spell skill damage.,-,-,[0.25],name,-
@@ -106,7 +106,7 @@ ogre,Ogre,Ogre,Ogre,ally,3,False,-,"Power and Endurance are increased by +40 and
 onslaught,Onslaught,Onslaught,Onslaught,party,3,False,Transcendent,"All allied SkillType.Attack skills gain +1 level for this mission and Power is increased by +15%, but Focus is decreased by -10%.",-,-,[0.9;1.15],name,-
 overburdened,Overburdened,Overburdened,Overburdened,party,0,True,-,Lose 5% more stamina when traveling through portals in conduit space.,-,-,[1.05],name,-
 particlereaction,ParticleReaction,Particle Reaction,Part. Reaction,party,3,False,-,Immediately gain a bonus of 50% of collected particles.,-,-,[0.5],name,-
-pestilence,Pestilence,Pestilence,Pestilence,-,-,-,-,Deals 0.35x Focus SkillType.Poison and SkillType.Dark damage over time. Uses all Bat's Fur and Toad Cap.,Lasts 1 extra turn for each Bat's Fur,Decreases target attributes by 5% for each Toad Cap,[0.5],name,-
+pestilence,Pestilence,Pestilence,Pestilence,-,-,-,-,Medicine and Nano-Medkits heal for 50% of their usual amount in battle.,Lasts 1 extra turn for each Bat's Fur,Decreases target attributes by 5% for each Toad Cap,[0.5],name,-
 pharmacist,Pharmacist,Pharmacist,Pharmacist,party,2,False,Infected,Medicine and Nano-Meds heal for double their usual amount in battle.,-,-,[2.0],name,-
 phaseshifted,PhaseShifted,Phase Shifted,Phase Shifted,ally,1,False,-,Grants Intangible skill in battle: Decreases damage taken by 95% for one turn. One use per battle.,-,-,-,name,-
 precision,Precision,Precision,Precision,party,0,False,-,Gain 50% increased hit chance with SkillType.Melee attacks.,-,-,[0.5],name,-

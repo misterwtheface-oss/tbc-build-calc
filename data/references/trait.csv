@@ -59,11 +59,11 @@ psibarrier,psibarrier,Psi Barrier,Psi Barrier,-,-,-,-,Blocks up to 5x Focus dire
 reactionary,reactionary,Reactionary,Reactionary,-,-,-,-,"40% chance to counterattack with fight skill after being hit by a melee skill, 100% if it was critical. Gain a free turn when an ally is downed.",-,-,[40.0;2;7],name,-
 redpollen,redpollen,Red Pollen,Red Pollen,-,-,-,-,Damage taken increased by 15%. Spreads to another ally or enemy every turn.,-,-,[0.15;0.95],name,-
 rockarmor,rockarmor,Rock Armor,Rock Armor,-,-,-,-,Take 25% reduced damage when at critical HP.,-,-,[0.75],name,-
-rockshell,rockshell,Rock Shell,Rock Shell,-,-,-,-,Living snow changes forms at certain times.,-,-,[0.25;0.5;1.0;5;2;3;4],name,-
+rockshell,rockshell,Rock Shell,Rock Shell,-,-,-,-,"Once per battle, blocks damage and charges Magma Spray. Activates when at critical HP.",-,-,[0.25;0.5;1.0;5;2;3;4],name,-
 shattershell,shattershell,Shatter Shell,Shatter Shell,-,-,-,-,"Removes Frozen Blob's frozen shell, increasing its speed and dealing SkillType.Ice damage.",-,-,[0.5;0.7;0.9;1.0;3.0],name,-
 solarpower,solarpower,Solar Power,Solar Power,-,-,-,-,Gain +25% to focus and +30 to speed after every turn.,-,-,[1.25;30.0],name,-
 soulnexus,soulnexus,Soul Nexus,Soul Nexus,-,-,-,-,Allies cannot bleed out. Gain 50% of ally's Power and Endurance on their death.,-,-,[0.2],name,-
-spectral,spectral,Intangible,Intangible,-,-,-,-,Decreases damage taken by 95% for one turn.,-,-,[0.25;0.5;0.8],manual,-
+spectral,spectral,Intangible,Intangible,-,-,-,-,Becomes impervious to damage for 1 turn after being hit.,-,-,[0.25;0.5;0.8],manual,-
 spidergrowth,spidergrowth,Spider Growth,Spider Growth,-,-,-,-,"Gain Speed, Endurance, and Focus at the start of turn.",-,-,[10.0;15.0;18.0;6],name,-
 spidermother,spidermother,Mother's Rage,Mother's Rage,-,-,-,-,Gain Power and counter attack with Sweep Attack whenever a Spiderling or Egg is killed.,-,-,[20.0],size+sim,-
 spikybody,spikybody,Spiky Body,Spiky,-,-,-,-,"When hit by a SkillType.Melee Attack, return SkillType.Physical damage to attacker based on Toughness.",-,-,[0.5],name,-
@@ -73,7 +73,7 @@ thorned,thorned,Thorned,Thorned,-,-,-,-,"When hit by a SkillType.Melee Attack, r
 toxicburst,toxicburst,Toxic Burst,Toxic Burst,-,-,-,-,Poisons all enemies when Downed.,-,-,[0.2;0.5;1.0;1.5;3;2;4],name,-
 toxicskin,toxicskin,Toxic Skin,Toxic Skin,-,-,-,-,"When hit by a SkillType.Melee Attack, poison the attacker.",-,-,[0.1],name,-
 turbocharge,TurboCharge,Turbo Charged,Turbo,-,-,-,-,Gain +50 Speed every turn.,-,-,[20.0],size-unique,-
-unstablepoison,unstablepoison,unstablepoison,-,-,-,-,-,-,-,-,[0.04;0.5;0.65;0.98;1.0;1.03;1.5;3;2;4],FLAG:Racketeer|Savagery|Defend|Order Up!|Burst,Racketeer|Savagery|Defend|Order Up!|Burst
+unstablepoison,unstablepoison,Burst,Burst,-,-,-,-,Poisons all enemies when Downed.,-,-,[0.04;0.5;0.65;0.98;1.0;1.03;1.5;3;2;4],FLAG:Racketeer|Savagery|Defend|Order Up!|Burst,Racketeer|Savagery|Defend|Order Up!|Burst
 weakpollen,weakpollen,Blue Pollen,Blue Pollen,-,-,-,-,Power decreased by 15%. Spreads to another ally or enemy every turn.,-,-,[0.15;0.85],size+sim,-
 wellofsouls,wellofsouls,Well of Souls,Well of Souls,-,-,-,-,Gain +25% Speed and Focus and 35% turn progress when an ally is downed.,-,-,[0.35;1.25],name,-
 xendrospod,xendrospod,Soul Pod,Soul Pod,-,-,-,-,Blocks all damage and absorbs allies when downed.,-,-,[1.0;3.0;6.0;25.0;5],size+sim,-
@@ -103,7 +103,7 @@ heartymeal,heartymeal,Hearty Meal,Hearty Ml,-,-,-,-,Served Meals heal target all
 hellishvigor,hellishvigor,Hellish Vigor,Hell Vigor,-,-,-,-,Adds up to 1x OWNER.NAME's Focus to Bound Imp's damage for 3 turns after binding.,Imp deals 50% increased damage,Imp always deals critical damage,[0.5;1.0;3],name,-
 beast,beast,Beast's Rage,Beast,-,-,-,-,Increases Speed and Power when HP is critical.,-,-,[0.1;2.0;2.5],size+sim,-
 demon,demon,Demon Shield,Demon,-,-,-,-,Dispel a buff and gain a stack of Demon Shield on melee hits.,-,-,[0.1],size+sim,-
-plant,plant,plant,-,-,-,-,-,-,-,-,[0.05;0.1;0.5;1.0],FLAG:Ambidextrous|Revitalizer|Heavy Handed|Toad Cap|defrag.exe,Ambidextrous|Revitalizer|Heavy Handed|Toad Cap|defrag.exe
+plant,plant,Photosynthesis,Plant,-,-,-,-,"Weakness to SkillType.Ice damage, but small HP regen per turn.",-,-,[0.05;0.1;0.5;1.0],FLAG:Ambidextrous|Revitalizer|Heavy Handed|Toad Cap|defrag.exe,Ambidextrous|Revitalizer|Heavy Handed|Toad Cap|defrag.exe
 honor,honor,Honor,Honor,-,-,-,-,Taking Redirect damage increases damage dealt by 10%. Loses some stacks each turn.,Increases Power by +10 per stack,Increases Technique by +10 per stack,[0.1;10.0;50.0;2;3],name,-
 hunterstance,hunterstance,Hunter Stance,Hunter Stnc,-,-,-,-,Stance. Counterattack for 1x Power when targeted by SkillType.Melee skills. Active while in front row.,Adds up to 1x Technique to hits with SkillType.Attack skills,Increases piercing by 50% for SkillType.Attack skills while active,[0.5;0.8;1.0;2;8;3;6;7;5],name,-
 hydraulicsuit,hydraulicsuit,Hydraulic Suit,Hyd. Suit,-,-,-,-,Increase Power by +25 for each SkillType.Attack use.,50% increased chance to hit with SkillType.Attack skills,Reduce turn delay with SkillType.Attack skills by 35%,[0.65;1.0;1.5;25.0;3;2],name,-
@@ -147,8 +147,8 @@ protonetics,protonetics,Protonetics,Protonetics,-,-,-,-,Lose 25% less Stamina wh
 quantummechanics,quantummechanics,Quantum Mechanics,Quantum Mech.,-,-,-,-,Gain Free Turn when using Transform.,Decreased turn delay after Transform,Increases Speed by +10 every turn,[10.0;35.0;3;2],name,-
 quickdraw,quickdraw,Quick Draw,Quick Draw,-,-,-,-,Shoot a random enemy at the beginning of every turn.,Taunts target on hit,Hits two enemies,-,name,-
 r3gnx,r3gnx,R3Gn-X,R3Gn-X,-,-,-,-,"Restores up to 13% Max HP every turn based on missing HP, even if downed. Prevents Bleedout.",Increases Endurance every turn based on amount healed,Increases Toughness every turn based on amount healed,[0.5;4.0;2;3],name,-
-racketeer,racketeer,Racketeer,-,-,-,-,-,"Use Kazuo's Extort skill 15 total times, in winning battles.",-,-,[0.5;0.9;3;2],name,-
-rage,rage,Rage,Rage,-,-,-,-,Gain 35% increased Power and Toughness for 5 turns. One use.,All taken damage is converted to SkillType.Physical damage,Increases damage dealt by 25%,[0.15;0.25;1.35;3;2;5],name,-
+racketeer,racketeer,Racketeer,Racketeer,-,-,-,-,OWNER.NAME steals 10% of all attributes from allies he Protects.,OWNER.NAME steals 10% of all attributes from enemies he Extorts,Take 50% less damage from Extorted enemies,[0.5;0.9;3;2],name,-
+rage,rage,Rage,Rage,-,-,-,-,"At 3 Reckless Attack stacks, gain 35% increased Power and Toughness for 3 turns, and remove all Reckless Attack stacks.",All taken damage is converted to SkillType.Physical damage,Increases damage dealt by 25%,[0.15;0.25;1.35;3;2;5],name,-
 rallyingpresence,rallyingpresence,Rallying Presence,Rallying Pres.,-,-,-,-,"When entering battle, increases all allies' Speed and Technique by 25% for 3 turns.",Increases Power and Toughness by 25%,Heals allies for 10% of Max HP after every turn,[0.1;1.25;2;3],name,-
 ram,ram,RAM,RAM,-,-,-,-,"Gain one stack for each SkillType.Buff or SkillType.Debuff dispelled by Hack or Reprogram, lasting 3 turns. Increases Focus by +10 per stack.",Increases Speed by +10 per stack,Gain one stack before every turn,[10.0;2;3],name,-
 regeneration,regeneration,Regeneration,Regeneration,-,-,-,-,Regenerate 20% of missing HP every turn. Prevented by damage over time.,Chance to dispel one SkillType.Debuff,Ignores one damage over time effect,[0.2;1.0;35.0;3;2],name,-
@@ -157,10 +157,10 @@ resolve,resolve,Resolve,Resolve,-,-,-,-,Toughness increased by +15 when hit or t
 senseweakness,senseweakness,Sense Weakness,Sense Wkns,-,-,-,-,"Can view enemy HP, MP, and Attributes in the status menu.",Critical HP enemies take 25% more damage,Critical HP enemies cannot dodge,[0.25;2;3],name,-
 serve,serve,Serve,Serve,-,-,-,-,Protected allies gain 20% of of OWNER.NAME's attributes.,Protected allies gain 25% increased SkillType.Healing received,Use MP to counter with Pistol when Protected ally is targeted.,[0.2;0.25;2;7],name,-
 snakebitecoating,snakebitecoating,Snake Bite Coating,Snk Bite Coat,-,-,-,-,Your SkillType.Attack skills cause up to 10% Max HP SkillType.Poison damage over time. Stacks 3 times.,Decreases Agility by 15% per stack,Decreases Speed by 15% per stack,[0.1;0.85;2;3],name,-
-snapback,snapback,snapback,-,-,-,-,-,-,-,-,[2;3],FLAG:Toxic Skin|Enraged Beasts|Clouded Vision|Blinding Powder|Counter,Toxic Skin|Enraged Beasts|Clouded Vision|Blinding Powder|Counter
+snapback,snapback,Counter,Counter,-,-,-,-,Counter with Venom Bite after being targeted by a SkillType.Melee skill.,Counter cannot miss,Counter with Thrash if possible,[2;3],FLAG:Toxic Skin|Enraged Beasts|Clouded Vision|Blinding Powder|Counter,Toxic Skin|Enraged Beasts|Clouded Vision|Blinding Powder|Counter
 souleater,souleater,Soul Eater,Soul Eater,-,-,-,-,Drain Life steals Power equal to 0.5x Focus. Limit one. Weaker vs Boss.,Also steals Toughness,Also steals Endurance,-,name,-
 spritely,spritely,Spritely,Spritely,-,-,-,-,Agility increased by 25% when hit. Stackable. All stacks are lost when you dodge.,Immune to SkillType.Sleep damage,Agility cannot be reduced below base,[0.25;1.0;2;3],name,-
-squadsupport,squadsupport,Squad Support,-,-,-,-,-,Win 4 Extreme Danger or Boss battles with both Harry and Darius the Marine in the party.,-,-,[0.1;0.15;0.25;2;3],name,-
+squadsupport,squadsupport,Squad Support,Squad Support,-,-,-,-,"Automatically Supports adjacent allies, sharing 25% of your attributes with them.",Supported allies deal 15% more damage,Heals Supported allies for 10% Max HP after every turn,[0.1;0.15;0.25;2;3],name,-
 tacticaladvantage,tacticaladvantage,Tactical Advantage,Tactical Adv.,-,-,-,-,"Whenever OWNER.NAME would gain a Free Turn, increase Wisdom by 25% instead. Stacks.",Adjacent allies lose one SkillType.Debuff,Adjacent allies gain 25% turn progress,[0.25;1.0;25.0;2;3],name,-
 taintedblood,taintedblood,Tainted Blood,Tainted Bld,-,-,-,-,Decreases Endurance and healing received by 5% per stack. Max 10 stacks. Gain stack when healed for 10% of Max HP.,Each stack increases damage and healing dealt by 10%,Heals for 5% Max HP when removed,[0.05;0.1;0.95;1.0;2;3],name,-
 tauntengarde,taunt_engarde,En Garde,En Garde,-,-,-,-,Automatically Taunt target after using Disarm.,Taunted enemies have a 50% chance to miss you,Automatically Lunge after Taunted targets turn,[0.15;0.25;0.5;0.8;1.1;1.3;1.6;2.05;2.3;40.0],size+sim,-
