@@ -303,6 +303,8 @@ const splitIds = s => String(s || '').split(';').map(x => x.trim()).filter(Boole
 const learnset = table('learnset.csv').map(r => ({
   classId: r.class_id, skills: splitIds(r.skills), fightSkills: splitIds(r.fight_skill),
   defendSkills: splitIds(r.defend_skill), traits: splitIds(r.traits),
+  // descriptor split: defaultSkills (starts with: skills + traits), skillPool (learnable), gems (starting relics)
+  starting: splitIds(r.starting), pool: splitIds(r.skill_pool), startingRelics: splitIds(r.starting_relics),
 }));
 const learnByClass = new Map(learnset.map(l => [l.classId, l]));
 let traitLinks = 0, traitUnresolved = 0;
@@ -310,6 +312,8 @@ for (const l of learnset) {
   if (!classIds.has(l.classId)) err(`learnset → class_id "${l.classId}" (no such class)`);
   for (const sid of [...l.skills, ...l.fightSkills, ...l.defendSkills])
     if (!skillIds.has(sid)) err(`learnset "${l.classId}" → skill "${sid}" (no such skill)`);
+  for (const rid of l.startingRelics)
+    if (!relics.some(r => r.id === rid)) err(`learnset "${l.classId}" → starting relic "${rid}" (no such relic)`);
   // Traits are code-extracted (292); trait.csv is a smaller JSON-defined subset — attach the
   // ids regardless, and only summarise how many lack a rich trait.csv row (not per-trait spam).
   for (const tid of l.traits) { traitLinks++; if (!traitIds.has(tid)) traitUnresolved++; }
@@ -334,6 +338,9 @@ for (const c of classes) {
   c.fightSkills = l ? l.fightSkills : [];
   c.defendSkills = l ? l.defendSkills : [];
   c.traitIds = l ? l.traits : [];
+  c.startingIds = l ? l.starting : [];
+  c.poolIds = l ? l.pool : [];
+  c.startingRelics = l ? l.startingRelics : [];
   const tags = new Set();
   for (const sid of c.skills) for (const t of (skillById.get(sid)?.tags || [])) tags.add(t);
   c.tags = [...tags];
