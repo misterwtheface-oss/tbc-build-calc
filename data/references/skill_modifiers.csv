@@ -5,10 +5,8 @@ absorbsoul,Absorb Soul,enemy,1,heal,,,
 accelerate,Accelerate,drone,1,grant,,,
 acidcloud,Acid Cloud,defend,1,damage,Focus,0.33,Poison
 acidcloud,Acid Cloud,defend,1,status,Poison,3turn,
-acidcloud,Acid Cloud,defend,2,damage,Focus,0.3,Poison
-acidcloud,Acid Cloud,defend,2,status,Poison,3turn,
-acidspray,Acid Spray,root,1,damage,Focus,0.6,Poison;Fire
-acidspray,Acid Spray,root,1,status,Poison,,
+acidspray,Acid Burn,root,1,damage,Focus,0.6,Poison;Fire
+acidspray,Acid Burn,root,1,status,Poison,,
 acidvial,Acid Vial,inventions,1,damage,,,Poison
 acidvial,Acid Vial,inventions,1,status,Poison,5turn,
 activate,Activate,enemy,1,summon,,,
@@ -19,7 +17,6 @@ advance,Advance,fight,3,damage,,,
 aimedshot,Aimed Shot,root,1,damage,Power,2,Physical
 aimedshot,Aimed Shot,root,2,damage,,,
 airstrike,Air Strike,root,1,damage,,,Physical;Fire
-airstrike,Air Strike,root,2,damage,,,Physical;Fire
 alarm,Alarm,root,1,grant,,,
 allrise,All Rise,root,1,heal,,,
 ambush,Ambush,root,1,damage,,,
@@ -32,20 +29,19 @@ anthem,Anthem,root,2,damage,,,
 arcaneconduit,Arcane Conduit,root,2,damage,,,Spell
 arcaneconduit,Arcane Conduit,root,3,damage,Focus,1,Energy
 arcticjet,Arctic Jet,root,1,damage,Focus,1.5,Physical;Ice
-arcticjet,Arctic Jet,root,2,damage,Focus,1.5,Physical;Ice
+arcticjet,Arctic Jet,root,2,damage,,,Stun
+arcticjet,Arctic Jet,root,2,status,Stun,,
+arcticjet,Arctic Jet,root,3,damage,,,
 armchainlaser,Arm Chain Laser,defend,1,damage,,,Energy
-armchainlaser,Arm Chain Laser,defend,2,damage,,,Energy
 armflamethrower,Arm Flmthrower,defend,1,damage,,,Fire
-armflamethrower,Arm Flmthrower,defend,2,damage,,,Fire
 armmissilepod,Arm Missile Pod,defend,1,damage,,,Physical
-armmissilepod,Arm Missile Pod,defend,2,damage,,,Physical
 armrailcannon,Arm Rail Cannon,defend,1,damage,,,Physical
 assigntarget,Assign Target,root,1,damage,,,
 astralmagic,Astral Magic,root,1,grant,,,
 autocrossbow,Auto Crossbow,root,1,damage,Power,0.65,Physical
-autocrossbow,Auto Crossbow,root,2,damage,Power,0.75,Physical
+autocrossbow,Auto Crossbow,root,2,damage,,,
 autocrossbow,Auto Crossbow,root,3,damage,,,
-autocrossbow,Auto Crossbow,root,4,damage,,,
+bsod,BSOD,enemy,1,damage,Focus,3.0,Lightning
 backhand,Backhand,enemy,1,damage,,,Physical;Stun
 backhand,Backhand,enemy,1,status,Stun,,
 ballad,Ballad,root,3,damage,,,
@@ -53,34 +49,45 @@ balloon,Balloon,defend,1,damage,,,
 balloon,Balloon,defend,1,heal,,,
 balloon,Balloon,defend,2,damage,,,Stun
 balloon,Balloon,defend,2,status,Stun,,
+banish,Banish,root,1,damage,,,
+banish,Banish,root,3,damage,Focus,1.5,Dark
 bankrupt,Bankrupt,root,1,damage,,,
 bankrupt,Bankrupt,root,2,damage,,,
 bankrupt,Bankrupt,root,3,damage,,,
 bargain,Bargain,root,2,damage,,,
 barkskin,Barkskin,root,1,damage,,,Physical
+barkskin,Barkskin,root,2,damage,,,Poison
+barkskin,Barkskin,root,2,status,Poison,,
+barkskin,Barkskin,root,3,heal,,,
 barricade,Barricade,enemy,1,damage,,,Physical
 bash,Bash,fight,1,damage,Power,1.35,Physical;Stun
 bash,Bash,fight,1,status,Stun,,
 bash,Bash,fight,2,damage,,,Stun
 bash,Bash,fight,2,status,Stun,,
 bash,Bash,fight,3,damage,,,Physical
+bashmaul,Maul,fight,1,damage,Power,1.35,Physical;Stun
+bashmaul,Maul,fight,1,status,Stun,,
+bashmaul,Maul,fight,2,damage,,,Stun
+bashmaul,Maul,fight,2,status,Stun,,
+bashmaul,Maul,fight,3,damage,,,Physical
+batswarm,Bat Swarm,root,1,damage,Power,0.45,Physical
 batsfur,Bat's Fur,root,1,damage,,,Dark
 battlecry,Battle Cry,root,3,heal,,,
-bearswat,Bear Swat,root,1,damage,Power,1.33,Physical
-bearswat,Bear Swat,root,2,damage,,,Physical
+bearswat,Swat,root,1,damage,Power,1.33,Physical
 beartrap,Bear Trap,root,2,damage,,,Physical
 beatdown,Beat Down,root,1,damage,Power,0.6,Physical
-beatdown,Beat Down,root,2,damage,Power,0.6,Physical
-beatdown,Beat Down,root,3,damage,Power,0.6,Stun
-beatdown,Beat Down,root,3,status,Stun,,
+beatdown,Beat Down,root,2,damage,Power,0.6,Stun
+beatdown,Beat Down,root,2,status,Stun,,
 belch,Belch,enemy,1,damage,Focus,1,Poison
 belch,Belch,enemy,1,status,Poison,,
 bigslam,Big Slam,enemy,1,damage,,,Physical;Stun;Poison
 bigslam,Big Slam,enemy,1,status,Stun,,
 bigslam,Big Slam,enemy,1,status,Poison,,
-binddarkimp,Bind Dark Imp,root,1,status,Channel,,
-bindmageimp,Bind Mage Imp,root,1,status,Channel,,
-bindredimp,Bind Red Imp,root,1,status,Channel,,
+bigslamdigest,Digest,enemy,1,damage,,,Poison
+bigslamdigest,Digest,enemy,1,status,Poison,,
+binddarkimp,Dark Imp,root,1,status,Channel,,
+bindmageimp,Mage Imp,root,1,status,Channel,,
+bindredimp,Red Imp,root,1,status,Channel,,
 biobomb,Biobomb,root,1,damage,,,Poison
 biobomb,Biobomb,root,1,status,Poison,5turn,
 biobomb,Biobomb,root,3,damage,,,
@@ -96,36 +103,35 @@ block,Block,defend,2,damage,,,
 block,Block,defend,3,damage,,,
 bloodessence,Blood Essence,root,1,heal,,,
 bloodessence,Blood Essence,root,2,stat_gain,healing done,10%,
+bloodshield,Blood Shield,root,1,damage,Focus,2.5,
+bloodshield,Blood Shield,root,2,stat_gain,current HP when cast,10%,
+bloodshield,Blood Shield,root,2,status,Shield,,
+bloodtrance,Blood Trance,defend,1,damage,,,Attack
+bloodtrance,Blood Trance,defend,2,damage,,,Attack
+bloodtrance,Blood Trance,defend,2,heal,,,
 bloodlet,Bloodlet,defend,1,damage,,,Physical;Debuff
 bloodlet,Bloodlet,defend,2,damage,,,
 bloodlet,Bloodlet,defend,2,heal,,,
 bloodlet,Bloodlet,defend,3,damage,,,
-bloodshield,Blood Shield,root,1,damage,Focus,2.5,
-bloodshield,Blood Shield,root,2,damage,,,
-bloodshield,Blood Shield,root,3,stat_gain,current HP when cast,10%,
-bloodshield,Blood Shield,root,3,status,Shield,,
 bloodsuck,Bloodsuck,enemy,1,damage,Power,1.0,Physical
-bloodtrance,Blood Trance,defend,1,damage,,,Attack
-bloodtrance,Blood Trance,defend,2,damage,,,Attack
-bloodtrance,Blood Trance,defend,2,heal,,,
 bloom,Bloom,root,2,heal,,,
 boarspirit,Boar Spirit,root,1,summon,,,
 boarspirit,Boar Spirit,root,2,damage,,,
 boast,Boast,enemy,1,stat_mod,Focus,+15%,
 bodyblows,Body Blows,root,1,damage,Power,0.75,Physical
+bodyblows,Body Blows,root,2,damage,,,Stun
+bodyblows,Body Blows,root,2,status,Stun,,
 boltgun,Boltgun,root,1,damage,MP,0.66,Physical
 bombpunch,Bomb Punch,enemy,1,damage,Focus,1,Fire
 boneshield,Bone Shield,defend,1,damage,Toughness,2.5,
 boneshield,Bone Shield,defend,2,damage,Toughness,1,Physical
-boneshield,Bone Shield,defend,3,damage,,,Physical
+booming,Booming,root,1,damage,,,Spell
 bramblebulwark,Vine Guard,enemy,1,damage,,,
 bramblebulwark,Vine Guard,enemy,3,damage,,,Stun
 bramblebulwark,Vine Guard,enemy,3,status,Stun,,
 breakbones,Break Bones,root,1,damage,Power,1.35,Physical
 breakice,Break Ice,root,1,damage,Focus,0.75,Ice
-breakice,Break Ice,root,2,damage,Focus,0.75,Ice
 brewingstorm,Brewing Storm,enemy,1,damage,Focus,1,Lightning
-bsod,BSOD,enemy,1,damage,Focus,3.0,Lightning
 buboburst,Bubo Burst,root,2,heal,,,
 bulletpunch,Bullet Punch,enemy,1,damage,Power,0.1,Physical;Stun
 bulletpunch,Bullet Punch,enemy,1,damage,Focus,1,
@@ -139,42 +145,45 @@ burningfist,Burning Fist,root,3,damage,Power,0.6,
 callbomb,Call Bomb,enemy,1,summon,,,
 callcultist,Call Cultist,enemy,1,summon,,,
 calldrone,Call Drone,enemy,1,summon,,,
-callforbackup,Call For Backup,root,1,summon,,,
-callforbackup,Call For Backup,root,2,summon,,,
+callforbackup,Call Backup,root,1,summon,,,
 callguardian,Call Guardian,enemy,1,summon,,,
 callimp,Call Imps,enemy,1,summon,,,
 callnurse,Call Nurse,root,1,summon,,,
 callscorpion,Call Scorpion,enemy,1,summon,,,
 callspiderlings,Call Spiderlings,enemy,1,summon,,,
 callspirits,Call Spirits,enemy,1,summon,,,
-callswarmer,Call Swarmer,enemy,1,summon,,,
+callswarmer,Alarm,enemy,1,summon,,,
 callundead,Call Undead,enemy,1,summon,,,
 callvoidzombie,Call Void,enemy,1,summon,,,
 callwolf,Call Wolf,enemy,1,summon,,,
 caltrops,Caltrops,root,1,damage,,,Physical;Melee
+canabite,Bite,fight,1,damage,Power,0.5,Physical
+canabite,Bite,fight,2,damage,Power,0.5,Physical
 cardthrow,Card Throw,fight,1,damage,Technique,1.0,Physical
 cardthrow,Card Throw,fight,2,damage,,,Physical
 cardthrow,Card Throw,fight,3,damage,,,
-cardthrowclub,Card Throw Club,fight,1,damage,,,
-cardthrowheart,Card Throw Heart,fight,1,damage,,,
-cardthrowheart,Card Throw Heart,fight,1,heal,,,
-cardthrowspade,Card Throw Spade,fight,1,damage,,,
+cardthrowclub,Clubs,fight,1,damage,,,
+cardthrowheart,Hearts,fight,1,damage,,,
+cardthrowheart,Hearts,fight,1,heal,,,
+cardthrowspade,Spades,fight,1,damage,,,
 cauterize,Cauterize,root,1,damage,,,Debuff;Fire;Debuff
 cauterize,Cauterize,root,2,stat_mod,Toughness,+15%,
 cauterize,Cauterize,root,3,stat_mod,Endurance,+15%,
-cencomrepair,Cencom Repair,enemy,1,heal,,,
+cencomrepair,repair.exe,enemy,1,heal,,,
 chainlaser,Chain Laser,fight,1,damage,Power,0.5,Energy
-chainlaser,Chain Laser,fight,2,damage,Power,0.5,Energy
-chainlightning,Chain Lightning,root,1,damage,Focus,1.0,Lightning
-chainlightning,Chain Lightning,root,2,damage,Focus,1.0,Lightning
+chainlightning,Ball Lightning,root,1,damage,Focus,0.75,Lightning
+chainlightning_enemy,Chain Lightning,enemy,1,damage,Focus,1.0,Lightning
 chainlightninglich,Chain Lightning,defend,1,damage,Focus,1,Lightning
-chainlightninglich,Chain Lightning,defend,2,damage,Focus,1,Lightning
 chainsaw,Chainsaw,root,1,damage,,,Physical
 chainsaw,Chainsaw,root,2,damage,,,
 chakra,Chakra,root,1,heal,,,
 channel,Channel,enemy,1,damage,,,
+channel,Channel,enemy,2,damage,,,
+channel,Channel,enemy,3,damage,,,
 charge,Charge,root,1,damage,Power,1,Physical
-charge,Charge,root,2,damage,,,
+charge,Charge,root,2,damage,,,Stun
+charge,Charge,root,2,status,Stun,,
+charge,Charge,root,3,damage,,,
 chargedfist,Charged Fist,inventions,1,damage,,,Lightning
 charm,Charm,defend,2,damage,,,
 chastise,Chastise,fight,1,damage,Focus,1.2,Holy
@@ -182,17 +191,23 @@ chastise,Chastise,fight,2,damage,Focus,0.6,Holy
 chill,Chill,fight,1,damage,Focus,1,Ice
 chill,Chill,fight,2,stat_mod,Speed,-25%,
 chomp,Chomp,enemy,1,damage,Power,1.5,Physical
+chomp,Chomp,enemy,2,damage,,,
+chomp,Chomp,enemy,3,damage,,,
+chop_enemy,Chop,enemy,1,damage,Power,1.2,Physical;Stun
+chop_enemy,Chop,enemy,1,status,Stun,,
 chop,Chop,fight,1,damage,Power,1,Physical
 chop,Chop,fight,2,damage,,,
-chop,Chop,fight,3,damage,Power,1,Physical
+chop,Chop,fight,3,damage,,,
+claim,Claim,enemy,1,damage,Focus,1.0,Dark;MP
 clawswipes,Claw Swipes,enemy,1,damage,Power,0.75,Physical
 cleanse,Cleanse,root,1,status,Poison,,
-cleanse,Cleanse,root,2,heal,,,
+cleanse,Cleanse,root,3,heal,,,
 cleave,Cleave,root,1,damage,Power,1,Physical
 cleave,Cleave,root,1,damage,Power,0.5,Physical
 cleave,Cleave,root,2,damage,,,Physical
 cleave,Cleave,root,3,status,Bleed,,
 clobber,Clobber,fight,1,damage,Power,1.5,Physical;Stun
+clobber,Clobber,fight,1,damage,Power,1,Stun
 clobber,Clobber,fight,1,status,Stun,,
 clobber,Clobber,fight,2,damage,,,
 clobber,Clobber,fight,3,damage,,,
@@ -206,19 +221,31 @@ clownhammer,Clown Hammer,fight,2,damage,,,
 coagulate,Coagulate,root,1,damage,,,Dark
 coagulate,Coagulate,root,2,damage,,,
 coagulate,Coagulate,root,3,damage,,,
+coldcrush,Cold Crush,enemy,1,damage,Power,0.5,Ice
 coldwallop,Snow Plow,enemy,1,damage,Focus,0.6,Ice
-combatroll,Combat Roll,root,4,heal,,,
+combatroll,Combat Roll,root,3,heal,,,
+concentrate,Calm,defend,1,stat_mod,Technique,+50%,
+concentrate,Calm,defend,2,stat_mod,Wisdom,+50%,
 conduit,Conduit,enemy,1,damage,,,Dark
-conduit,Conduit,enemy,2,damage,,,
 consecrate,Consecrate,root,1,damage,Focus,1,Holy
 consecrate,Consecrate,root,2,damage,,,
 constrict,Constrict,enemy,1,damage,,,
+consume,Consume,enemy,1,heal,,,
 consumeegg,Consume Egg,enemy,1,heal,,,
 coresurge,Core Surge,enemy,1,damage,,,Lightning
 coresurge,Core Surge,enemy,1,stat_mod,Toughness,-25%,
+coresurgeplayer,Core Surge,enemy,1,damage,,,Lightning
+coresurgeplayer,Core Surge,enemy,1,grant,,,
 corruptionblast,Corruption Blast,enemy,1,damage,Focus,1.6,Dark
 cosmichorror,Cosmic Horror,enemy,1,damage,Focus,2,Stun
 cosmichorror,Cosmic Horror,enemy,1,status,Stun,,
+coupdegras,Coup de Gras,root,1,damage,Power,2.5,Physical
+coupdegras,Coup de Gras,root,2,damage,,,
+crucifix,Crucifix,root,1,damage,,,Stun
+crucifix,Crucifix,root,1,status,Stun,,
+crucifix,Crucifix,root,2,damage,,,Holy
+crush,Crush,enemy,1,damage,Power,1.2,Physical;Stun
+crush,Crush,enemy,1,status,Stun,,
 crusharmor,Crush Armor,root,1,damage,,,Physical
 crusharmor,Crush Armor,root,2,stat_mod,Toughness,-75%,
 crusharmor,Crush Armor,root,3,damage,,,Physical
@@ -227,24 +254,32 @@ crushsoul,Crush Soul,root,1,stat_mod,Discipline,-25%,
 cryogrenade,Cryo Grenade,root,1,damage,,,Ice
 cryoshot,Cryo Shot,enemy,1,damage,Power,1,Ice
 cryoshot,Cryo Shot,enemy,3,damage,,,Ice
+cyclonestaff,Cyclone Staff,root,1,damage,Power,0.65,Physical
+cyclonestaff,Cyclone Staff,root,3,damage,,,
 darkbargain,Dark Bargain,enemy,1,damage,,,Physical
 darkbargain,Dark Bargain,enemy,3,damage,,,Physical
 darkbond,Dark Bond,root,1,damage,,,
 darkbond,Dark Bond,root,3,damage,,,
 darkclaws,Dark Claws,enemy,1,damage,Power,0.75,Dark;MP
-darkestbargain,Darkest Bargain,enemy,1,damage,,,Physical
 darkflame,Dark Flame,root,1,damage,Focus,1,Dark;Fire
-darkflame,Dark Flame,root,2,damage,,,
+darkflame,Dark Flame,root,3,damage,,,
 darkmatter,Dark Matter,enemy,1,damage,Focus,1.75,Dark
 darkmatterbomb,Dark Mtr Bomb,inventions,1,damage,,,Dark;MP
 darkmirror,Dark Mirror,enemy,1,summon,,,
-darkprism,Dark Prism,enemy,1,damage,,,Healing;Dark
+darkprism,Dark Prism,enemy,1,damage,,,Healing;Dark;Healing
+darkestbargain,Darkest Bargain,enemy,1,damage,,,Physical
 dazzle,Dazzle,fight,1,damage,Technique,1,Stun
 dazzle,Dazzle,fight,1,status,Stun,,
 dazzle,Dazzle,fight,2,damage,Technique,.5,MP
 dazzle,Dazzle,fight,3,damage,,,Stun
 dazzle,Dazzle,fight,3,status,Stun,,
 deathshroud,Death Shroud,root,2,stat_gain,Wisdom as Focus while active,100%,
+deathwormburrow,Burrow,enemy,1,damage,,,Physical
+deathwormburrow,Burrow,enemy,2,damage,,,Physical
+deathwormburrow,Burrow,enemy,3,damage,,,Physical
+deathwormburst,Burst,enemy,1,damage,Power,2.25,Physical
+deathwormconsume,Consume,enemy,1,heal,,,
+deathlywind,Deathly Wind,enemy,1,damage,Focus,1,Ice
 defend,Defend,defend,1,damage,,,
 desecrate,Desecrate,root,1,damage,Focus,1,Dark
 desecrate,Desecrate,root,2,damage,,,
@@ -262,19 +297,24 @@ disarm,Disarm,root,2,status,Stun,,
 discard,Discard,enemy,1,damage,Focus,1.5,Holy
 disengage,Disengage,defend,1,heal,,,
 displacement,Displacement,root,1,grant,,,
+divebomb,Dive Bomb,fight,1,damage,Power,1,Physical
+divebomb,Dive Bomb,fight,2,damage,,,Stun
+divebomb,Dive Bomb,fight,2,status,Stun,,
+divebomb,Dive Bomb,fight,3,damage,,,
 divineshield,Divine Shield,root,1,damage,,,
-divineshield,Divine Shield,root,4,damage,,,
 dokunoken,Dokunoken,enemy,1,damage,,,Physical;Physical;Poison
 dokunoken,Dokunoken,enemy,1,status,Poison,2turn,
 dominatemind,Dominate Mind,root,2,damage,,,
+doomlance,Doom Lance,enemy,1,damage,Power,2,Dark;MP
 doomprophecy,Doom Prophecy,fight,1,damage,Focus,3,Holy
 doomprophecy,Doom Prophecy,fight,3,damage,Focus,0.2,Holy
-dragonblade,Dragon Blade,fight,1,damage,Focus,0.5,Fire
+dragunder,Drag Under,enemy,1,damage,,,Physical;Stun;Physical
+dragunder,Drag Under,enemy,1,status,Stun,,
+dragonblade,Dragon Blade,fight,1,damage,Power,1,Physical
+dragonblade,Dragon Blade,fight,2,damage,Focus,0.5,Fire
 dragonrush,Dragon Rush,root,1,damage,Power,2,Physical;Fire
 dragonrush,Dragon Rush,root,2,damage,,,
 dragonrush,Dragon Rush,root,3,damage,,,
-dragunder,Drag Under,enemy,1,damage,,,Physical;Stun;Physical
-dragunder,Drag Under,enemy,1,status,Stun,,
 drainhusk,Drain Husk,enemy,1,damage,,,
 drainhusk,Drain Husk,enemy,1,heal,,,
 drainhusk,Drain Husk,enemy,1,grant,,,
@@ -284,26 +324,30 @@ drainhusk,Drain Husk,enemy,2,grant,,,
 drainhusk,Drain Husk,enemy,3,damage,,,
 drainhusk,Drain Husk,enemy,3,heal,,,
 drainhusk,Drain Husk,enemy,3,grant,,,
-drainingcloud,Draining Cloud,map,1,damage,,,MP
 drainlife,Drain Life,root,1,damage,Focus,1.5,Dark
 drainlife,Drain Life,root,1,heal,,,
 drainlife,Drain Life,root,2,damage,,,
 drainlife,Drain Life,root,3,damage,,,
 drainpunch,Drain Punch,enemy,1,damage,Power,0.5,Physical;Dark
+drainingcloud,Draining Cloud,map,1,damage,,,MP
 drawsoul,Draw Soul,root,1,damage,,,MP
 drawsoul,Draw Soul,root,2,damage,,,
 dreamdust,Dream Dust,enemy,1,damage,Focus,5,Sleep
 dreamdust,Dream Dust,enemy,1,damage,Focus,2.5,Sleep
 dreamdust,Dream Dust,enemy,1,status,Sleep,,
+dropkick,Dropkick,root,1,damage,Power,2,Physical
+dropkick,Dropkick,root,2,damage,,,Stun
+dropkick,Dropkick,root,2,status,Stun,,
+drown,Drown,root,1,damage,Focus,2.5,Physical
+drown,Drown,root,2,damage,,,
 duel,Duel,root,2,damage,,,
 duel,Duel,root,3,damage,,,
 dynamite,Dynamite,root,1,damage,,,Physical;Fire
 eagleeye,Eagle Eye,root,1,damage,,,Attack
 eclipse,Eclipse,root,1,damage,Focus,1.5,Dark
-eclipse,Eclipse,root,2,damage,,,Dark
+eclipse,Eclipse,root,2,damage,,,
 eclipse,Eclipse,root,3,damage,,,
-eclipse,Eclipse,root,4,damage,,,
-electrify,Electrify,enemy,1,damage,Focus,0.5,Lightning
+electrify,Electrify,enemy,1,damage,,,Attack;Lightning
 elkspirit,Elk Spirit,root,1,summon,,,
 elkspirit,Elk Spirit,root,2,heal,,,
 emberbolt,Ember Bolt,root,1,damage,Focus,0.6,Physical
@@ -331,43 +375,56 @@ entomb,Entomb,root,2,status,Stun,,
 enzymes,Enzymes,enemy,1,damage,,,Physical
 enzymes,Enzymes,enemy,1,stat_mod,Toughness,-50%,
 execute,Execute,root,1,damage,Power,2.5,Physical
+execute,Execute,root,2,damage,,,
 explode,Explode,drone,1,damage,,,
+exsanguinate,Exsanguinate,root,1,damage,Power,2.5,Physical
+exsanguinate,Exsanguinate,root,2,damage,,,
 eyelaser,Eye Laser,root,1,damage,Power,2.5,Energy
 fade,Fade,root,1,damage,,,
 fade,Fade,root,2,damage,,,
 faithhealing,Faith Healing,root,2,heal,,,
-falchion,Falchion,fight,1,damage,,,
-falconscout,Falcon Scout,defend,1,damage,,,
+falchion,Falchion,fight,1,damage,Power,1,Physical
+falchion,Falchion,fight,2,damage,,,
+falchion,Falchion,fight,3,damage,,,
+falconscout,Scout,defend,1,damage,,,
 fallingleaf,Falling Leaf,defend,1,damage,Discipline,1.35,Physical
 fallingleaf,Falling Leaf,defend,2,damage,,,Lightning
 fanofblades,Fan of Blades,root,1,damage,Power,1,Physical
-fanofblades,Fan of Blades,root,2,damage,Power,1,Physical
-fanofblades,Fan of Blades,root,3,damage,,,
+fanofblades,Fan of Blades,root,2,damage,,,
+fatalspear,Fatal Spear,root,1,damage,Power,2.0,Physical
+fatalspear,Fatal Spear,root,2,damage,,,
 fatalsting,Fatal Sting,enemy,1,damage,Power,6,Physical
 feedback,Feedback,root,1,damage,Focus,1,Energy
 feedback,Feedback,root,2,damage,,,Attack
-fight,Fight,fight,1,damage,,,
+fight,Fight,fight,1,damage,Power,1,Physical
 fight,Fight,fight,2,damage,,,
+fight,Fight,fight,3,damage,,,
+finisher,Finisher,root,1,damage,Power,5,Physical
+finisher,Finisher,root,2,damage,,,
+fireblast,Fire Blast,root,1,damage,Focus,0.65,Fire
+fireblast,Fire Blast,root,2,damage,,,Stun
+fireblast,Fire Blast,root,2,status,Stun,,
+fireblast,Fire Blast,root,3,damage,,,
 fireball,Fireball,root,1,damage,Focus,1.2,Fire
 fireball,Fireball,root,3,damage,Focus,0.6,Fire
-fireblast,Fire Blast,root,1,damage,Focus,0.65,Fire
 firehose,Firehose,root,1,damage,Power,1.5,Physical;Ice
-firehose,Firehose,root,2,damage,Power,1.5,Physical;Ice
-firestorm,Firestorm,enemy,1,damage,,,Fire
+firehose,Firehose,root,2,damage,,,Stun
+firehose,Firehose,root,2,status,Stun,,
+firehose,Firehose,root,3,damage,,,
+firestorm,Firestorm,defend,1,damage,Focus,1.5,Fire
+firestorm_enemy,Firestorm,enemy,1,damage,,,Fire
 flame,Flame,root,1,damage,Focus,1.5,Fire
-flamecoat,Flamecoat,root,1,damage,Focus,0.5,Fire
-flamecoat,Flamecoat,root,2,damage,Focus,0.5,Fire
-flamecoat,Flamecoat,root,3,damage,,,Fire
 flamejet,Flame Jet,root,1,damage,Focus,1,Fire
 flamejet,Flame Jet,root,2,damage,Focus,0.5,Fire
 flamejet,Flame Jet,root,3,damage,,,Fire
 flamerush,Flame Rush,enemy,1,damage,Focus,1.0,Fire
 flamerush,Flame Rush,enemy,1,damage,Focus,0.5,Fire
 flameshield,Flame Shield,defend,1,damage,Focus,0.35,Fire
-flameshield,Flame Shield,defend,2,damage,Focus,0.35,Fire
-flameshield,Flame Shield,defend,3,damage,Focus,0.5,Fire
-flameshield,Flame Shield,defend,4,damage,,,
-flameshield,Flame Shield,defend,5,damage,,,Fire
+flameshield,Flame Shield,defend,2,damage,Focus,0.5,Fire
+flameshield,Flame Shield,defend,3,damage,,,
+flamecoat,Flamecoat,root,1,damage,Focus,0.5,Fire
+flamecoat,Flamecoat,root,2,damage,Focus,0.5,Fire
+flamecoat,Flamecoat,root,3,damage,,,Fire
 flamethrower,Flamethrower,fight,1,damage,Power,1,Fire
 flamethrower,Flamethrower,fight,1,damage,Power,0.5,Fire
 flashheal,Flash Heal,root,1,heal,,,
@@ -375,14 +432,18 @@ flashheal,Flash Heal,root,2,heal,,,
 flight,Flight,root,1,status,Guard,3turn,
 flight,Flight,root,2,stat_mod,Speed,+50%,
 flight,Flight,root,3,stat_mod,Power,+50%,
-flintlock,Flintlock,defend,1,damage,,,
-flit,Flit,defend,1,grant,,,
+flintlock,Flintlock,defend,1,damage,Power,1,Physical
+flintlock,Flintlock,defend,2,damage,,,
 flourish,Flourish,fight,1,damage,Power,1.25,Physical
 flourish,Flourish,fight,3,damage,,,Alcohol
 flurry,Flurry,fight,1,damage,Power,0.3,Physical
-forcefield,Forcefield,root,1,damage,,,
+forcefield,Forcefield,root,1,damage,,,Ranged;MP
+forcefield,Forcefield,root,2,damage,,,Spell
+forcefield,Forcefield,root,3,damage,,,
 foxfire,Foxfire,defend,1,damage,,,Fire
 foxfire,Foxfire,defend,2,heal,,,
+fragility,Dk Word: Fragility,root,1,damage,,,
+fragility,Dk Word: Fragility,root,3,damage,Focus,0.1,
 freezeray,Freeze Ray,root,1,damage,,,Ice
 freezeray,Freeze Ray,root,3,damage,,,Ice
 freezingwind,Freezing Wind,map,1,damage,,,Ice
@@ -393,7 +454,6 @@ frenzy,Frenzy,defend,2,status,Stun,,
 frenzy,Frenzy,defend,2,status,Sleep,,
 frostray,Frost Ray,defend,1,damage,Focus,1.2,Ice
 frostray,Frost Ray,defend,1,stat_mod,Speed,-50%,
-frostray,Frost Ray,defend,2,damage,Focus,1.2,Ice
 frostshield,Frost Shield,root,1,damage,Focus,2,
 frostshield,Frost Shield,root,2,damage,,,Stun
 frostshield,Frost Shield,root,2,status,Stun,,
@@ -402,19 +462,25 @@ froststrike,Frozen Kick,root,2,stat_mod,Toughness,-35%,
 froststrike,Frozen Kick,root,3,damage,,,Fire;Lightning;Ice
 frozenbomb,Frozen Bomb,enemy,1,damage,,,Ice
 frozensolid,Frozen Solid,enemy,1,stat_mod,Toughness,-50%,
+gaiasembrace,Gaia's Embrace,root,1,heal,,,
+gammakaze,Gamma Kaze,enemy,1,damage,Power,2.0,Poison
+gammakaze,Gamma Kaze,enemy,1,status,Poison,3turn,
 gammawave,Gamma Wave,enemy,1,damage,Focus,0.5,Poison
 gammawave,Gamma Wave,enemy,1,status,Poison,6turn,
 gather,Gather Shadows,enemy,1,damage,,,
 gather,Gather Shadows,enemy,1,status,channeling,,
 gavel,Gavel,fight,1,damage,,,Stun
 gavel,Gavel,fight,1,status,Stun,,
-gavel,Gavel,fight,2,damage,,,Debuff
+gavel,Gavel,fight,2,damage,,,
+gavel,Gavel,fight,3,damage,,,Debuff
 gaze,Gaze,enemy,1,damage,,,Dark
-geniusfrozen,Genius Frozen,transform,1,status,Frozen,,
+geniusfrozen,Frozen,transform,1,status,Frozen,,
 givetreat,Give Treat,root,3,summon,,,
 gladius,Gladius,fight,1,damage,Power,1.25,Physical
-gladius,Gladius,fight,2,damage,Power,1.25,Physical
+gladius,Gladius,fight,2,damage,,,
 goadingstrike,Goading Strike,fight,1,damage,Power,1.35,Physical
+goadingstrike,Goading Strike,fight,2,damage,,,
+goadingstrike,Goading Strike,fight,3,damage,,,
 gore,Gore,fight,1,damage,,,Physical;Healing
 gore,Gore,fight,2,damage,,,Physical;Healing
 gore,Gore,fight,3,damage,,,Physical;Healing
@@ -423,30 +489,40 @@ grab,Grab,root,2,damage,,,Stun
 grab,Grab,root,2,status,Stun,,
 grab,Grab,root,3,damage,,,
 grandfinale,Grand Finale,root,2,damage,,,
+grapeshot,Grapeshot,root,1,damage,Power,0.75,Physical
+grapplinghook,Grappling Hook,root,2,damage,Power,1,Stun
+grapplinghook,Grappling Hook,root,2,status,Stun,,
 gravescall,Grave's Call,root,1,damage,Focus,5.5,Dark
 gravescall,Grave's Call,root,2,damage,Focus,2,Dark
 greatshell,Great Shell,defend,1,damage,Discipline,5,
 greatshell,Great Shell,defend,2,damage,,,
 grenade,Grenade,root,1,damage,,,Physical;Fire
+grenadepunch,Grenade Punch,root,1,damage,,,Physical;Fire
+grenadepunch,Grenade Punch,root,2,damage,,,
 guardstrike,Guard Strike,root,1,damage,Power,0.66,Physical
 guitarsolo,Guitar Solo,root,1,damage,,,Sonic
 hack,Hack,root,1,damage,Focus,2,Stun
 hack,Hack,root,1,status,Stun,,
-hack,Hack,root,2,damage,,,Stun
-hack,Hack,root,2,status,Stun,,
-hack,Hack,root,4,damage,Focus,.75,Lightning
+hack,Hack,root,3,damage,Focus,.75,Lightning
 halt,Halt,fight,3,damage,,,
-harmbeam,Beast Slayer,fight,1,damage,,,
+harmbeam,H4RM Beam,fight,1,damage,,,Physical
+harmbeam,H4RM Beam,fight,2,damage,,,Physical
 harvest,Harvest,fight,1,damage,,,Physical
-hatchmaggot,Hatch Maggot,enemy,1,summon,,,
-hatchspiderling,Hatch Spiderling,enemy,1,summon,,,
+hatchmaggot,Hatch,enemy,1,summon,,,
+hatchspiderling,Hatch,enemy,1,summon,,,
 haunt,Haunt,root,1,damage,Focus,0.5,Dark
 haunt,Haunt,root,2,damage,,,
 haymaker,Haymaker,root,1,damage,Power,1.35,Physical
 haymaker,Haymaker,root,2,damage,,,
 haymaker,Haymaker,root,3,damage,,,Stun
 haymaker,Haymaker,root,3,status,Stun,,
-healbeam,Heal Beam,drone,1,heal,,,
+headbutt,Headbutt,root,1,damage,Power,2,Physical
+headbutt,Headbutt,root,2,damage,,,Stun
+headbutt,Headbutt,root,2,status,Stun,,
+healbeam_drone,Heal Beam,drone,1,heal,,,
+healbeam,Heal Beam,fight,1,heal,,,
+healbeam,Heal Beam,fight,2,heal,,,
+healwave,Heal Wave,drone,1,heal,,,
 healingaria,Healing Aria,root,1,heal,,,
 healingaria,Healing Aria,root,3,heal,,,
 healingrain,Healing Rain,root,1,heal,,,
@@ -461,40 +537,37 @@ healingwisp,Healing Wisp,root,1,summon,,,
 healingwisp,Healing Wisp,root,2,stat_gain,your Focus,50%,
 healingword,Healing Word,root,1,heal,,,
 healingword,Healing Word,root,2,heal,,,
-healwave,Heal Wave,drone,1,heal,,,
+heartbreak,Heartbreak,enemy,1,damage,Focus,5,Holy
 heatwaveskill,Heat Wave,enemy,1,damage,,,Fire
-heatwaveskill,Heat Wave,enemy,2,damage,,,Lightning
 heavyarmor,Heavy Armor,defend,1,grant,,,
-heavyarmor,Heavy Armor,defend,2,damage,,,
 heavycannon,Heavy Cannon,fight,1,damage,,,
 heavycannon,Heavy Cannon,fight,1,status,Stun,,
+heavydronelaser,Gatling Laser,enemy,1,damage,Power,0.75,Physical
 heavyrocket,Heavy Rocket,enemy,1,damage,,,
+hellride,Hell Ride,root,1,damage,Power,1.5,Physical;Fire
+hellride,Hell Ride,root,2,damage,,,
 hellclaws,Hellclaws,root,1,damage,Power,0.35,Physical
 hex,Hex,fight,1,damage,,,
-hex,Hex,fight,2,damage,,,
-hex,Hex,fight,4,damage,Focus,3,Dark
+hex,Hex,fight,3,damage,Focus,3,Dark
 hibernate,Hibernate,root,1,stat_gain,max HP and MP,50%,
 hide,Hide,root,1,damage,,,
 hide,Hide,root,2,damage,,,
-hologram,Hologram,enemy,1,summon,,,
 holoprojector,Holo Projector,enemy,1,summon,,,
+hologram,Hologram,enemy,1,summon,,,
+holyblast,Holy Blast,root,1,damage,Focus,2,Holy
+holyblast,Holy Blast,root,3,status,Shield,,
 holylance,Holy Lance,fight,1,damage,Power,1.25,Holy
-holyrays,Holy Rays,root,2,damage,,,
 holyshield,Holy Shield,root,1,damage,Focus,1,
 holyshield,Holy Shield,root,2,damage,,,
 holyshield,Holy Shield,root,2,heal,,,
-holyshield,Holy Shield,root,4,damage,,,
-holyshield,Holy Shield,root,4,heal,,,
 holywrath,Holy Wrath,root,1,damage,Power,1,Physical;Holy
 hook,Hook,root,1,damage,Power,0.5,Physical;Stun
 hook,Hook,root,1,status,Stun,,
-hook,Hook,root,2,damage,Power,0.5,Physical;Stun
-hook,Hook,root,2,status,Stun,,
+hook,Hook,root,2,damage,,,
 hotandsteamy,Hot and Steamy,enemy,1,damage,Power,1,Fire
 howl,Howl,enemy,2,damage,,,
-hyperbeam,Hyper Beam,root,1,damage,Power,2,Energy
-hyperbeam,Hyper Beam,root,2,damage,,,Energy
 hypeup,Hype Up,root,2,damage,,,
+hyperbeam,Hyper Beam,root,1,damage,Power,2,Energy
 hypnotize,Hypnotize,defend,1,damage,,,Sleep
 hypnotize,Hypnotize,defend,1,status,Sleep,3turn,
 hypnotize,Hypnotize,defend,2,damage,,,
@@ -504,15 +577,18 @@ ice,Ice,root,2,damage,Focus,1,Stun
 ice,Ice,root,2,status,Stun,,
 ice,Ice,root,3,damage,,,
 icespike,Ice Spike,root,1,damage,Focus,0.8,Ice
+icespike,Ice Spike,root,3,damage,,,
 icevolley,Ice Volley,enemy,1,damage,,,Ice;Physical
 icicle,Icicle,fight,1,damage,Focus,1,Ice
+icybulwark,Wall of Ice,enemy,1,damage,,,
 icyclaws,Icy Claws,fight,1,damage,,,Physical;Ice;Ice
 icygrasp,Icy Grasp,enemy,1,damage,Power,0.5,Ice
 illusion,Illusion,root,1,damage,,,
 illusion,Illusion,root,3,damage,,,Spell
+impgrenade,Imp Grenade,enemy,1,damage,Power,0.5,Fire
 impale,Impale,root,1,damage,,,Physical
 impale,Impale,root,2,damage,,,
-impgrenade,Imp Grenade,enemy,1,damage,Power,0.5,Fire
+impale,Impale,root,3,damage,,,
 implosion,Implosion,root,1,damage,,,
 implosion,Implosion,root,2,heal,,,
 implosion,Implosion,root,3,damage,,,
@@ -532,46 +608,54 @@ invisiblewall,Invisible Wall,root,1,damage,,,
 invisiblewall,Invisible Wall,root,3,damage,,,
 invisiblewall,Invisible Wall,root,3,status,Shield,,
 ionblast,Ion Blast,fight,1,damage,Power,0.75,Energy
-ionblast,Ion Blast,fight,2,damage,Power,0.75,Energy
-ionblast,Ion Blast,fight,4,damage,Power,2,Stun
-ionblast,Ion Blast,fight,4,status,Stun,,
-irradiate,Irradiate,defend,1,heal,,,
+ionblast,Ion Blast,fight,3,damage,Power,2,Stun
+ionblast,Ion Blast,fight,3,status,Stun,,
+irradiate,Ionize,defend,1,heal,,,
+isolate,isolate.exe,enemy,1,damage,Focus,1,Lightning
 jab,Jab,fight,1,damage,Power,0.75,Physical
 jab,Jab,fight,2,damage,,,Attack
+javelin,Javelin,root,1,damage,Power,1.35,Physical
+javelin,Javelin,root,2,damage,,,
 joust,Joust,root,1,damage,Power,2,Physical
 joust,Joust,root,3,damage,,,
 judgment,Judgment,root,1,damage,Focus,2.0,Dark
-judgment,Judgment,root,2,damage,Focus,2.0,Dark
 judgment,Judgment,root,3,damage,,,Debuff
 juggle,Juggle,defend,1,damage,Technique,0.35,Stun
 juggle,Juggle,defend,1,status,Stun,,
-kappa,Kappa,root,1,damage,,,
+juggle,Juggle,defend,2,damage,,,
+kanabo,Kanabote,enemy,1,damage,Power,1.33,Physical
+kappa,Kappa,root,2,stat_gain,Discipline as Power and Toughness while active,50%,
+kappa,Kappa,root,3,damage,,,
 katana,Katana,fight,1,damage,Power,1,Physical
 katana,Katana,fight,2,damage,,,Physical
 katana,Katana,fight,3,damage,,,
 kill,Kill,root,1,damage,,,Physical
 kill,Kill,root,2,damage,,,
-kill,Kill,root,3,damage,,,
-killbeam,Kill Beam,root,1,damage,Power,2.5,Energy
-killbeam,Kill Beam,root,2,damage,Power,2.5,Energy
+killbeam,K1-LL Beam,root,1,damage,Power,2.5,Energy
 kineticbarrier,Kinetic Barrier,defend,1,damage,,,
-kineticbarrier,Kinetic Barrier,defend,2,damage,,,
+kineticbarrier,Kinetic Barrier,defend,3,damage,,,
 kitsune,Kitsune,root,2,stat_gain,Discipline as Power and Agility while active,50%,
-krakenflail,Kraken Flail,enemy,1,damage,Power,0.75,Physical
-krakenroar,Kraken Roar,enemy,1,damage,,,Stun
-krakenroar,Kraken Roar,enemy,1,status,Stun,,
+krakenflail,Flail,enemy,1,damage,Power,0.75,Physical
+krakenroar,Roar,enemy,1,damage,,,Stun
+krakenroar,Roar,enemy,1,status,Stun,,
 kunai,Kunai,root,1,damage,Power,0.8,Physical
 laserpistol,Laser Pistol,fight,1,damage,Focus,1,Energy
 laserpistol,Laser Pistol,fight,2,damage,Focus,0.3,Fire
 laserpistol,Laser Pistol,fight,3,stat_mod,Technique,-20%,
 lastresort,Last Resort,enemy,1,damage,Power,5,Physical
+laugh,Laugh,defend,3,heal,,,
+launchmedicaldrone,Medical Drone,root,1,heal,,,
+launchmedicaldrone,Medical Drone,root,1,summon,,,
+launchutilitydrone,Utility Drone,root,1,summon,,,
+launchvolatiledrone,Volatile Drone,root,1,summon,,,
 layonhands,Lay On Hands,root,1,heal,,,
 layonhands,Lay On Hands,root,2,stat_gain,OWNER,50%,
-leadstorm,Leadstorm,root,3,damage,,,
+leadstorm,Leadstorm,root,2,damage,,,
 lightbeam,Light Beam,fight,1,damage,Focus,1,Energy
 lightbeam,Light Beam,fight,2,stat_mod,Technique,-15%,
 lightbeam,Light Beam,fight,3,damage,,,
-lightblade,Light Blade,inventions,1,damage,,,Energy
+lightblade,LightBlade,inventions,1,damage,,,Energy
+lightning,Lightning,fight,1,damage,Focus,1.2,Lightning
 lightningstrike,Lightning Strike,enemy,1,damage,Focus,1.2,Lightning
 loan,Loan,root,1,grant,,,
 loan,Loan,root,3,damage,,,
@@ -584,17 +668,22 @@ lullaby,Lullaby,root,1,damage,,,
 lullaby,Lullaby,root,1,status,Sleep,3turn,
 lullaby,Lullaby,root,2,damage,,,
 lullaby,Lullaby,root,3,damage,,,
+lunge,Lunge,fight,1,damage,Power,1,Physical
+lunge,Lunge,fight,2,damage,,,
 m16,M16,fight,1,damage,,,Physical
-m16,M16,fight,2,damage,,,
+m16,M16,fight,3,damage,,,
 magmabomb,Magma Bomb,enemy,1,damage,,,Fire
+malpractice,Malpractice,root,1,damage,,,Physical
 mark,Mark,fight,1,damage,,,
-mark,Mark,fight,2,damage,,,
+mark,Mark,fight,3,damage,,,
 meditate,Meditate,defend,2,damage,,,
 medkit,Medkit,root,1,heal,,,
+megalaser,Mega Laser,enemy,1,damage,Power,1.5,Energy
 melody,Melody,root,3,damage,,,MP
 meltarmor,Melt Armor,root,1,damage,Focus,0.45,Fire
 meltarmor,Melt Armor,root,2,damage,,,Fire;Physical
 menagerie,Menagerie,defend,1,summon,,,
+menagerie,Menagerie,defend,3,summon,,,
 mend,Mend,root,1,heal,,,
 metabolism,Metabolism,tbreak,1,damage,,,Sleep
 metabolism,Metabolism,tbreak,1,status,Sleep,3turn,
@@ -606,33 +695,38 @@ minilaser,Mini Laser,fight,1,damage,,,Energy
 mirage,Mirage,root,2,damage,,,
 mirrorimage,Mirror Image,root,1,damage,,,
 mirrorimage,Mirror Image,root,1,summon,,,
-mirrorimage,Mirror Image,root,4,damage,,,
+mirrorimage,Mirror Image,root,3,damage,,,
 missilebarrage,Missile Barrage,enemy,1,damage,Power,0.6,Physical
 missilepod,Missile Pod,fight,1,damage,Power,0.35,Physical
 mitosis,Mitosis,enemy,1,summon,,,
 molotov,Molotov,root,1,damage,,,Fire
 molotov,Molotov,root,2,damage,,,
-monkeybanana,Monkey Banana,defend,1,heal,,,
-monkeyscratch,Monkey Scratch,fight,1,damage,Power,0.5,Physical
+monkeybanana,Banana,defend,1,heal,,,
+monkeyscratch,Scratch,fight,1,damage,Power,0.5,Physical
+moonbeam,Moonbeam,root,1,damage,Focus,0.45,Energy
+moonbeam,Moonbeam,root,2,damage,,,
+mosh,Mosh,root,1,damage,Power,0.5,Physical
 motiontracker,Motion Tracker,fight,1,damage,,,
 motiontracker,Motion Tracker,fight,3,damage,,,
 mugennoken,Mugennoken,enemy,1,damage,Power,0.66,Physical
+munch,Munch,enemy,1,heal,,,
+munchally,Munch,enemy,1,heal,,,
+musket,Musket,root,1,damage,Power,2,Physical
+musket,Musket,root,2,damage,,,
 naturemagic,Nature Magic,root,1,grant,,,
 needlebarrage,Needle Barrage,root,1,damage,Toughness,1,Physical
-needlebarrage,Needle Barrage,root,2,damage,Toughness,1,Physical
 needlevolley,Needle Volley,root,1,damage,Toughness,0.45,Physical
-needlevolley,Needle Volley,root,2,damage,Toughness,0.45,Physical
 newteye,Newt Eye,root,1,damage,,,Fire
 nightmare,Nightmare,enemy,1,damage,Focus,3,Dark
 nirvana,Nirvana,defend,3,damage,,,
 nourish,Nourish,enemy,1,heal,,,
-oathofjustice,Oath of Justice,root,3,damage,,,Holy
+oathofjustice,Oath of Justice,root,2,damage,,,Holy
 oathofprotection,Oath of Protection,root,1,status,Shield,,
+oathofprotection,Oath of Protection,root,2,status,Shield,,
+oathofprotection,Oath of Protection,root,3,status,Taunt,,
 oathofprotection,Oath of Protection,root,3,status,Shield,,
-oathofprotection,Oath of Protection,root,4,status,Taunt,,
-oathofprotection,Oath of Protection,root,4,status,Shield,,
-oathofrestoration,Oath of Restoration,root,4,heal,,,
-observe,Observe,enemy,2,damage,,,
+oathofrestoration,Oath of Restoration,root,3,heal,,,
+observe,Observe,root,2,damage,,,
 ooze,Ooze,enemy,1,damage,,,Poison;Poison
 ooze,Ooze,enemy,1,status,Poison,,
 ooze,Ooze,enemy,2,damage,,,Poison;Poison
@@ -643,32 +737,37 @@ overclock,Overclock,defend,1,stat_mod,Speed,+100%,
 overclock,Overclock,defend,2,damage,,,
 overpower,Overpower,root,1,damage,Power,2,Physical
 overpower,Overpower,root,1,status,Rage,,
+overpower,Overpower,root,3,damage,,,
 owlspirit,Owl Spirit,root,1,summon,,,
-painkillers,Painkillers,root,1,damage,,,
+pr3dmissile,PR3D-Missile,root,1,damage,,,Physical
 painlash,Pain Lash,enemy,1,damage,Power,0.5,Physical
+painkillers,Painkillers,root,1,damage,,,
 pander,Pander,root,1,heal,,,
 pander,Pander,root,2,status,Taunt,,
 pander,Pander,root,3,damage,,,
 parasiticbond,Parasitic Bond,enemy,1,damage,,,
 peace,Peace,defend,1,damage,,,Physical
+peace,Peace,defend,3,damage,,,Stun
+peace,Peace,defend,3,status,Stun,,
 penance,Penance,defend,1,heal,,,
 personalshield,Personal Shield,defend,1,damage,,,MP
-personalshield,Personal Shield,defend,4,status,Shield,,
 pestilence,Pestilence,root,1,damage,Focus,0.35,Poison;Dark
 pestilence,Pestilence,root,1,status,Poison,,
 phantomcut,Phantom Cut,root,1,damage,Power,0.45,Physical
-phantomcut,Phantom Cut,root,2,damage,Power,0.45,Physical
 piegun,Pie Gun,root,1,damage,,,Stun
 piegun,Pie Gun,root,1,status,Stun,,
-piegun,Pie Gun,root,2,damage,,,Stun
-piegun,Pie Gun,root,2,status,Stun,,
+piercinglaser,Piercing Laser,enemy,1,damage,Power,1,Physical
+piercinglaser,Piercing Laser,enemy,2,damage,,,
+piercinglaser,Piercing Laser,enemy,3,damage,,,
+piercingpunch,Piercing Punch,enemy,1,damage,Power,0.6,Physical
 pincushion,Pincushion,root,1,damage,,,Physical
-pincushion,Pincushion,root,2,damage,,,Physical
 pincushion,Pincushion,root,3,damage,,,
+pirouette,Pirouette,root,1,damage,Power,0.75,Physical
+pirouette,Pirouette,root,2,damage,,,Stun
+pirouette,Pirouette,root,2,status,Stun,,
 pistol,Service Pistol,fight,1,damage,,,Physical
-pistol,Service Pistol,fight,2,damage,,,Physical
+pistol,Service Pistol,fight,2,damage,,,
 pistol,Service Pistol,fight,3,damage,,,
-pistol,Service Pistol,fight,4,damage,,,
 pixiedust,Pixie Dust,fight,1,heal,,,
 pixiedust,Pixie Dust,fight,3,damage,,,Debuff;Sleep;Stun
 pixiedust,Pixie Dust,fight,3,status,Stun,,
@@ -679,9 +778,8 @@ plaguepunch,Plague Punch,enemy,1,damage,Power,0.5,Physical
 plaguepunch,Plague Punch,enemy,1,damage,Focus,0.5,Poison
 plaguepunch,Plague Punch,enemy,1,status,Poison,,
 plunder,Plunder,root,1,damage,Power,3,Physical
-plunder,Plunder,root,2,damage,Power,3,Physical
-plunder,Plunder,root,4,damage,,,
-plunder,Plunder,root,4,heal,,,
+plunder,Plunder,root,3,damage,,,
+plunder,Plunder,root,3,heal,,,
 poisonclaws,Poison Claws,enemy,1,damage,Power,0.75,Poison
 poisonclaws,Poison Claws,enemy,1,status,Poison,,
 poisonsting,Poison Sting,enemy,1,damage,,,Poison
@@ -694,16 +792,15 @@ posse,Posse,root,1,damage,,,
 possession,Possession,root,1,damage,,,
 possession,Possession,root,2,damage,,,Sonic
 possession,Possession,root,3,grant,,,
-potl,Pot L,defend,1,heal,,,
-potm,Pot M,defend,1,heal,,,
-pots,Pot S,defend,1,heal,,,
-potx,Pot X,defend,1,heal,,,
+potl,Potion-L,defend,1,heal,,,
+potm,Potion-M,defend,1,heal,,,
+pots,Potion-S,defend,1,heal,,,
+potx,Potion-X,defend,1,heal,,,
 pounce,Pounce,root,3,damage,,,
 powerballad,Power Ballad,root,3,damage,,,
 powerchord,Power Chord,root,1,damage,,,Sonic
 powerfist,Powerfist,fight,1,damage,Power,1,Physical
 powerfist,Powerfist,fight,2,damage,,,
-pr3dmissile,PR3D-Missile,root,1,damage,,,Physical
 prank,Prank,root,2,stat_mod,Technique,-20%,
 pray,Pray,fight,1,heal,,,
 prepare,Prepare,defend,3,damage,,,
@@ -720,27 +817,32 @@ pulsegrenade,Pulse Grenade,root,1,damage,,,Energy;Stun
 pulsegrenade,Pulse Grenade,root,1,status,Stun,,
 pulsemissile,Pulse Missile,enemy,1,damage,,,Energy
 pulserifle,Pulse Rifle,fight,1,damage,,,Energy
+pulserifle,Pulse Rifle,fight,2,damage,,,
 pummel,Pummel,root,1,damage,Power,0.45,Physical
-pummel,Pummel,root,2,damage,Power,0.45,Physical
-pummel,Pummel,root,3,damage,,,Stun
-pummel,Pummel,root,3,status,Stun,,
+pummel,Pummel,root,2,damage,,,Stun
+pummel,Pummel,root,2,status,Stun,,
 pupate,Pupate,enemy,1,damage,,,
-purge,Purge,enemy,1,damage,,,Lightning
+purge,purge.exe,enemy,1,damage,,,Lightning
 queensbite,Queen's Bite,enemy,1,damage,,,Poison;Poison;Poison
 queensbite,Queen's Bite,enemy,1,status,Poison,,
 quickshot,Quick Shot,fight,1,damage,,,Physical
+quickshot,Quick Shot,fight,3,damage,,,
 radioactivesludge,Radioactive Sludge,map,1,damage,,,Poison
 radioactivesludge,Radioactive Sludge,map,1,status,Poison,,
 railcannon,Rail Cannon,fight,1,damage,,,Physical
 rake,Rake,fight,1,damage,Power,0.45,Physical
 ravenous,Ravenous,enemy,1,damage,,,Melee
 ravenous,Ravenous,enemy,1,grant,,,
+ravenous,Ravenous,enemy,2,damage,,,Melee
+ravenous,Ravenous,enemy,2,grant,,,
+ravenous,Ravenous,enemy,3,damage,,,Melee
+ravenous,Ravenous,enemy,3,grant,,,
 reap,Reap,root,1,damage,Focus,1,Dark
 reap,Reap,root,2,damage,,,
 recklessattack,Reckless Attack,fight,1,damage,Power,1.5,Physical
 recklessattack,Reckless Attack,fight,3,damage,,,
 reflectorshield,Reflector Shield,root,1,damage,,,Ranged
-refresh,Refresh,root,4,heal,,,
+refresh,Refresh,root,3,heal,,,
 regrowth,Regrowth,root,1,heal,,,
 regrowth,Regrowth,root,2,stat_mod,Endurance,+35%,
 regrowth,Regrowth,root,3,heal,,,
@@ -748,7 +850,7 @@ rekindle,Rekindle,root,1,damage,,,Attack;Fire
 rend,Rend,fight,1,damage,,,Physical
 renewal,Renewal,root,1,heal,,,
 repair,Repair,enemy,1,heal,,,
-repel,Repel,enemy,1,damage,Focus,0.75,Lightning
+repel,repel.exe,enemy,1,damage,Focus,0.75,Lightning
 restrainingorder,Restraining Order,root,2,stat_mod,speed,-35%,
 restrainingorder,Restraining Order,root,3,damage,,,
 retch,Retch,enemy,1,damage,Focus,1.0,Poison
@@ -759,41 +861,48 @@ rete,Rete,root,1,status,Stun,3turn,
 retreat,Retreat,defend,1,heal,,,
 retreat,Retreat,defend,3,heal,,,
 revitalizer,Revitalizer,inventions,1,heal,,,
+revivebeam_drone,Revive Beam,drone,1,heal,,,
 revolver,Revolver,fight,1,damage,,,Physical
-revolver,Revolver,fight,2,damage,,,Physical
+revolver,Revolver,fight,2,damage,,,Stun
+revolver,Revolver,fight,2,status,Stun,,
 revolver,Revolver,fight,3,damage,,,
 riff,Riff,root,1,damage,,,Sonic
+rip,Rip,fight,1,damage,Power,0.3,Physical
+risingflame,Rising Flame,fight,1,damage,Power,1,Physical
+risingflame,Rising Flame,fight,2,damage,Agility,1,Fire
 ritual,Ritual,enemy,1,damage,Focus,1,Dark
 ritual,Ritual,enemy,1,heal,,,
 ritual,Ritual,enemy,2,heal,,,
 ritual,Ritual,enemy,3,heal,,,
 rocketburst,Rocket Burst,enemy,1,damage,Power,0.8,Physical
+rolldice,Roll Dice,defend,1,damage,,,
+rolldice,Roll Dice,defend,2,damage,,,
+rolldice,Roll Dice,defend,3,heal,,,
 rum,Rum,root,3,damage,,,
-runeenergy,Rune Energy,root,1,damage,Focus,1.5,Energy
-runeenergy,Rune Energy,root,2,damage,,,Energy
-runeheal,Rune Heal,root,1,heal,,,
-runesonic,Rune Sonic,root,1,damage,Focus,1.5,Sonic
-runesonic,Rune Sonic,root,2,damage,,,Sonic
+runeenergy,Energy,root,1,damage,Focus,1.5,Energy
+runeheal,Heal,root,1,heal,,,
+runesonic,Sonic,root,1,damage,Focus,1.5,Sonic
 runestrike,Rune Strike,fight,1,damage,Power,0.8,Physical
 runestrike,Rune Strike,fight,1,stat_gain,Max MP,25%,
-runestun,Rune Stun,root,1,damage,Focus,1.5,Stun
-runestun,Rune Stun,root,1,status,Stun,,
-runestun,Rune Stun,root,2,damage,,,Stun
-runestun,Rune Stun,root,2,status,Stun,,
+runestun,Stun,root,1,damage,Focus,1.5,Stun
+runestun,Stun,root,1,status,Stun,,
+sacrifice,Offering,defend,2,damage,,,
 safeguard,Safeguard,root,2,stat_gain,your attributes,25%,
 safeguard,Safeguard,root,3,status,Shield,,
 safeguard,Safeguard,root,3,status,channeling,,
+sandstorm,Sandstorm,root,1,damage,Focus,0.45,Physical
+sandstorm,Sandstorm,root,1,stat_mod,Technique,-35%,
 sawcleave,Saw Cleave,enemy,1,damage,Power,2,Physical
 sawcleave,Saw Cleave,enemy,1,damage,Power,1,Physical
 screech,Screech,fight,1,damage,Focus,1,Sonic
 searingheat,Searing Heat,map,1,damage,,,Fire
 servemeal,Serve Meal,root,1,heal,,,
-setdice10,Set Dice10,root,1,damage,Technique,3,Dark
-setdice3,Set Dice3,root,1,heal,,,
-setdice4,Set Dice4,root,1,grant,,,
-setdice6,Set Dice6,root,1,heal,,,
-setdice7,Set Dice7,root,1,damage,Technique,1.25,Dark
-setdice8,Set Dice8,root,1,status,Curse,,
+setdice10,10: Knock em Dead,root,1,damage,Technique,3,Dark
+setdice3,3: Smiling Fortune,root,1,heal,,,
+setdice4,4: Luck's Blessing,root,1,grant,,,
+setdice6,6: Feeling Lucky,root,1,heal,,,
+setdice7,7: Hard Luck,root,1,damage,Technique,1.25,Dark
+setdice8,8: Cursed Luck,root,1,status,Curse,,
 seversoul,Sever Soul,root,1,damage,Power,1.35,MP
 seversoul,Sever Soul,root,2,stat_mod,Discipline,-35%,
 shadowdriver,Shadow Driver,enemy,1,damage,Power,1.5,Physical
@@ -805,13 +914,18 @@ shield,Shield,drone,1,damage,,,
 shieldbash,Shield Bash,root,1,damage,Power,1,Physical;Stun
 shieldbash,Shield Bash,root,1,status,Stun,,
 shieldbash,Shield Bash,root,2,damage,,,
+shieldbash,Shield Bash,root,3,damage,,,
 shock,Shock,root,1,damage,Focus,1.5,Lightning
 shock,Shock,root,2,damage,,,
+shoot,Shoot,fight,1,damage,Power,1,Physical
+shoot,Shoot,fight,2,damage,,,
+shoot,Shoot,fight,3,damage,,,
 shotgunblast,Shotgun Blast,root,1,damage,Power,1.25,Physical
 shotgunblast,Shotgun Blast,root,2,damage,,,Stun
 shotgunblast,Shotgun Blast,root,2,status,Stun,,
 shotgunblast,Shotgun Blast,root,3,damage,,,
-showoff,Show Off,enemy,1,damage,,,Physical;Dark;Energy
+showoff,Show Off,enemy,1,damage,Focus,1.0,Holy
+showoff,Show Off,enemy,1,stat_mod,Technique,-25%,
 shuriken,Shuriken,fight,1,damage,Power,0.45,Physical
 sicem,Sic 'em,root,1,grant,,,
 sicem,Sic 'em,root,2,damage,,,
@@ -824,7 +938,8 @@ slash,Slash,fight,1,damage,Power,1,Physical
 slash,Slash,fight,2,damage,,,Physical
 sleepbomb,Sleep Bomb,root,1,damage,,,Sleep
 sleepbomb,Sleep Bomb,root,1,status,Sleep,,
-sleepbomb,Sleep Bomb,root,2,damage,,,
+sleepbomb,Sleep Bomb,root,3,damage,,,
+sleetstorm,Sleet Storm,root,1,damage,,,Ice;Physical
 sliceanddice,Slice and Dice,enemy,1,damage,Power,1.0,Physical
 slimebomb,Slime Bomb,enemy,1,damage,,,Physical;Stun
 slimebomb,Slime Bomb,enemy,1,status,Stun,,
@@ -832,6 +947,8 @@ slimebomb,Slime Bomb,enemy,2,damage,,,Physical;Stun
 slimebomb,Slime Bomb,enemy,2,status,Stun,,
 slimebomb,Slime Bomb,enemy,3,damage,,,Physical;Stun
 slimebomb,Slime Bomb,enemy,3,status,Stun,,
+sloth,Dk Word: Sloth,root,1,stat_mod,Speed,-25%,
+sloth,Dk Word: Sloth,root,2,stat_mod,Agility,-25%,
 smartpistol,Smart Pistol,fight,1,damage,,,Physical
 smartpistol,Smart Pistol,fight,3,damage,,,Ranged
 smash,Smash,root,1,damage,Power,1.35,Physical;Stun
@@ -846,15 +963,15 @@ smite,Smite,fight,3,damage,,,
 smog,Smog,enemy,1,damage,,,Poison
 smog,Smog,enemy,1,status,Poison,,
 snakeoil,Snake Oil,root,1,heal,,,
-snakeoil,Snake Oil,root,2,heal,,,
+snakeoil,Snake Oil,root,3,grant,,,
 snowdrone,Snow Drone,root,1,summon,,,
 snowstorm,Snow Storm,enemy,1,damage,Focus,1,Ice
 snowstorm,Snow Storm,enemy,1,heal,,,
 soulblast,Soul Blast,enemy,1,damage,Power,1.0,Physical
 soulbomb,Soul Bomb,enemy,1,damage,Focus,0.8,Dark;MP
+soullance,Soul Lance,fight,1,damage,Power,1.25,Dark;MP
 soulflay,Soulflay,root,1,damage,Power,1.35,MP
 soulflay,Soulflay,root,2,stat_mod,Discipline,-35%,
-soullance,Soul Lance,fight,1,damage,Power,1.25,Dark;MP
 sparkbomb,Spark Bomb,enemy,1,damage,,,Lightning
 spellscreen,Spellscreen,root,1,damage,Focus,1,
 spellscreen,Spellscreen,root,2,damage,,,
@@ -862,32 +979,49 @@ spellscreen,Spellscreen,root,3,damage,,,Energy
 spiderlingbite,Spiderling Bite,enemy,1,damage,,,Poison
 spiderlingbite,Spiderling Bite,enemy,1,status,Poison,,
 spikebomb,Spike Bomb,inventions,1,damage,,,Physical;Physical
+spinattack,Spin Attack,root,1,damage,Power,0.5,Physical
+spinningblade,Spinning Blade,root,1,damage,Power,1.5,Physical
 spiritshield,Spirit Shield,root,1,damage,,,MP
 spiritshield,Spirit Shield,root,2,damage,,,
-spiritshield,Spirit Shield,root,4,status,Shield,,
 spiritwalk,Spirit Walk,root,1,damage,,,MP
+spitpoison,Poison Sting,enemy,1,damage,,,Poison
+spitpoison,Poison Sting,enemy,1,status,Poison,,
+spitpoison,Poison Sting,enemy,2,damage,,,Poison
+spitpoison,Poison Sting,enemy,2,status,Poison,,
+spitpoison,Poison Sting,enemy,3,damage,,,Poison
+spitpoison,Poison Sting,enemy,3,status,Poison,,
 splash,Splash,fight,1,damage,Focus,1,Physical;Stun
 splash,Splash,fight,1,status,Stun,,
 splash,Splash,fight,2,stat_mod,Technique,-15%,
 splash,Splash,fight,3,stat_mod,Speed,-15%,
 splitarrow,Split Arrow,root,1,damage,,,Physical
+splitarrow,Split Arrow,root,2,damage,,,
 springboots,Spring Boots,inventions,1,damage,,,Physical
+springbootsstomp,Stomp,inventions,1,damage,,,Physical
 stakebolt,Stakebolt,root,1,damage,Power,1.5,Physical
-stakebolt,Stakebolt,root,2,damage,Power,1.5,Physical
-stakebolt,Stakebolt,root,3,damage,,,
+stakebolt,Stakebolt,root,2,damage,,,
 stalk,Stalk,root,1,damage,,,
 stalk,Stalk,root,2,stat_mod,Technique,+25%,
 stalk,Stalk,root,3,damage,,,
 stampede,Stampede,root,1,damage,,,Physical
 stampede,Stampede,root,1,summon,,,
+stampedefight,Stampede,root,1,damage,Power,1,Physical
+stampedefight,Stampede,root,2,damage,,,
+stampedefight,Stampede,root,3,damage,,,
+starfury,Star Fury,root,1,damage,Focus,1.5,Physical
+starfury,Star Fury,root,2,damage,,,
 stasisnet,Stasis Net,root,1,damage,,,Lightning;MP
 steammech,Steam Mech,root,2,damage,,,
 sting,Sting,enemy,1,damage,Power,2,Physical
 stomp,Stomp,enemy,1,damage,Power,1,Physical;Stun
 stomp,Stomp,enemy,1,status,Stun,,
+stoneskin,Stoneskin,root,1,damage,,,Physical
+stoneskin,Stoneskin,root,2,damage,,,Fire;Lightning;Ice
+stoneskin,Stoneskin,root,3,damage,,,
 strafe,Strafe,root,1,damage,Power,1,Physical
 strafe,Strafe,root,1,damage,Power,0.5,Physical
-strafe,Strafe,root,2,damage,Power,1,Physical
+strafe,Strafe,root,2,damage,,,Physical
+strafe,Strafe,root,3,status,Bleed,,
 strangemoonlight,Strange Moonlight,map,1,damage,,,
 strategize,Strategize,root,2,damage,,,Sleep
 strategize,Strategize,root,2,status,Sleep,,
@@ -904,23 +1038,25 @@ stungun,Stun Gun,root,1,status,Stun,,
 stungun,Stun Gun,root,2,damage,,,Stun
 stungun,Stun Gun,root,2,status,Stun,3turn,
 stungun,Stun Gun,root,3,damage,,,Lightning
-stunshot,Stun Shot,enemy,1,damage,Power,2.0,Stun
-stunshot,Stun Shot,enemy,1,status,Stun,,
+stunshot,Stun Laser,enemy,1,damage,Power,2.0,Stun
+stunshot,Stun Laser,enemy,1,status,Stun,,
 subpoena,Subpoena,defend,2,damage,,,
 subsume,Subsume,enemy,1,damage,Power,2.0,Physical
 subsume,Subsume,enemy,1,heal,,,
 suggestion,Suggestion,root,2,damage,,,
 suggestion,Suggestion,root,3,damage,,,
-summonbear,Summon Bear,defend,1,damage,,,
-summonbear,Summon Bear,defend,1,summon,,,
-summonfalcon,Summon Falcon,defend,1,summon,,,
-summonmonkey,Summon Monkey,defend,1,heal,,,
-summonmonkey,Summon Monkey,defend,1,summon,,,
-summonmonkey,Summon Monkey,defend,2,summon,,,
+summonbear,Bear,defend,1,damage,,,
+summonbear,Bear,defend,1,summon,,,
+summonfalcon,Falcon,defend,1,summon,,,
+summonmonkey,Monkey,defend,1,heal,,,
+summonmonkey,Monkey,defend,1,summon,,,
+sunbeam,Sunbeam,root,1,damage,Focus,0.35,Fire
+sunbeam,Sunbeam,root,3,damage,,,
 sunder,Sunder,enemy,1,damage,Focus,3,Dark
 sunder,Sunder,enemy,1,heal,,,
-sunder,Sunder,enemy,2,damage,,,Dark
 sunder,Sunder,enemy,2,heal,,,
+sunder,Sunder,enemy,3,heal,,,
+sunsrage,Sun's Rage,enemy,1,damage,Focus,1,Fire
 support,Support,defend,1,stat_gain,your attributes,25%,
 suppressingfire,Suppressing Fire,root,1,damage,Power,0.65,Physical
 suppressingfire,Suppressing Fire,root,1,stat_mod,Technique,-15%,
@@ -928,17 +1064,27 @@ suppressingfire,Suppressing Fire,root,2,damage,,,Stun
 suppressingfire,Suppressing Fire,root,2,status,Stun,,
 sweep,Sweep,root,1,damage,Power,1,Physical
 sweep,Sweep,root,1,damage,Power,0.5,Physical
+sweep,Sweep,root,2,damage,,,Physical
+sweep,Sweep,root,3,status,Bleed,,
 sweepattack,Sweep Attack,root,1,damage,Power,1,Physical
 sweepkick,Sweep Kick,root,1,damage,Power,2,Stun
 sweepkick,Sweep Kick,root,1,status,Stun,,
-sweepkick,Sweep Kick,root,2,damage,,,
-swipe,Swipe,enemy,1,damage,Power,1,Physical
-swipe,Swipe,enemy,2,damage,,,
+sweepkick,Sweep Kick,root,3,damage,,,
+swipe_enemy,Shield Swipe,enemy,1,damage,Power,1,Physical
+swipe,Swipe,fight,1,damage,Power,1,Physical
+swipe,Swipe,fight,2,damage,,,
 syrette,Syrette,root,1,damage,,,
+tackle,Tackle,root,1,damage,Power,0.7,Physical;Stun
+tackle,Tackle,root,1,status,Stun,,
+tackle,Tackle,root,2,damage,,,
+tackle,Tackle,root,3,damage,,,
+takedown,Takedown,root,1,damage,Power,2.5,Physical
+takedown,Takedown,root,2,damage,,,
 tarpit,Tar Pit,root,1,damage,Power,1,Physical
 taunt,Taunt,defend,2,damage,,,
 tear,Tear,root,1,damage,Power,1.35,Physical
 tear,Tear,root,3,stat_mod,Endurance,-15%,
+telekinesis,Telekinesis,enemy,1,damage,Focus,1.33,Physical
 temper,Temper,root,1,damage,,,Physical
 temper,Temper,root,3,damage,,,
 tengu,Tengu,root,2,stat_gain,Discipline as Power and Focus while active,50%,
@@ -952,13 +1098,18 @@ terrorbite,Terror Bite,enemy,3,damage,,,
 terrorspit,Terror Spit,enemy,1,damage,,,Poison;Stun
 terrorspit,Terror Spit,enemy,1,status,Stun,,
 terrorspit,Terror Spit,enemy,1,status,Poison,,
+teslaoverload,Overload,enemy,1,damage,,,Lightning
 thaw,Thaw,enemy,1,damage,,,Ice
+thrash,Thrash,root,1,damage,Power,0.75,Physical
+thrash,Thrash,root,2,damage,,,Stun
+thrash,Thrash,root,2,status,Stun,,
 throwaxe,Throw Axe,root,1,damage,Power,0.75,Physical
 throwaxe,Throw Axe,root,2,damage,,,Physical
 throwblade,Throw Blade,fight,1,damage,Power,1,Physical
 throwblade,Throw Blade,fight,2,damage,,,
 throwknife,Throw Knife,root,1,damage,Power,1,Physical
 throwknife,Throw Knife,root,2,damage,,,
+throwknife,Throw Knife,root,3,damage,,,
 throwskull,Throw Skull,root,1,damage,Power,0.8,Physical
 throwspear,Throw Spear,root,1,damage,Power,1.35,Physical
 throwspear,Throw Spear,root,2,damage,,,
@@ -966,13 +1117,14 @@ thunderhammer,Thunder Hammer,root,1,damage,Power,1.0,Physical;Lightning
 thunderhammer,Thunder Hammer,root,2,damage,Power,2.0,Stun
 thunderhammer,Thunder Hammer,root,2,status,Stun,,
 thunderhammer,Thunder Hammer,root,3,damage,Power,0.65,Lightning
+timesavant,Time Savant,root,1,status,Haste,,
 timedcharge,Timed Charge,root,1,damage,,,Physical
 timedcharge,Timed Charge,root,2,damage,,,Stun
 timedcharge,Timed Charge,root,2,status,Stun,,
-timesavant,Time Savant,root,1,status,Haste,,
 tinker,Tinker,root,1,damage,,,Gadget
 toadcap,Toad Cap,root,1,damage,,,Poison
 toadcap,Toad Cap,root,1,status,Poison,,
+toss,Toss,defend,1,damage,,,Physical
 toxicbomb,Toxic Bomb,enemy,1,damage,,,Poison;Poison
 toxicbomb,Toxic Bomb,enemy,1,status,Poison,,
 toxicbomb,Toxic Bomb,enemy,2,damage,,,Poison;Poison
@@ -995,16 +1147,21 @@ toxicspores,Toxic Spores,enemy,3,damage,,,Poison
 toxicspores,Toxic Spores,enemy,3,status,Poison,,
 track,Track,root,2,damage,,,
 track,Track,root,3,damage,,,
+trample,Trample,enemy,1,damage,Power,0.8,Physical
+treat,Treat,fight,1,heal,,,
+tremor,Tremor,enemy,1,damage,Power,0.65,Physical
 trilaser,Tri Laser,enemy,1,damage,,,Energy;Fire
 truestrike,True Strike,root,3,damage,,,Attack
 tuneup,Tune Up,enemy,1,grant,,,
 tuneup,Tune Up,enemy,2,grant,,,
 tuneup,Tune Up,enemy,3,grant,,,
-turbo,Turbo,enemy,1,grant,,,
+turbo,turbo.bios,enemy,1,grant,,,
 ultralaser,Ultra Laser,enemy,1,damage,Power,1.5,Energy
 unload,Unload,root,1,damage,Power,0.75,Physical
 uppercut,Uppercut,root,1,damage,Power,1.5,Physical;Stun
 uppercut,Uppercut,root,1,status,Stun,,
+vampirebite,Bite,fight,1,damage,Power,0.5,Physical
+vampirebite,Bite,fight,2,damage,Power,0.5,Physical
 vengeance,Vengeance,enemy,1,damage,Focus,1.25,Lightning;Fire
 venombite,Venom Bite,root,1,damage,Power,0.5,Physical
 venombite,Venom Bite,root,1,status,Poison,3turn,
@@ -1021,26 +1178,27 @@ vinegrasp,Vine Grasp,root,1,status,Stun,,
 vinegrasp,Vine Grasp,root,2,stat_mod,Agility,-35%,
 vinegrasp,Vine Grasp,root,3,stat_mod,Speed,-35%,
 vinelash,Vine Lash,enemy,1,damage,Power,1.2,Physical
-vinelash,Vine Lash,enemy,2,damage,Power,1.2,Physical
 vinespear,Vine Spear,root,1,damage,Power,1.35,Physical
+vinespear,Vine Spear,root,2,damage,,,
+vinewhip,Vine Whip,enemy,1,damage,Power,1.2,Physical
 voidbite,Void Bite,enemy,1,damage,Power,1,Dark
 voidbite,Void Bite,enemy,1,heal,,,
 voidblast,Void Blast,enemy,1,damage,Focus,1,Dark
-voidblast,Void Blast,enemy,2,damage,Focus,1,Dark
 voidstrike,Void Strike,enemy,1,damage,Focus,1.2,Dark
 wail,Wail,root,1,damage,Focus,0.25,Sonic
+wail,Wail,root,2,damage,,,
 wallop,Wallop,enemy,1,damage,Power,1.33,Physical
-wallop,Wallop,enemy,2,damage,,,Physical
 wandstrike,Wand Strike,enemy,1,damage,Power,1,Energy
 war,War,fight,1,damage,,,Physical
-war,War,fight,2,damage,,,
+war,War,fight,3,damage,,,
 warmonger,Warmonger,root,3,damage,,,
+weakness,Dk Word: Weakness,root,1,damage,,,
 weaponsplatform,Weapons Platform,fight,2,damage,,,Attack
 weaponsplatform,Weapons Platform,fight,3,damage,,,
 whetstone,Whetstone,root,1,damage,,,Attack
 whip,Whip,fight,1,damage,Power,1.2,Physical
-whip,Whip,fight,2,damage,,,Stun
-whip,Whip,fight,2,status,Stun,,
+whip,Whip,fight,3,damage,,,Stun
+whip,Whip,fight,3,status,Stun,,
 whipshot,Whip Shot,root,1,damage,Power,0.75,Physical
 whipshot,Whip Shot,root,2,damage,Power,1,Stun
 whipshot,Whip Shot,root,2,status,Stun,,
@@ -1059,12 +1217,14 @@ wizzardrone,Wizzar Drone,root,1,summon,,,
 wound,Wound,root,1,damage,Power,1.35,Physical
 wound,Wound,root,3,stat_mod,Endurance,-15%,
 wraithstrike,Wraith Strike,fight,1,damage,Power,0.75,Physical
+wraithstrike,Wraith Strike,fight,2,damage,,,
 wrench,Wrench,fight,1,damage,Power,1,Physical
 wrench,Wrench,fight,2,damage,,,
 wrench,Wrench,fight,3,damage,,,
 wristlaser,Wrist Laser,fight,1,damage,Power,1,Energy
-wristlaser,Wrist Laser,fight,2,damage,Power,0.3,Fire
-xendrossnap,Xendros Snap,enemy,1,damage,Focus,1.5,Dark
+wristlaser,Wrist Laser,fight,3,damage,Power,0.3,Fire
+xcannon,X-Cannon,enemy,1,damage,Power,2,
+xendrossnap,Snap,enemy,1,damage,Focus,1.5,Dark
 yawn,Yawn,enemy,1,damage,Focus,4.0,Sleep
 yawn,Yawn,enemy,1,status,Sleep,,
 yawn,Yawn,enemy,1,heal,,,
@@ -1083,4 +1243,3 @@ zombiebite,Zombie Bite,root,3,damage,,,
 zonedefense,Zone Defense,root,1,damage,,,
 zonedefense,Zone Defense,root,2,damage,,,
 zonedefense,Zone Defense,root,3,damage,,,
-zonedefense,Zone Defense,root,4,damage,,,

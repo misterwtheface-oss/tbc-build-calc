@@ -3,7 +3,7 @@
    build-first view, two-root overlays (#overlay-root / #detail-overlay-root),
    statically-sized panels, pending→Confirm selection, event delegation,
    scroll-preserving refreshOverlay. Stat table per trait-and-stat-conventions.md. */
-import { computeEffective } from './engine.mjs?v=dff3a679';
+import { computeEffective } from './engine.mjs?v=53b54327';
 
 const TBC = window.TBC_DATA || { classes: [], relics: [], filters: [] };
 const $ = s => document.querySelector(s);

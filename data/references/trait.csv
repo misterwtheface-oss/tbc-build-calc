@@ -1,172 +1,458 @@
 trait_id,codename,name,short_name,type,rarity,negative,exclusions,level_1,level_2,level_3,param,link_method,candidates
-acrobatics,acrobatics,Acrobatics,Acrobatics,-,-,-,-,Agility increased by 25% when hit. Stackable. All stacks are lost when you dodge.,Adds an extra chance to try to dodge,Gain 15% turn progress when you dodge,[0.25;1.0;15.0;3;2],name,-
-adaptable,adaptable,Adaptable,Adaptable,-,-,-,-,Using SkillType.Melee and SkillType.Ranged attacks increases the damage of each other by 20%. Stacks up to 5 times.,Each stack increases piercing by 15%,Each stack decreases turn delay by 15%,[0.15;0.2;0.85;1.0;3;2],name,-
-adaptivearmor,adaptivearmor,Adaptive Armor,Adaptive Armor,-,-,-,-,Decreases damage from the highest damage type taken by 35%.,"Gain turn progress when taking damage, based on damage dealt",Adds up to highest damage taken to SkillType.Attack hits,[0.65;3;2],name,-
-airofauthority,airofauthority,Air of Authority,Authority,-,-,-,-,Cannot be directly targeted for the first 3 turns of battle.,All enemy attributes decreased by 10% for 3 turns,All ally attributes increased by 10% for 3 turns,[0.9;1.1],name,-
-ancestralbond,ancestralbond,Ancestral Bond,Ancestral,-,-,-,-,Allies gain 15% of Odrak's Endurance.,Allies gain 15% of Toughness,Allies gain 15% of Power,[2;3],name,-
-astralaffinity,astralaffinity,Astral Affinity,Astral Afn,-,-,-,-,Gain Astral stack after using Astral Magic. Stacks increase healing and damage of Nature Magic by 10%. Max 5 stacks.,Each stack increases Discipline by 10,Each stack increases Speed by 10,[0.1;10.0;2;3],name,-
-autoaid,autoaid,AutoAid,AutoAid,-,-,-,-,Automatically acts in battle. Immune to SkillType.Stun and SkillType.Sleep damage.,Increases Speed by 100% when an ally is critical HP,Gain Free Turn after Revive Beam,[1.0;2.0;3],name,-
-autodestroy,autodestroy,AutoDestroy,AutoDestroy,-,-,-,-,Automatically acts in battle. Immune to SkillType.Stun and SkillType.Sleep damage.,Increases Speed by 100% when an enemy is critical HP,50% chance to gain a Free Turn when an enemy is Downed,[1.0;2.0;50.0;3],name,-
-bearsresolve,bearsresolve,Bear's Resolve,Bear Resolve,-,-,-,-,Summon master's POW and TGH increased by +15.,-,-,[15.0],name,-
-beasttrainer,beasttrainer,Beast Trainer,Beast Trn,-,-,-,-,Deal 50% increased damage and healing to Beast targets.,Take 50% decreased damage from Beast enemies,Beast allies' SPD and TEC increased by 25% of Ghalib's DSC,[0.5;3],name,-
-berserker,berserker,Berserker,Berserker,-,-,-,-,Sacrifice 10% current HP and taunts a random enemy every turn during Frenzy.,Gain 20% Turn Progress when being hit or missing with SkillType.Attack during Frenzy,Also increases Power and Endurance by 20% for 3 turns. Stacks.,[-0.1;1.2],name,-
-blackpowder,blackpowder,Black Powder,Black Pwdr,-,-,-,-,"Deal 150% extra damage with SkillType.Ranged skills, but takes a turn to reload.",SkillType.Ranged skills gain 50% piercing,SkillType.Ranged skills gain 50% increased critical damage,[0.5;1.0;1.5;2;3],name,-
-bloodline,bloodline,Bloodline,Bloodline,-,-,-,-,"Base attributes are increased by 25%, but prevents healing from sources other than self.",Regenerate 20% of missing HP every turn,Lose 50% less Stamina when traveling through conduit space,[0.2;0.5;1.0;1.25;3;2],name,-
-bloodrage,bloodrage,Blood Rage,Blood Rage,-,-,-,-,Increases Speed and Power by 50% when at critical HP.,Adds up to 1x Power to hits when at critical HP,Always deal critical damage when at critical HP,[1.5;3;2],name,-
-bloodthirsty,bloodthirsty,Bloodthirsty,Bloodthirsty,-,-,-,-,Heal self for 15% of SkillType.Physical damage dealt.,Healing increased by up to 50% based on missing HP,Converts 10% of overhealing from Bloodthirsty into Power for 1 turn,[0.15;0.5;1.0;3;2;4],name,-
-bodyguard,bodyguard,Bodyguard,Bodyguard,-,-,-,-,"Increases Protect damage redirect up to 100%, based on ally's missing HP. Limit 1 Protect.",Ally cannot take critical damage,Ally cannot be downed by direct hits,[2;3],name,-
-cantrip,cantrip,Cantrip,Cantrip,-,-,-,-,"All SkillType.Spell skills can be used as a Bonus Action, but cannot gain Free Turns.",Counter with Wither after being targeted by a SkillType.Melee skill,"Whenever you would gain a Free Turn, increase Focus by 20% instead",[0.2;1.0;2;3;7],name,-
-chaosstorm,chaosstorm,Chaos Storm,Chaos Storm,-,-,-,-,"When at maximum MP, drains 100% of MP to deal SkillType.Lightning damage to all enemies based on MP. Prevents MP gain until next turn.",Take 35% less damage while exhausted,Retain 25% of MP,[0.001;0.05;0.42;0.5;0.65;0.75;1.0;1.5;2.0;2],name,-
-combohitter,combohitter,Combo Hitter,Combo,-,-,-,-,Gain Combo stack after using SkillType.Attack skills. Each stack increases SkillType.Attack damage by 10%. Max 5 stacks.,Each stack increases Technique by +10,Each stack increases Speed by +10,[0.1;10.0;2;3],name,-
-combust,combust,Combust,Combust,-,-,-,-,Deals 0.4x Focus SkillType.Fire damage for each Overheat stack to all enemies when Downed. Consumes Overheat. Cannot miss.,"Deal 0.1x Focus SkillType.Fire damage over time for each Overheat stack, after both Zane and enemy turns",Revive when an enemy is Downed,[0.1;0.25;0.3;0.4;0.5;0.7;0.8;1.0;1.8;2.1;2.6;2.9;3.15;2;3],name,-
-concealedblades,concealedblades,Concealed Blades,Blades,-,-,-,-,Each Blade stack decreases turn delay of Blade skills. Gain 1 stack at start of turn. Stacks 4 times. Start battle with max stacks.,Stacks 6 times,Gain 2 stacks per turn,[0.85;1.0;4.0;6.0;2;3],name,-
-coolingsystems,coolingsystems,Cooling Systems,Cooling Sys,-,-,-,-,Hits deal an extra 50% SkillType.Ice damage.,Applies to allies at half strength,Added damage ignores 50% of Toughness and Discipline,[0.25;0.5;1.0;2;3],name,-
-counter,counter,Counter,Counter,-,-,-,-,Counterattack for 0.65x Power after being targeted by a SkillType.Melee skill.,Counterattack cannot miss,Counterattack always critical,[2;3],name,-
-coveringfire,coveringfire,Covering Fire,CvrFire,-,-,-,-,"Automatically attacks front row ally's target, if possible, whenever they act.",Ally deals 15% more damage,Ally always hits,[0.15;0.25;0.5;1.0;36.0;3;2],name,-
-debt,debt,Debt,Debt,-,-,-,-,Deals 0.5x Power SkillType.Sonic damage every turn to affected target. Cannot be resisted. Stacks. Ends if OWNER.NAME is downed.,Decreases target's damage dealt by 5% per stack,Pierces 50% more defenses,[0.95;2],name,-
-detectthreats,detectthreats,Detect Threats,Det. Thrt,-,-,-,-,"When entering battle, decrease enemy damage dealt by 35% for 1 turn.",Affected enemies have 50% reduced chance to hit,Affected enemies cannot critically hit,[0.5;0.65;2;3],name,-
-devilsmark,devilsmark,Devil's Mark,Dvl Mark,-,-,-,-,"After applying SkillType.Debuff, target takes 0.5x Focus SkillType.Dark damage next turn. Max 3 stacks.",Max stacks increased to 5,Each stack increases Devil's Mark damage by 10%,[0.1;1.0;3],name,-
-emergencycare,emergencycare,Emergency Care,Emergency Care,-,-,-,-,50% increased SkillType.Healing strength and Speed when an ally is critical.,Heals Supported allies for 0.2x Focus every turn,Free Turn when ally is Downed,[0.2;0.5;1.0;2.5;3;2],name,-
-enchantedblade,enchantedblade,Enchanted Blade,Enchant Bld,-,-,-,-,Deal up to current MP as SkillType.Energy damage with SkillType.Attack skills but lose 10% MP.,Damage pierces 50% of defenses,Gain permanent True Strike,[0.5;0.9;1.0;3;2],name,-
-enchantspear,enchantspear,Enchant Spear,Enchant Spr,-,-,-,-,"After using a SkillType.Spell skill, gain a stack of Enchant Spear, max 5. Next Vine Spear consumes all stacks to deal 1x FCS SkillType.Energy damage per stack.",Added damage ignores defenses,Each stack has 50% chance to not be consumed,-,name,-
-ancientpower,ancientpower,Ancient Power,Ancient Pwr,-,-,-,-,"When using a SkillType.Spell skill or hit by non SkillType.Physical damage, Focus is increased by 33% for 3 turns. Stacks 5 times.",-,-,[0.2;1.33],name,-
-ancientrage,ancientrage,Ancient Rage,Ancient Rage,-,-,-,-,Gain 15% increased Power for 3 turns when hit by damage.,-,-,[1.15],name,-
-ancientshield,ancientshield,Ancient Shield,Ancient Shld,-,-,-,-,Take 50% reduced damage when at critical HP.,-,-,[0.5],name,-
-ancientspeed,ancientspeed,Ancient Speed,Ancient Speed,-,-,-,-,Gain 15% increased Speed for 3 turns when hit by damage.,-,-,[1.15],name,-
-awakenhead,awakenhead,Awaken Twin,Awaken Twin,-,-,-,-,Awakens one of the twins' heads.,-,-,[0.25;0.5;0.75;0.95;2],size-unique,-
-barricadeform,barricadeform,Barricade Form,Barricade,-,-,-,-,Body has changed into Barricade form. Speed increased.,-,-,[0.5;0.6;1.0;1.25],name,-
-blitzkrieg,blitzkrieg,Blitzkrieg,Blitzkrieg,-,-,-,-,"Activates at less than 50% HP. Increases Focus and Speed, but decreases Toughness. Grants 3 turns.",-,-,[0.01;0.05;0.07;0.25;0.3;0.5;0.6;0.7;0.75;1.0;1.5;2.0;2.5;3.5],name,-
-burningskin,burningskin,Burning Skin,Burning Skin,-,-,-,-,"When hit by a SkillType.Melee Attack, return 1x Focus SkillType.Fire damage to attacker.",-,-,-,name,-
-cencomforcefield,cencomforcefield,Forcefield,Forcefield,-,-,-,-,"Blocks up to 5x END damage, and returns SkillType.Energy damage to melee attackers based on END.",-,-,[0.4;0.42;0.5;1.5;2.5;5.0;5;2;3;4],size+sim,-
-championnexus,championnexus,Champion Nexus,Champion Nexus,-,-,-,-,Allies cannot bleed out. Gain 50% of ally's attributes on their death.,-,-,-,name,-
-corrosiveblood,corrosiveblood,Corrosive Blood,Corrosive,-,-,-,-,"When hit by a SkillType.Melee Attack, poison the attacker.",-,-,[0.5;0.9;1.0;1.5;2;3;4],name,-
-counterwithfight,counterwithfight,Counter,Counter,-,-,-,-,Counter attacks with fight skill after being targeted by a melee skill.,-,-,[2;7],size+sim,-
-electrified,electrified,Electrified,Electrified,-,-,-,-,"When hit by a SkillType.Melee Attack, return 1x Focus SkillType.Lightning damage to attacker.",-,-,-,name,-
-frozenshell,frozenshell,Frozen Shell,Frozen Shell,-,-,-,-,"When hit by a SkillType.Melee Attack, reduce attacker's speed. Breaks after taking 25% HP damage.",-,-,[0.5;0.75],name,-
-growthspores,growthspores,Growth Spores,Growth Spr,-,-,-,-,"Heals all allies for 1x Focus and gives all allies +50 FCS, POW and SPD for 3 turns when downed.",-,-,[0.2;0.33;50.0],name,-
-hoard,hoard,Hoard,Hoard,-,-,-,-,Allies cannot bleed out. Gain 20% of ally's Focus and Endurance on their death.,-,-,[0.2],name,-
-icyspikes,icyspikes,Icy Spikes,Icy Spikes,-,-,-,-,"When hit by a SkillType.Melee Attack, return 50% of damage received as SkillType.Ice damage to attacker.",-,-,[0.5],name,-
-infernalheat,infernalheat,Infernal Heat,Heat,-,-,-,-,Gain Focus and Endurance at start of turn.,-,-,[0.05;25.0],name,-
-lethaltoxicity,lethaltoxicity,Lethal Toxicity,Toxicity,-,-,-,-,"When hit by a SkillType.Melee Attack, badly poison the attacker.",-,-,[0.2;0.8],name,-
-livingsnowforms,livingsnowforms,Snow Drift,Snow Drift,-,-,-,-,Living snow changes forms at certain times.,-,-,[0.5;0.6;0.8;1.0;1.05;3;2],size+sim,-
-magmabeastforms,magmabeastforms,Rock Shell,Rock Shell,-,-,-,-,Magma Beast changes forms when its rock shell is broken.,-,-,[0.5;5.0;2;3;4],size-unique,-
-magmaspray,magmaspray,Magma Spray,Magma Spray,-,-,-,-,"At start of next turn, hit a random enemy with ranged SkillType.Fire damage.",-,-,[0.05;0.8;1.0;4.0;5.0],name,-
-mechshield,mechshield,Mech Shield,Mech Shld,-,-,-,-,Blocks damage and reflects SkillType.Ranged attacks.,-,-,[0.5;0.6;5;2;3;4],name,-
-overclocked,overclocked,Overclocked,Overclocked,-,-,-,-,Gain +18 Speed and Focus every turn.,-,-,-,name,-
-poisonpollen,poisonpollen,Green Pollen,Grn Pollen,-,-,-,-,Take 15% of current HP as SkillType.Poison damage every turn. Spreads to another ally or enemy every turn.,-,-,[0.05;0.15],size+sim,-
-psibarrier,psibarrier,Psi Barrier,Psi Barrier,-,-,-,-,Blocks up to 5x Focus direct damage taken by the party. Activates at battle start.,-,-,[0.25;0.5;1.5;40.0],name,-
-reactionary,reactionary,Reactionary,Reactionary,-,-,-,-,"40% chance to counterattack with fight skill after being hit by a melee skill, 100% if it was critical. Gain a free turn when an ally is downed.",-,-,[40.0;2;7],name,-
-redpollen,redpollen,Red Pollen,Red Pollen,-,-,-,-,Damage taken increased by 15%. Spreads to another ally or enemy every turn.,-,-,[0.15;0.95],name,-
-rockarmor,rockarmor,Rock Armor,Rock Armor,-,-,-,-,Take 25% reduced damage when at critical HP.,-,-,[0.75],name,-
-rockshell,rockshell,Rock Shell,Rock Shell,-,-,-,-,"Once per battle, prevents all damage and heals 50% of HP. Activates when at critical HP.",-,-,[0.25;0.5;1.0;5;2;3;4],name,-
-shattershell,shattershell,Shatter Shell,Shatter Shell,-,-,-,-,"Removes Frozen Blob's frozen shell, increasing its speed and focus, decreasing its toughness, and dealing SkillType.Ice damage.",-,-,[0.5;0.7;0.9;1.0;3.0],name,-
-solarpower,solarpower,Solar Power,Solar Power,-,-,-,-,Gain +25% to focus and +30 to speed after every turn.,-,-,[1.25;30.0],name,-
-soulnexus,soulnexus,Soul Nexus,Soul Nexus,-,-,-,-,Allies cannot bleed out. Gain 50% of ally's Power and Endurance on their death.,-,-,[0.2],name,-
-spectral,spectral,Spectral,Intangible,-,-,-,-,Becomes impervious to damage for 1 turn after being hit.,-,-,[0.25;0.5;0.8],manual,-
-spidergrowth,spidergrowth,Spider Growth,Spider Growth,-,-,-,-,"Gain Speed, Endurance, Power, and Focus after every turn.",-,-,[10.0;15.0;18.0;6],name,-
-spidermother,spidermother,Mother's Rage,Mother's Rage,-,-,-,-,Gain Power and counter attack with Sweep Attack whenever a Spiderling or Egg is killed.,-,-,[20.0],size+sim,-
-spikybody,spikybody,Spiky Body,Spiky,-,-,-,-,"When hit by a SkillType.Melee Attack, return SkillType.Physical damage to attacker based on Toughness.",-,-,[0.5],name,-
-stunspores,stunspores,Stun Spores,Stun Spores,-,-,-,-,Inflicts 0.75x POW SkillType.Stun damage to all enemies.,-,-,[0.5],name,-
-tentacleshield,tentacleshield,Tentacle Shield,Tentacle Shld,-,-,-,-,Take 35% reduced damage for each living Tentacle.,-,-,[0.65],name,-
-thorned,thorned,Thorned,Thorned,-,-,-,-,"When hit by a SkillType.Melee Attack, return SkillType.Physical damage to attacker based on Toughness.",-,-,-,name,-
-toxicburst,toxicburst,Toxic Burst,Toxic Burst,-,-,-,-,Poisons all enemies when Downed.,-,-,[0.2;0.5;1.0;1.5;3;2;4],name,-
-toxicskin,toxicskin,Toxic Skin,Toxic Skin,-,-,-,-,"When hit by a SkillType.Melee Attack, poison the attacker.",-,-,[0.1],name,-
-turbocharge,TurboCharge,Turbo Charge,Turbo,-,-,-,-,Gain +20 speed every turn.,-,-,[20.0],size-unique,-
-unstablepoison,unstablepoison,Burst,Burst,-,-,-,-,Poisons all enemies when Downed.,-,-,[0.04;0.5;0.65;0.98;1.0;1.03;1.5;3;2;4],FLAG:Racketeer|Savagery|Defend|Order Up!|Burst,Racketeer|Savagery|Defend|Order Up!|Burst
-weakpollen,weakpollen,Blue Pollen,Blue Pollen,-,-,-,-,Power decreased by 15%. Spreads to another ally or enemy every turn.,-,-,[0.15;0.85],size+sim,-
-wellofsouls,wellofsouls,Well of Souls,Well of Souls,-,-,-,-,Gain +25% Speed and Focus and 35% turn progress when an ally is downed.,-,-,[0.35;1.25],name,-
-xendrospod,xendrospod,Soul Pod,Soul Pod,-,-,-,-,Blocks all damage.,-,-,[1.0;3.0;6.0;25.0;5],size+sim,-
-zombieburst,zombieburst,Zombie Burst,Zombie Burst,-,-,-,-,Poisons and confuses 3 enemies when Downed.,-,-,[0.5;1.0;1.5;7;3;2;4],name,-
-energybody,energybody,Energy Body,Energy Body,-,-,-,-,Immune to SkillType.Energy damage and effects from SkillType.Energy skills.,Take 50% decreased damage from SkillType.Fire SkillType.Lightning and SkillType.Ice,"When hit by a SkillType.Melee attack, return 1x FCS SkillType.Energy damage to attacker",[0.2;0.5;3;2;4],name,-
-entertainer,entertainer,Entertainer,Entertainer,-,-,-,-,Gain +10 Technique after every skill use.,Allies regenerate MP after OWNER.NAME gets a critical hit,Allies are healed for 5% of their Max HP after OWNER.NAME gets a critical hit,[0.05;10.0;2;3],name,-
-envenom,envenom,Envenom,Envenom,-,-,-,-,SkillType.Attack skills deal up to 10% Max HP SkillType.Poison damage each turn for 3 turns. Stacks 3 times.,Decreases target Technique by 15% per stack,Decreases target Power by 15% per stack,[0.1;0.85;2;3],name,-
-erratic,erratic,Erratic,Erratic,-,-,-,-,35% chance to lose control on turn start. Lasts 3 turns.,35% increased direct damage dealt while active,Decreased turn delay while active,[0.35;0.5;35.0;2],name,-
-falconsvision,falconsvision,Falcon's Vision,Flcn Vision,-,-,-,-,Summon master's TEC and FCS increased by +15.,-,-,[15.0],name,-
-feud,feud,Feud,Feud,-,-,-,-,Taunt also hits adjacent enemies.,Gain +50 Power for each Taunted enemy.,Always hit Taunted enemies,[3],name,-
-fightingspirit,fightingspirit,Fighting Spirit,Fighting Spirit,-,-,-,-,Take 50% decreased damage when at critical HP.,"Regenerate 10-20% of Max HP when critical, regenerating more when at lower HP",Dispel one SkillType.Debuff when critical,[0.05;0.15;0.5;1.0;2;3],name,-
-fightorflight,fightorflight,Fight Or Flight,FightOrFlight,-,-,-,-,Speed greatly increased when critical HP.,-,-,[1.0;2.5],name,-
-firesafety,firesafety,Fire Safety,Fire Sfty,-,-,-,-,Allies have 50% chance to dodge SkillType.Fire damage.,Taken SkillType.Fire damage cannot critically hit,Decreases taken SkillType.Fire damage by 35%,[0.5;0.65;50.0;3;2],name,-
-fireteam,fireteam,Fire Team,Fire Team,-,-,-,-,Automatically fire Pulse Rifle at the same target when an ally in the same row as Carmen uses a SkillType.Ranged attack.,Pulse Rifle deals 15% increased damage,Ally's attack is always a critical hit,[0.15;2;3],name,-
-firewall,firewall,Firewall,Firewall,-,-,-,-,Start battle with 3 Resist and gain 1 Resist every turn.,Gain 1 stack of RAM when resisting a SkillType.Debuff,Deal 1x Focus SkillType.Fire damage to attacker when resisting a SkillType.Debuff,[3;2],name,-
-firstresponder,firstresponder,First Responder,1st Rspndr,-,-,-,-,Gain 50% increased Speed if an ally is critical HP.,"Automatically use Protect on critical HP allies, if possible",Gain a Free Turn when an non-summon ally is Downed,[1.5;2;7;3],name,-
-firsttofight,firsttofight,First to Fight,First to Fight,-,-,-,-,Gain 50% turn progress at start of battle.,25% increased damage for first turn,Cannot miss during first turn,[0.1;0.25;1.2;50.0;3;2],name,-
-flashfreeze,flashfreeze,Flash Freeze,Flash Frz,-,-,-,-,"Once per battle, prevents all damage and heals 50% of HP. Activates when at critical HP.",Deals 0.5x Focus damage when hit by SkillType.Attack skills,Grants Free Turn on end,[0.25;0.5;2],name,-
-flickering,flickering,Flickering,Flickering,-,-,-,-,Sacrifices 10% of current HP at start of turn.,Passive MP regen rate tripled,Gain +10 Focus whenever OWNER.NAME sacrifices HP. Stacks up to 10 times.,[0.1;3.0;10.0;2;3;10],name,-
-footballpads,footballpads,Football Pads,FBallPads,-,-,-,-,50% Chance to negate SkillType.Physical hits taken.,Reduces HP damage taken by 20%,Cannot be critically hit,[0.8;50.0;3;2],name,-
-forgeborn,forgeborn,Forgeborn,Forgeborn,-,-,-,-,Decreases SkillType.Fire damage taken by 90%.,Convert SkillType.Fire damage taken into restored MP,"Convert SkillType.Fire damage taken into a bonus to all attributes, up to 200%",[5],name,-
-fortify,fortify,Fortify,Fortify,-,-,-,-,Ally directly in front of OWNER.NAME gains 35% of OWNER.NAME's attributes.,Ally's MP regen is doubled,Ally gains 1 Resist per turn,[0.25;0.35;0.5;1.0;36.0;3;2],name,-
-frostbite,frostbite,Frostbite,Frostbite,-,-,-,-,Apply Frostbite with SkillType.Ice damage. Each stack deals up to 15 SkillType.Ice damage whenever target is hit by SkillType.Physical damage. Max 10 stacks.,Each stack decreases Toughness by 10%,"At max stacks, all damage taken is critical",[0.9;15.0;2;3],name,-
-gamblersluck,gamblersluck,Gambler's Luck,Gamblr Luck,-,-,-,-,Critical hit chance increased by 25% when dealing non-crit damage. Stackable. All stacks lost when landing a crit.,Increased to 35% per stack,Critical hit damage increased by 50%,[0.5;1.25;1.35;3;2],name,-
-guardimp,guardimp,Guard Imp,Guard Imp,-,-,-,-,Bound Imp takes 35% of incoming damage.,Imp takes 50% of incoming damage,Imp counter attacks when hit,[3],name,-
-heartymeal,heartymeal,Hearty Meal,Hearty Ml,-,-,-,-,Served Meals heal target ally for 25% missing HP for three turns.,Ally gains 25% increased attributes,Ally gains +350 Max HP,[0.25;1.0;1.25;3;2],name,-
-hellishvigor,hellishvigor,Hellish Vigor,Hell Vigor,-,-,-,-,Adds up to 1x OWNER.NAME's Focus to Bound Imp's damage for 3 turns after binding.,Imp deals 50% increased damage,Imp always deals critical damage,[0.5;1.0;3],name,-
-beast,beast,Beast's Rage,Beast,-,-,-,-,Increases Speed and Power when HP is critical.,-,-,[0.1;2.0;2.5],size+sim,-
-demon,demon,Demon Shield,Demon,-,-,-,-,Dispel a buff and gain a stack of Demon Shield on melee hits.,-,-,[0.1],size+sim,-
-plant,plant,Photosynthesis,Plant,-,-,-,-,"Weakness to SkillType.Ice damage, but small HP regen per turn.",-,-,[0.05;0.1;0.5;1.0],FLAG:Ambidextrous|Revitalizer|Heavy Handed|Toad Cap|defrag.exe,Ambidextrous|Revitalizer|Heavy Handed|Toad Cap|defrag.exe
-honor,honor,Honor,Honor,-,-,-,-,Taking Redirect damage increases damage dealt by 10%. Loses some stacks each turn.,Increases Power by +10 per stack,Increases Technique by +10 per stack,[0.1;10.0;50.0;2;3],name,-
-hunterstance,hunterstance,Hunter Stance,Hunter Stnc,-,-,-,-,Stance. Counterattack for 1x Power when targeted by SkillType.Melee skills. Active while in front row.,Adds up to 1x Technique to hits with SkillType.Attack skills,Increases piercing by 50% for SkillType.Attack skills while active,[0.5;0.8;1.0;2;8;3;6;7;5],name,-
-hydraulicsuit,hydraulicsuit,Hydraulic Suit,Hyd.Suit,-,-,-,-,Increase Power by +25 for each SkillType.Attack use.,50% increased chance to hit with SkillType.Attack skills,Reduce turn delay with SkillType.Attack skills by 35%,[0.65;1.0;1.5;25.0;3;2],name,-
-hypnoticpresence,hypnoticpresence,Hypnotic Presence,Hypno Prsnce,-,-,-,-,Enemies take 1.75x Technique SkillType.Sleep damage before every turn.,Decreases dodge chance by up to 50% based on Sleep,Increases damage taken by up to 35% based on Sleep,[0.35;0.5;1.0;1.75;2;3],name,-
-innerpeace,innerpeace,Inner Peace,Inner Peace,-,-,-,-,Regenerate 5-10% of max HP at the start of every turn.,SkillType.MP damage taken decreased by 75%,Lose 25% less Stamina when traveling through conduit space portals,[0.05;0.25;0.75;2;3],name,-
-inspirational,inspirational,Inspirational,Inspirational,-,-,-,-,Allies affected by SkillType.Song skills gain 0.1x OWNER.NAME's Technique as MP every turn.,Adds up to 0.20x Technique damage to ally skills,Ally skills have 10% decreased turn delay,[0.1;0.2;0.9;1.0;2;3],name,-
-interest,interest,Interest,Interest,-,-,-,-,Gain 25% of damage done by Debt as healing.,Gain 25% of the healing gained as Toughness up to +100,Gain 25% of the healing gained as Power up to +100,-,name,-
-ironwill,ironwill,Iron Will,Iron Will,-,-,-,-,Take 50% decreased damage when at critical HP.,Take 50% decreased SkillType.Stun and SkillType.Sleep damage,"Once per battle, revive self at 50% HP the turn after being downed",[0.5;2],name,-
-junkarmor,junkarmor,Junk Armor,Junk Armor,-,-,-,-,Negates SkillType.Physical damage taken. Three uses.,Regain full uses after Transform,Restores other SkillType.Gadget skills on use,[0.1;3;2],name,-
-justice,justice,Justice,Justice,-,-,-,-,Gain 50% increased Speed if an ally is critical.,Gain 50% increased Technique if an ally is critical,Damage gains 50% piercing if an ally is critical,[0.5;1.0;1.5;2;3],name,-
-lawman,lawman,Lawman,Lawman,-,-,-,-,Enemies become Lawbreakers after targeting your party.,Adds up to 0.5x OWNER.NAME's TEC to damage on hits against Lawbreakers,Allies always hit Lawbreakers,[0.5;3],name,-
-lifesupportsystem,lifesupportsystem,Life Support System,Life Support,-,-,-,-,Regenerate 10% of missing HP at the start of every turn.,Removes one debuff,Lingers when using Transform,[0.1;3;2],name,-
-liquidmetal,liquidmetal,Liquid Metal,Liquid Mtl,-,-,-,-,"Take 60% decreased SkillType.Physical and SkillType.Stun damage, but 2x damage from SkillType.Fire and SkillType.Ice.","When hit by a SkillType.Melee attack, return 2x TGH SkillType.Stun damage to attacker",Stamina loss decreased by 75%,[0.4;1.0;2;3],name,-
-luminous,luminous,Luminous,Luminous,-,-,-,-,Dodge chance increased by 50%.,Increases hit chance and critical hit chance by 35%,Adjacent allies' dodge chance increased by 25%,[0.65;1.25;1.35;1.5;2;3],name,-
-macuahuitl,macuahuitl,Macuahuitl,Macuahuitl,-,-,-,-,Hits with SkillType.Attack skills cause 50% SkillType.Physical damage over 3 turns. Stacks.,Deals 5% more damage per stack,Damage can critically hit,[0.05;0.5;1.0;3;2;4],name,-
-manifestation,manifestation,Manifestation,Manifest,-,-,-,-,Increases Toughness and Endurance by 35% each time an ally is Downed. Max 5 stacks.,Heal 20% Max HP when an ally is Downed,Max 10 stacks,[0.2;0.35;1.0;5.0;10.0;2;3],name,-
-mantra,mantra,Mantra,Mantra,-,-,-,-,Increases Focus by +15 before every turn.,Restores 5% of max HP at the start of turn,Gain 1 Resist every turn,[0.05;15.0;2;3],name,-
-markedtarget,markedtarget,Marked Target,Marked Target,-,-,-,-,Random enemy becomes Marked. Can only target that enemy but deal 50% more damage.,Counterattack Marked enemy after every turn,Always hit Marked enemy,[1.5;3;2],name,-
-mentalfortress,mentalfortress,Mental Fortress,Mental Frt,-,-,-,-,Allies gain 50% of Cain's Wisdom.,Reduces MP damage taken by 50% for allies,Doubles MP regeneration for allies,[0.5;2;3],name,-
-mentalist,mentalist,Mentalist,Mentalist,-,-,-,-,SkillType.Debuff effects cannot be resisted or dispelled when applied by OWNER.NAME to sleeping targets.,SkillType.Buff and SkillType.Debuff effects last one extra turn,"When any enemy falls asleep, gain +15 TEC, up to 5 stacks",[1.0;15.0;2;3],name,-
-midnightcurse,midnightcurse,Midnight Curse,Midnight Crs,-,-,-,-,"Lose control, but gain Rip and Tear skills and 50% increased attributes, after 3 turns.",35% chance to repeat SkillType.Attack skills,Gain Free Turn when activated,[1.5;35.0;3;2],name,-
-monkeysguile,monkeysguile,Monkey's Guile,Mnky Guile,-,-,-,-,Summon master's AGI and SPD increased by +15.,-,-,[15.0],name,-
-mortalsin,mortalsin,Mortal Sin,Sin,-,-,-,-,"Gain 2 Sin after using SkillType.Attack skills. Each stack adds up to 0.15x Focus SkillType.Dark damage to SkillType.Attack hits, but increases damage taken by 10%.",Each stack increases SkillType.Attack damage by 5%,Each stack increases Speed by +5,[0.05;0.1;0.15;5.0;3;2],name,-
-mun8,mun8,MU-N8,MU-N8,-,-,-,-,Allies lose one SkillType.Debuff effect every turn.,SkillType.Poison damage taken by allies reduced by 50%,Allies gain 1 Resist after their turn,[0.5;2;3],name,-
-musicalrhapsody,musicalrhapsody,Musical Rhapsody,Rhapsody,-,-,-,-,"Lose -25% Technique after each turn, up to -50%. Gain 50% increased Technique after using a Song skill.",50% chance to not lose Technique each turn,Songs no longer cost MP,-,name,-
-mutatingdna,mutatingdna,Mutating DNA,MutantDNA,-,-,-,-,"Every turn, gain +25 to a random attribute for 3 turns. Stacks.",Increases 3 attributes,Increases 5 attributes,[25.0;2],name,-
-natureaffinity,natureaffinity,Nature Affinity,Nature Afn,-,-,-,-,Gain Nature stack after using Nature Magic. Stacks decreases turn delay for Astral Magic. Max 5 stacks.,Each stack increases Toughness by 10,Each stack increases Endurance by 10,[0.85;1.0;10.0;2;3],name,-
-neurotoxin,neurotoxin,Neurotoxin,Neurotoxin,-,-,-,-,Apply stack to target on SkillType.Attack skill hits. Target takes 10% Max HP SkillType.Poison damage after each turn for 3 turns.,Target agility reduced by 15% per stack,Target speed reduced by 15% per stack,[0.1;0.85;3;2],name,-
-noncombatant,noncombatant,Non-Combatant,Non-Combatant,-,-,-,-,Cannot be directly targeted by enemies for 5 turns or until targeting an enemy.,25% increased Toughness while active,25% increased Discipline while active,[1.25;2;3],name,-
-nosell,nosell,No-Sell,No-Sell,-,-,-,-,"The first time Zeke is critical, blocks up to 50% Max HP damage from hits.",Dispels all SkillType.Debuff,Fully charges Finisher,[0.25;0.5;0.95;2;3;4],name,-
-nuisance,nuisance,Nuisance,Nuisance,-,-,-,-,Redirects 50% of damage taken to strongest nearby ally.,Taunt interrupted enemies for one turn,50% chance to dodge taunted enemies,[0.05;0.5;50.0;2;7;3],name,-
-nullify,nullify,Nullify,Nullify,-,-,-,-,Reduces SkillType.Fire SkillType.Lightning and SkillType.Ice damage taken by 60%.,Also reduces SkillType.MP SkillType.Stun and SkillType.Sleep damage,Applies to allies at half strength,[0.4;0.7;2;3],name,-
-packleader,packleader,Pack Leader,Pack Leader,-,-,-,-,"When Ghalib gains a Free Turn, it is transferred to his currently deployed Menagerie Beasts, if possible.","When targeted by a SkillType.Melee skill, Ghalib's summon counter attacks","Ghalib's DSC increased by +15 for each Beast ally, including summons",[2;7],name,-
-parmula,parmula,Parmula,Parmula,-,-,-,-,50% Chance to use MP to negate SkillType.Physical hits taken.,Counter with Gladius if Parmula negates damage,Counter with Gladius if any hit is dodged,[50.0;2;7;3],name,-
-piety,piety,Piety,Piety,-,-,-,-,Each SkillType.Holy skill use increases Focus by 10% of Discipline. Max 5 stacks.,Each SkillType.Holy skill use increases Discipline by 20%,Each cast counts twice,[0.1;1.1;2],name,-
-plague,plague,Plague,Plague,-,-,-,-,Deals 0.25x Focus SkillType.Poison damage over time for 3 turns. Affects additional target every turn.,Affects additional target every turn,Lasts until dispelled,[2;3;4],name,-
-powerarmor,powerarmor,Power Armor,Power Armor,-,-,-,-,Use MP to nullify incoming damage under 15% of current HP.,Decreases damage from the highest damage type taken by 30%,The first fatal damage received after every turn is nullified,[0.15;0.7;2;3],name,-
-predator,predator,Predator,Predator,-,-,-,-,Increases Power by up to 100% based on current health.,Increases Technique by up to 100%,Increases Speed by up to 100%,-,name,-
-primalinstinct,primalinstinct,Primal Instinct,Prml Instinct,-,-,-,-,Gain 50% turn progress at start of battle.,Gain 50% increased chance to hit for first turn,Gain 50% increased critical damage for first turn,-,name,-
-protonetics,protonetics,Protonetics,Protonetics,-,-,-,-,Lose 25% less Stamina when traveling through conduit space. Take 10% Max HP SkillType.Physical damage every turn.,Decreases SkillType.Stun and SkillType.Sleep damage taken by 25%,Reduce duration of SkillType.Debuff to 1,[0.1;0.25;0.75;2;3],name,-
-quantummechanics,quantummechanics,Quantum Mechanics,Quantum Mech.,-,-,-,-,Gain Free Turn when using Transform.,Decreased turn delay after Transform,Increases Speed by +10 every turn,[10.0;35.0;3;2],name,-
-quickdraw,quickdraw,Quick Draw,Quick Draw,-,-,-,-,Shoot a random enemy at the beginning of every turn.,Taunts target on hit,Hits two enemies,-,name,-
-r3gnx,r3gnx,R3Gn-X,R3Gn-X,-,-,-,-,"Restores up to 13% Max HP every turn based on missing HP, even if downed. Prevents Bleedout.",Increases Endurance every turn based on amount healed,Increases Toughness every turn based on amount healed,[0.5;4.0;2;3],name,-
-racketeer,racketeer,Racketeer,Racketeer,-,-,-,-,OWNER.NAME steals 10% of all attributes from allies he Protects.,OWNER.NAME steals 10% of all attributes from enemies he Extorts,Take 50% less damage from Extorted enemies,[0.5;0.9;3;2],name,-
-rage,rage,Rage,Rage,-,-,-,-,"At 3 Reckless Attack stacks, gain 35% increased Power and Toughness for 3 turns, and remove all Reckless Attack stacks.",All taken damage is converted to SkillType.Physical damage,Increases damage dealt by 25%,[0.15;0.25;1.35;3;2;5],name,-
-rallyingpresence,rallyingpresence,Rallying Presence,Rallying Pres.,-,-,-,-,"When entering battle, increases all allies' Speed and Technique by 25% for 3 turns.",Increases Power and Toughness by 25%,Heals allies for 10% of Max HP after every turn,[0.1;1.25;2;3],name,-
-ram,ram,RAM,RAM,-,-,-,-,"Gain one stack for each SkillType.Buff or SkillType.Debuff dispelled by Hack or Reprogram, lasting 3 turns. Increases Focus by +10 per stack.",Increases Speed by +10 per stack,Gain one stack before every turn,[10.0;2;3],name,-
-regeneration,regeneration,Regeneration,Regeneration,-,-,-,-,Regenerate 20% of missing HP every turn. Prevented by damage over time.,Chance to dispel one SkillType.Debuff,Ignores one damage over time effect,[0.2;1.0;35.0;3;2],name,-
-reservebattery,reservebattery,Reserve Battery,Reserve Battery,-,-,-,-,Doubles MP Regeneration per turn.,Restores 5-10% Max HP at the start every turn,"Once per battle, skip the turn after being downed to revive self at 50% HP",[0.05;0.5;3;2],name,-
-resolve,resolve,Resolve,Resolve,-,-,-,-,Toughness increased by +15 when hit or taking self damage. Stacks up to 10 times.,Endurance increased by +10 per stack,Critical hit chance increased by 25% per stack,[1.25;10.0;15.0;2;3],name,-
-senseweakness,senseweakness,Sense Weakness,Sense Wkns,-,-,-,-,"Can view enemy HP, MP, and Attributes in the status menu.",Critical HP enemies take 25% more damage,Critical HP enemies cannot dodge,[0.25;2;3],name,-
-serve,serve,Serve,Serve,-,-,-,-,Protected allies gain 20% of of OWNER.NAME's attributes.,Protected allies gain 25% increased SkillType.Healing received,Use MP to counter with Pistol when Protected ally is targeted.,[0.2;0.25;2;7],name,-
-snakebitecoating,snakebitecoating,Snake Bite Coating,Snk Bite Coat,-,-,-,-,Iana's SkillType.Attack skills cause 10% HP SkillType.Poison damage over time for 3 turns. Stacks 3 times.,Decreases target Agility by 15% per stack,Decreases target Speed by 15% per stack,[0.1;0.85;2;3],name,-
-snapback,snapback,Snapback,Counter,-,-,-,-,Counter with Venom Bite after being targeted by a SkillType.Melee skill.,Counter with Thrash if possible,Counters cannot miss,[2;3],FLAG:Toxic Skin|Enraged Beasts|Clouded Vision|Blinding Powder|Counter,Toxic Skin|Enraged Beasts|Clouded Vision|Blinding Powder|Counter
-souleater,souleater,Soul Eater,Soul Eater,-,-,-,-,Drain Life steals Power equal to 0.5x Focus. Limit one. Weaker vs Boss.,Also steals Toughness,Also steals Endurance,-,name,-
-spritely,spritely,Spritely,Spritely,-,-,-,-,Agility increased by 25% when hit. Stackable. All stacks are lost when you dodge.,Immune to SkillType.Sleep damage,Agility cannot be reduced below base,[0.25;1.0;2;3],name,-
-squadsupport,squadsupport,Squad Support,Squad Support,-,-,-,-,"Automatically Supports adjacent allies, sharing 25% of your attributes with them.",Supported allies deal 15% more damage,Heals Supported allies for 10% Max HP after every turn,[0.1;0.15;0.25;2;3],name,-
-tacticaladvantage,tacticaladvantage,Tactical Advantage,Tactical Adv.,-,-,-,-,"Whenever OWNER.NAME would gain a Free Turn, increase Wisdom by 25% instead. Stacks.",Adjacent allies lose one SkillType.Debuff,Adjacent allies gain 25% turn progress,[0.25;1.0;25.0;2;3],name,-
-taintedblood,taintedblood,Tainted Blood,Tainted Bld,-,-,-,-,Decreases Endurance and healing received by 5% per stack. Max 10 stacks. Gain stack when healed for 10% of Max HP.,Each stack increases damage and healing dealt by 10%,Heals for 5% Max HP when removed,[0.05;0.1;0.95;1.0;2;3],name,-
-tauntengarde,taunt_engarde,En Garde,En Garde,-,-,-,-,Automatically Taunt target after using Disarm.,Taunted enemies have a 50% chance to miss you,Automatically Lunge after Taunted targets turn,[0.15;0.25;0.5;0.8;1.1;1.3;1.6;2.05;2.3;40.0],size+sim,-
-tranquilstance,tranquilstance,Tranquil Stance,Tranquil,-,-,-,-,Stance. Regenerate 1x Focus HP every turn. Active while in back row.,Adds up to 1x Technique to hits with SkillType.Spell skills,Gain Free Turn when changing stances,[0.8;3;5;9;2],name,-
-trashtalk,trashtalk,Trash Talker,Trash Tlk,-,-,-,-,Steal 25% of Speed from all Taunted enemies.,Take 25% less damage from Taunted enemies,Deal 35% increased damage to Taunted enemies,[0.35;0.75;2;3],size+sim,-
-undeterred,undeterred,Undeterred,Undeterred,-,-,-,-,Increases all attributes by 10% for every active SkillType.Debuff on you.,Heal for 8% Max HP when hit by a SkillType.Debuff,Attributes cannot be reduced below base,[0.05;0.08;0.1;0.75;1.0;2;3],name,-
-valor,valor,Valor,Valor,-,-,-,-,Damage taken is reduced by 25% if attacker has more HP than Leon.,25% increased damage against enemies with more HP,25% increased attributes against Bosses,[0.25;0.75;1.25;3;2],name,-
-wasteborn,wasteborn,Wasteborn,Wasteborn,-,-,-,-,SkillType.Poison damage taken is decreased by 75%.,Gain 1 resist every turn,Attributes cannot be lowered past base,[0.25;2],name,-
-weighheart,weighheart,Weigh Heart,Weigh Heart,-,-,-,-,Restores MP by 20% Max MP when an enemy is Downed.,Restores MP by 20% Max MP when an ally is Downed,"Downed enemies are instantly killed, instead of bleeding out",[0.2;3;2],name,-
-whammybar,whammybar,Whammy Bar,Whammy Bar,-,-,-,-,Adds up to 0.5x Power to hits with SkillType.Sonic skills.,Also adds SkillType.Stun damage,Added damage gains 50% piercing,[0.5;1.0;2;3],name,-
+absorbdark,AbsorbDark,Absorb Dark,-,-,-,-,-,Nullifies SkillType.Dark damage.,-,-,[5],code,-
+absorbfire,AbsorbFire,Absorb Fire,-,-,-,-,-,Nullifies SkillType.Fire damage.,-,-,[0.2;5],code,-
+absorbholy,AbsorbHoly,Absorb Holy,-,-,-,-,-,Nullifies SkillType.Holy damage.,-,-,[5],code,-
+absorbice,AbsorbIce,Absorb Ice,-,-,-,-,-,Nullifies SkillType.Ice damage.,-,-,[5],code,-
+absorblightning,AbsorbLightning,Absorb Lightning,-,-,-,-,-,Nullifies SkillType.Lightning damage.,-,-,[5],code,-
+absorbmpdamage,AbsorbMPDamage,Absorb MP Damage,-,-,-,-,-,Nullifies SkillType.MP damage.,-,-,-,code,-
+absorbpoison,AbsorbPoison,Absorb Poison,-,-,-,-,-,Nullifies SkillType.Poison damage.,-,-,[5],code,-
+acquiretarget,AcquireTarget,Acquire Target,Acquire,-,-,-,-,Target for the next Spinning Blade.,-,-,[3],code,-
+acrobatics,Acrobatics,Acrobatics,Acrobatics,-,-,-,-,Agility increased by 25% when hit. Stackable. All stacks are lost when you dodge.,Adds an extra chance to try to dodge,Gain 15% turn progress when you dodge,[0.25;1.0;15.0;3;2],file,-
+adaptable,Adaptable,Adaptable,Adaptable,-,-,-,-,Using SkillType.Melee and SkillType.Ranged attacks increases the damage of each other by 20%. Stacks up to 5 times.,Each stack increases piercing by 15%,Each stack decreases turn delay by 15%,[0.15;0.2;0.85;1.0;3;2],file,-
+adaptivearmor,AdaptiveArmor,Adaptive Armor,Adaptive Armor,-,-,-,-,Decreases damage from the highest damage type taken by 35%.,"Gain turn progress when taking damage, based on damage dealt",Adds up to highest damage taken to SkillType.Attack hits,[0.65;3;2],file,-
+ageless,Ageless,Ageless,-,-,-,-,-,Decreases Stamina loss by 35% and SkillType.Buff last 1 turn longer.,Gain 5% increased attributes for each SkillType.Buff,Gain 10% increased damage and healing for each SkillType.Buff,[0.05;0.1;0.65;1.0;3;2;4],code,-
+airofauthority,AirOfAuthority,Air of Authority,Authority,-,-,-,-,Cannot be directly targeted for the first 3 turns of battle.,All enemy attributes decreased by 10% for 3 turns,All ally attributes increased by 10% for 3 turns,[0.9;1.1],code+file,-
+aliendna,AlienDNA,Cerean DNA,-,-,-,-,-,Healing from sources other than OWNER.NAME is reduced by 90%.,Immune to SkillType.Poison damage and effects from SkillType.Poison skills,Dispel up to 3 SkillType.Debuff at the start of turn,[0.1;0.2;0.7;2;5;3],code,-
+allforone,AllForOne,All For One,AllForOne,-,-,-,-,Gain 5% of all attributes from all allies.,Gain up to 5% more attributes based on ally HP percent,Gain up to 5% more attributes based on your missing HP,-,code,-
+alphawill,AlphaWill,Alpha Will,-,-,-,-,-,Discipline cannot be reduced below base.,Stamina recovery items restore 50% more stamina on Ghalib,50% reduced Stamina loss,[0.5;1.5;3;2],code,-
+alteredgenes,AlteredGenes,Altered Genes,-,-,-,-,-,Enhanced base attributes. 75% reduced SkillType.Healing received from sources other than R3GnX.,SkillType.Poison damage taken reduced by 75%,Attributes cannot be reduced below base,[0.25;2;3;8],code,-
+analysisgoggles,AnalysisGoggles,Analysis Goggles,Goggles,-,-,-,-,"Can view enemy HP, MP, and Attributes in the status menu.",Increase critical hit chance of SkillType.Gadget skills by 50%,Increase hit chance of SkillType.Gadget skills by 50%,[1.5;3;2],code,-
+anatomicalstudy,AnatomicalStudy,Anatomical Study,AntmyStdy,-,-,-,-,Second chance for damage dealt to be critical.,Critical damage increased by 50%,Critical damage has 50% more piercing,[0.5;1.0;2;3],code,-
+ancestralbond,AncestralBond,Ancestral Bond,Ancestral,-,-,-,-,Allies gain 15% of Odrak's Endurance.,Allies gain 15% of Toughness,Allies gain 15% of Power,[2;3],file,-
+ancientpower,AncientPower,Ancient Power,Ancient Pwr,-,-,-,-,"When using a SkillType.Spell skill or hit by non SkillType.Physical damage, Focus is increased by 33% for 3 turns. Stacks 5 times.",-,-,[0.2;1.33],code,-
+ancientrage,AncientRage,Ancient Rage,Ancient Rage,-,-,-,-,Gain 15% increased Power for 3 turns when hit by damage.,-,-,[1.15],code+file,-
+ancientshield,AncientShield,Ancient Shield,Ancient Shld,-,-,-,-,Take 50% reduced damage when at critical HP.,-,-,[0.5],code,-
+ancientspeed,AncientSpeed,Ancient Speed,Ancient Speed,-,-,-,-,Gain 15% increased Speed for 3 turns when hit by damage.,-,-,[1.15],code+file,-
+ancientspirit,AncientSpirit,Ancient Spirit,Ancient Sprt,-,-,-,-,Gains attributes by absorbing others' power.,-,-,-,code,-
+anointedblessing,AnointedBlessing,Anointed Blessing,-,-,-,-,-,Immune to damage until all allies are downed.,-,-,[1.5],code,-
+arcanewisdom,ArcaneWisdom,Arcane Wisdom,-,-,-,-,-,Adds 25% of Wisdom to Focus. Adds up to 0.5x Wisdom SkillType.Energy damage to SkillType.Spell hits.,Adds 25% of Wisdom to Discipline,Damage ignores defenses,[0.25;0.5;1.0;2;3],code,-
+artisan,Artisan,Artisan,-,-,-,-,-,Reduces cost of SkillType.Buff skills by 50%.,Smithing Tools become bonus actions,Smithing Tools affect whole party,[0.5;0.6667;2;3],code,-
+ascension,Ascension,Ascension,-,-,-,-,-,"Die immediately if Downed, instead of bleeding out, but fully heals party, reviving other Downed allies.",Automatically cast Holy Blast before dying,Allies gain 50% of OWNER.NAME's attributes for the rest of battle,[0.25;0.5;2;3],code,-
+astralaffinity,AstralAffinity,Astral Affinity,Astral Afn,-,-,-,-,Gain Astral stack after using Astral Magic. Stacks increase healing and damage of Nature Magic by 10%. Max 5 stacks.,Each stack increases Discipline by 10,Each stack increases Speed by 10,[0.1;10.0;2;3],file,-
+athletictraining,AthleticTraining,Athletic Training,AthTrain,-,-,-,-,Increases Endurance by 50%.,Agility increased by 25%,Speed increased by 25%,[1.25;1.5;2;3],code,-
+autoaid,AutoAid,AutoAid,AutoAid,-,-,-,-,Automatically acts in battle. Immune to SkillType.Stun and SkillType.Sleep damage.,Increases Speed by 100% when an ally is critical HP,Gain Free Turn after Revive Beam,[1.0;2.0;3],file,-
+autodestroy,AutoDestroy,AutoDestroy,AutoDestroy,-,-,-,-,Automatically acts in battle. Immune to SkillType.Stun and SkillType.Sleep damage.,Increases Speed by 100% when an enemy is critical HP,50% chance to gain a Free Turn when an enemy is Downed,[1.0;2.0;50.0;3],file,-
+autopotion,AutoPotion,Auto-Potion,AutoPot,-,-,-,-,Automatically use a random Potion on self when critical. Once per turn.,Automatically use strongest Potion,Potion is not consumed when used,[3],code,-
+awakenhead,AwakenHead,Awaken Twin,Awaken Twin,-,-,-,-,Awakens one of the twins' heads.,-,-,[0.25;0.5;0.75;0.95;2],file,-
+barricadeform,BarricadeForm,Barricade Form,Barricade,-,-,-,-,Body has changed into Barricade form. Speed increased.,-,-,[0.5;0.6;1.0;1.25],code+file,-
+battleaxe,BattleAxe,Battle Axe,-,-,-,-,-,SkillType.Physical attacks also deal an additional 50% SkillType.Sonic damage.,Also deals additional SkillType.Stun damage,Added SkillType.Sonic damage hits other nearby enemies,-,code,-
+bearsresolve,BearsResolve,Bear's Resolve,Bear Resolve,-,-,-,-,Summon master's POW and TGH increased by +15.,-,-,[15.0],code,-
+beast,Beast,Beast's Rage,Beast,-,-,-,-,Increases Speed and Power when HP is critical.,-,-,[0.1;2.0;2.5],file,-
+beasttrainer,BeastTrainer,Beast Trainer,Beast Trn,-,-,-,-,Deal 50% increased damage and healing to Beast targets.,Take 50% decreased damage from Beast enemies,Beast allies' SPD and TEC increased by 25% of Ghalib's DSC,[0.5;3],code+file,-
+berserker,Berserker,Berserker,Berserker,-,-,-,-,Sacrifice 10% current HP and taunts a random enemy every turn during Frenzy.,Gain 20% Turn Progress when being hit or missing with SkillType.Attack during Frenzy,Also increases Power and Endurance by 20% for 3 turns. Stacks.,[-0.1;1.2],file,-
+bestialrage,BestialRage,Bestial Rage,-,-,-,-,-,"When being hit, 15% chance to activate Enrage.",Gain 15% increased Power while Enraged,Doubles critical chance while Enraged,[1.15;15.0;2;3;7],code,-
+biggamehunter,BigGameHunter,Big Game Hunter,-,-,-,-,-,Deal 50% increased damage against Beast enemies.,Deal 50% increased damage against Boss enemies,Always deal critical damage against Beast and Boss enemies,[0.5;2;3],code,-
+bigslimesplit,BigSlimeSplit,Burst,-,-,-,-,-,Splits into smaller blobs when under 1/4 HP.,-,-,[0.1;0.25;0.5;1.5;1.65],code,-
+blackpowder,BlackPowder,Black Powder,Black Pwdr,-,-,-,-,"Deal 150% extra damage with SkillType.Ranged skills, but takes a turn to reload.",SkillType.Ranged skills gain 50% piercing,SkillType.Ranged skills gain 50% increased critical damage,[0.5;1.0;1.5;2;3],file,-
+blessedmace,BlessedMace,Blessed Mace,BlessedMace,-,-,-,-,Deal up to 1x Focus extra SkillType.Holy damage with SkillType.Attack skills.,Damage dealt by SkillType.Attack skills heals all allies,Cast Holy Shield on self after using SkillType.Attack skills,[0.05;2;7;3],code,-
+blitzkrieg,Blitzkrieg,Blitzkrieg,Blitzkrieg,-,-,-,-,"Activates at less than 50% HP. Increases Focus and Speed, but decreases Toughness. Grants 3 turns.",-,-,[0.01;0.05;0.07;0.25;0.3;0.5;0.6;0.7;0.75;1.0;1.5;2.0;2.5;3.5],file,-
+blizzardform,BlizzardForm,Blizzard Form,-,-,-,-,-,Body has taken the form of a blizzard. Cannot be hit.,-,-,[0.1;1.0],code,-
+bloodrage,BloodRage,Blood Rage,Blood Rage,-,-,-,-,Increases Speed and Power by 50% when at critical HP.,Adds up to 1x Power to hits when at critical HP,Always deal critical damage when at critical HP,[1.5;3;2],file,-
+bloodline,Bloodline,Bloodline,Bloodline,-,-,-,-,"Base attributes are increased by 25%, but prevents healing from sources other than self.",Regenerate 20% of missing HP every turn,Lose 50% less Stamina when traveling through conduit space,[0.2;0.5;1.0;1.25;3;2],file,-
+bloodthirsty,Bloodthirsty,Bloodthirsty,Bloodthirsty,-,-,-,-,Heal self for 15% of SkillType.Physical damage dealt.,Healing increased by up to 50% based on missing HP,Converts 10% of overhealing from Bloodthirsty into Power for 1 turn,[0.15;0.5;1.0;3;2;4],file,-
+boarpresence,BoarPresence,Boar Presence,BoarPresence,-,-,-,-,Take 15% less damage.,-,-,[0.85],code,-
+bodyguard,Bodyguard,Bodyguard,Bodyguard,-,-,-,-,"Increases Protect damage redirect up to 100%, based on ally's missing HP. Limit 1 Protect.",Ally cannot take critical damage,Ally cannot be downed by direct hits,[2;3],code+file,-
+boozer,Boozer,Boozer,-,-,-,-,-,Automatically use Whiskey at start of turn. SkillType.Alcohol skills have no stack limit.,Using SkillType.Alcohol skills Taunts an enemy,Using SkillType.Alcohol skills charges Hell Ride,[25.0;3;2],code,-
+bossleader,BossLeader,Boss,-,-,-,-,-,"When this enemy dies, all other enemies also die.",-,-,[0.0167],code,-
+brilliance,Brilliance,Brilliance,-,-,-,-,-,Increases Speed by up to 100% based on current HP pct.,Increases Agility by up to 100%,Stamina does not affect Focus,[1.0;2;3],code,-
+bunker,Bunker,Bunker,-,-,-,-,-,Blocks up to 5x Wisdom direct SkillType.Ranged damage taken by the party.,Also blocks 50% of direct SkillType.Melee damage,Blocks 25% of all direct damage,[0.25;0.5;1.5;3;2;4],code,-
+burningskin,BurningSkin,Burning Skin,Burning Skin,-,-,-,-,"When hit by a SkillType.Melee Attack, return 1x Focus SkillType.Fire damage to attacker.",-,-,-,code+file,-
+cana,Cana,Cana,-,-,-,-,-,Automatically summon Cana in battle.,Cana gains the effect of your Eagle Eye,Cana gains copies of your equipped relics,[0.25;3],code,-
+cantrip,Cantrip,Cantrip,Cantrip,-,-,-,-,"All SkillType.Spell skills can be used as a Bonus Action, but cannot gain Free Turns.",Counter with Wither after being targeted by a SkillType.Melee skill,"Whenever you would gain a Free Turn, increase Focus by 20% instead",[0.2;1.0;2;3;7],code+file,-
+carapace,Carapace,Carapace,-,-,-,-,-,Blocks up to 2x Toughness damage. Incoming damage decreased by 50% while active.,-,-,[0.5;5;2;3;4],code,-
+cencomforcefield,CencomForcefield,Forcefield,Forcefield,-,-,-,-,"Blocks up to 5x END damage, and returns SkillType.Energy damage to melee attackers based on END.",-,-,[0.4;0.42;0.5;1.5;2.5;5.0;5;2;3;4],code+file,-
+championnexus,ChampionNexus,Champion Nexus,Champion Nexus,-,-,-,-,Allies cannot bleed out. Gain 50% of ally's attributes on their death.,-,-,-,file,-
+chaosstorm,ChaosStorm,Chaos Storm,Chaos Storm,-,-,-,-,"When at maximum MP, drains 100% of MP to deal SkillType.Lightning damage to all enemies based on MP. Prevents MP gain until next turn.",Take 35% less damage while exhausted,Retain 25% of MP,[0.001;0.05;0.42;0.5;0.65;0.75;1.0;1.5;2.0;2],file,-
+chivalry,Chivalry,Chivalry,-,-,-,-,-,Automatically Protects the weakest adjacent ally.,Protect now redirects 50% more damage,Reduces redirected damage by 50%,[0.5;0.75;1.5;3;2],code,-
+claimbounty,ClaimBounty,Claim Bounty,-,-,-,-,-,Fully restore HP and MP when Marked enemy is downed. Prevents Bleedout.,Restores SkillType.Gadget skills when Marked enemy is downed,Gain Free Turn when Marked enemy is downed,[2;3],code,-
+cloakingmodule,CloakingModule,Cloaking Module,CloakMod,-,-,-,-,Ambush lasts for 3 skills but reduces max MP by 25%.,Ambush has 50% reduced turn delay,Always hit while Ambush active,[0.5;0.75;1.0;2;3],code,-
+combohitter,ComboHitter,Combo Hitter,Combo,-,-,-,-,Gain Combo stack after using SkillType.Attack skills. Each stack increases SkillType.Attack damage by 10%. Max 5 stacks.,Each stack increases Technique by +10,Each stack increases Speed by +10,[0.1;10.0;2;3],file,-
+combust,Combust,Combust,Combust,-,-,-,-,Deals 0.4x Focus SkillType.Fire damage for each Overheat stack to all enemies when Downed. Consumes Overheat. Cannot miss.,"Deal 0.1x Focus SkillType.Fire damage over time for each Overheat stack, after both Zane and enemy turns",Revive when an enemy is Downed,[0.1;0.25;0.3;0.4;0.5;0.7;0.8;1.0;1.8;2.1;2.6;2.9;3.15;2;3],file,-
+comicrelief,ComicRelief,Comic Relief,-,-,-,-,-,Heals three random allies for 5% Max HP after every skill use.,Allies regenerate MP when triggered,Triggers when an enemy is interrupted,[3],code,-
+concealedblades,ConcealedBlades,Concealed Blades,Blades,-,-,-,-,Each Blade stack decreases turn delay of Blade skills. Gain 1 stack at start of turn. Stacks 4 times. Start battle with max stacks.,Stacks 6 times,Gain 2 stacks per turn,[0.85;1.0;4.0;6.0;2;3],file,-
+conscription,Conscription,Conscription,-,-,-,-,-,"On Ally Death, sacrifice 25% of George's Stamina to replace them with a random reserve party member, if available.",Conscript gains Free Turn,Conscript gains up to 25% Stamina,[0.25;0.75;1.0;2.0;3;2],code,-
+coolingsystems,CoolingSystems,Cooling Systems,Cooling Sys,-,-,-,-,Hits deal an extra 50% SkillType.Ice damage.,Applies to allies at half strength,Added damage ignores 50% of Toughness and Discipline,[0.25;0.5;1.0;2;3],file,-
+corrosiveblood,CorrosiveBlood,Corrosive Blood,Corrosive,-,-,-,-,"When hit by a SkillType.Melee Attack, poison the attacker.",-,-,[0.5;0.9;1.0;1.5;2;3;4],file,-
+corruption,Corruption,Corruption,-,-,-,-,-,Take 15% of SkillType.Holy damage dealt as SkillType.Dark damage.,-,-,[0.15;1.0],code,-
+counter,Counter,Counter,Counter,-,-,-,-,Counterattack for 0.65x Power after being targeted by a SkillType.Melee skill.,Counterattack cannot miss,Counterattack always critical,[2;3],code+file,-
+counterrangedwithfight,CounterRangedWithFight,Counter,-,-,-,-,-,Counter attacks with fight skill after being targeted by a ranged skill.,-,-,-,code,-
+counterspell,CounterSpell,Counter Spell,Cntr Spell,-,-,-,-,"Whenever an enemy uses a SkillType.Spell skill, counter with own primary SkillType.Spell.",-,-,[2;7],code,-
+counterspellwithdefend,CounterSpellWithDefend,Counter Spell,Counter Spl,-,-,-,-,Counter attacks with defend skill after being targeted by a spell skill.,-,-,-,code,-
+counterwithdefend,CounterWithDefend,Counter,-,-,-,-,-,Counter attacks with defend skill after being targeted by a ranged skill.,-,-,[2;7],code,-
+counterwithfight,CounterWithFight,Counter,Counter,-,-,-,-,Counter attacks with fight skill after being targeted by a melee skill.,-,-,[2;7],code+file,-
+coveringfire,CoveringFire,Covering Fire,CvrFire,-,-,-,-,"Automatically attacks front row ally's target, if possible, whenever they act.",Ally deals 15% more damage,Ally always hits,[0.15;0.25;0.5;1.0;36.0;3;2],code+file,-
+coward,Coward,Coward,-,-,-,-,-,35% chance to automatically Hide after being hit.,50% chance to dodge hits while hidden,Always Hide while critical,[0.25;35.0;50.0;2;7;3],code,-
+coward,Coward,Coward,-,-,-,-,-,"Force ally in front to Protect you when taking damage, if possible.",-,-,[0.25;35.0;50.0;2;7;3],code,-
+crawl,Crawl,Crawl,-,-,-,-,-,"When Downed, revives next turn as a Crawler.",-,-,[0.5],code,-
+culinaryarts,CulinaryArts,Culinary Arts,CulinaryArt,-,-,-,-,Gain 15% turn progress after using SkillType.Attack skills.,SkillType.Attack skill damage increased by current turn progress,SkillType.Attack skills have a 35% chance to repeat,[15.0;35.0;2;3],code,-
+cybernetics,Cybernetics,Cybernetics,-,-,-,-,-,50% reduced SkillType.Healing and MP healing received from sources other than self.,Adds up to 10% Current MP SkillType.Energy damage to hits with SkillType.Attack skills,50% reduced Stamina loss when traveling through conduit space,[0.1;0.5;2;3],code,-
+dancer,Dancer,Dancer,-,-,-,-,-,All SkillType.Attack skills can be used as a Bonus Action.,Gain +10 Technique after every skill use,Damage no longer reduces Sleep,[10.0;2;3],code,-
+darkarts,DarkArts,Dark Arts,-,-,-,-,-,"Adds up to 10% of current MP to damage of SkillType.Spell hits, but sacrifice 15% of current HP after casting a SkillType.Spell skill.",Gain the lost HP as MP,Deal up to 35% increased damage based on missing HP,[-0.15;0.1;0.35;1.0;3;2],code,-
+darkguest,DarkGuest,Dark Guest,-,-,-,-,-,Deal 1.25x Focus SkillType.Dark damage to a random enemy at start of turn. Cannot miss.,Sacrifice 15% current HP and gain Demon Shield at start of turn,Dispel 1 SkillType.Buff effect on target for each hit with skills,[3;2],code,-
+darkmandate,DarkMandate,Dark Mandate,-,-,-,-,-,"Whenever OWNER.NAME would gain a Free Turn, OWNER.PRONOUN_0 heals for 35% of Max HP instead.",Dispel up to three SkillType.Debuff effects,Gain 35% turn progress,[0.2;0.35;25.0;2;3],code,-
+darkblade,Darkblade,Darkblade,-,-,-,-,-,Sacrifice up to 15% of Current HP with SkillType.Attack hits to deal an equal amount of SkillType.Dark damage.,Damage gains 50% increased piercing,Damage uses Max HP instead of current,[0.15;0.5;1.0;3;2],code,-
+daywalker,Daywalker,Daywalker,-,-,-,-,-,Take 50% decreased SkillType.Holy damage.,Immune to SkillType.Stun and SkillType.Sleep damage,Bloodline only prevents 50% of healing,[0.5;2],code,-
+deadeye,Deadeye,Deadeye,-,-,-,-,-,Increases hit chance with SkillType.Ranged skills by 100%.,Critical damage increased by 35% of hit chance,Pierce defenses equal to 25% of hit chance,[0.25;0.35;1.0;2;3],code,-
+deathcountdown,DeathCountdown,Death Countdown,Countdown,-,-,-,-,Die after 3 turns.,-,-,-,code,-
+deathsembrace,DeathsEmbrace,Death's Embrace,DthEmbrce,-,-,-,-,"During Death Shroud, spend 25 MP to prevent allies being downed, but cannot restore MP.",Death Shroud converts 80% of Endurance into Wisdom,Death Shroud uses Dark Bargain on allies before they bleed out,[0.2;2;3],code,-
+debt,Debt,Debt,Debt,-,-,-,-,Deals 0.5x Power SkillType.Sonic damage every turn to affected target. Cannot be resisted. Stacks. Ends if OWNER.NAME is downed.,Decreases target's damage dealt by 5% per stack,Pierces 50% more defenses,[0.95;2],file,-
+defenseprotocols,DefenseProtocols,Defense Protocols,D Protocols,-,-,-,-,Use MP to counter with Mini Laser when Warden's party is targeted by an enemy skill.,Counter cannot miss,Counter has 25% chance to interrupt non-boss enemy's skill,[0.513;1.0;25.0;2;7;3],code,-
+demolition,Demolition,Demolition,-,-,-,-,-,Deal 50% more damage against Mechanical enemies.,Increases SkillType.Fire damage dealt by 35%,Critical hits deal 25% increased damage,[0.25;0.35;0.5;3;2],code,-
+demon,Demon,Demon Shield,Demon,-,-,-,-,Dispel a buff and gain a stack of Demon Shield on melee hits.,-,-,[0.1],file,-
+demonology,Demonology,Demonology,-,-,-,-,-,Deal 25% increased damage against Demon and Boss enemies.,Damage always critical against Demon and Boss,Damage gains 35% piercing against Demon and Boss,[0.25;0.35;1.0;3;2],code,-
+desiccated,Desiccated,Desiccated,-,-,-,-,-,Max HP set to 6. Non SkillType.Holy HP damage taken is reduced to 1. SkillType.Holy damage reduced to 5. Cannot be critically hit.,Max HP set to 12.,Immune to SkillType.Poison damage and effects from SkillType.Poison skills,[0.2;1.0;2.0;5.0;3;2;5],code,-
+detectthreats,DetectThreats,Detect Threats,Det. Thrt,-,-,-,-,"When entering battle, decrease enemy damage dealt by 35% for 1 turn.",Affected enemies have 50% reduced chance to hit,Affected enemies cannot critically hit,[0.5;0.65;2;3],file,-
+devastatorshield,DevastatorShield,Mech Shield,Mech Shld,-,-,-,-,Blocks damage and reflects SkillType.Ranged attacks.,-,-,-,code,-
+devicerefits,DeviceRefits,Device Refits,Refits,-,-,-,-,SkillType.Gadget skills granted by Relics gain +1 use.,50% chance for SkillType.Gadget skills to not consume a use,Decreases turn delay of SkillType.Gadget skills by 35%,[0.65;1.0;50.0;3;2],code,-
+devilsmark,DevilsMark,Devil's Mark,Dvl Mark,-,-,-,-,"After applying SkillType.Debuff, target takes 0.5x Focus SkillType.Dark damage next turn. Max 3 stacks.",Max stacks increased to 5,Each stack increases Devil's Mark damage by 10%,[0.1;1.0;3],file,-
+devotion,Devotion,Devotion,-,-,-,-,-,Skills granted by Oaths are level 1.,Skills are level 2,Skills are level 3,-,code,-
+devouringsoul,DevouringSoul,Devouring Soul,-,-,-,-,-,Reduces MP cost of SkillType.Dark skills by 50% but converts half of healing received into MP.,SkillType.Dark damage gains 25% more piercing,Increases SkillType.Dark damage by up to 50% based on current MP,[0.1;0.35;0.5;1.0;3;2],code,-
+directbilling,DirectBilling,Direct Billing,-,-,-,-,-,Converts up to 15% of target ally MP into extra healing.,Healing is increased by 35%,Converts up to 100% more based on missing HP,[0.15;1.0;1.35;3;2],code,-
+discharge,Discharge,Discharge,-,-,-,-,-,Deals SkillType.Lightning damage to all enemies when Downed.,-,-,[0.1;0.125;0.625;1.0;5],code,-
+divinevoice,DivineVoice,Divine Voice,DivineVoice,-,-,-,-,Heal allies for 0.25x Focus every turn while Channeling.,Reduce taken damage by 25% while Channeling,"While Channeling, hit random enemy with Chastise",[0.75;2],code,-
+domeshield,DomeShield,Dome Shield,Dome Shld,-,-,-,-,Blocks damage and reflects SkillType.Ranged attacks.,-,-,[0.5;0.6;5;2;3;4],code,-
+dronearmor,DroneArmor,Drone Armor,Drn Armor,-,-,-,-,Damage reduced by 90% while active. Removed when attacking.,-,-,[0.1],code,-
+dualityofbeing,DualityOfBeing,Duality of Being,Duality,-,-,-,-,Being healed also restores 35% as MP.,Gain 25% of Wisdom as Endurance,Gain 25% of Endurance as Wisdom,[0.1;0.25;0.35;2;3],code,-
+durataniumarmor,DurataniumArmor,Duratanium Armor,Duratanium Amr,-,-,-,-,50% Chance to negate SkillType.Energy damage taken.,Reduces SkillType.Fire SkillType.Ice and SkillType.Lightning damage taken by 20%,Cannot be critically hit by SkillType.Physical damage,[0.8;50.0;3;2],code,-
+eldritch,Eldritch,Eldritch,-,-,-,-,-,Restore 15% Max HP when an enemy is downed.,-,-,[0.15],code,-
+electrified,Electrified,Electrified,Electrified,-,-,-,-,"When hit by a SkillType.Melee Attack, return 1x Focus SkillType.Lightning damage to attacker.",-,-,-,file,-
+elkpresence,ElkPresence,Elk Presence,ElkPresence,-,-,-,-,Restore 5% HP after every turn.,-,-,[0.05],code,-
+emergencycare,EmergencyCare,Emergency Care,Emergency Care,-,-,-,-,50% increased SkillType.Healing strength and Speed when an ally is critical.,Heals Supported allies for 0.2x Focus every turn,Free Turn when ally is Downed,[0.2;0.5;1.0;2.5;3;2],file,-
+emergencymaintenance,EmergencyMaintenance,Emergency Maintenance,Emergency Mnt.,-,-,-,-,"Once per battle, gain a free turn when a mechanical ally is at critical HP.",-,-,[3],code,-
+engarde,EnGarde,En Garde,EnGarde,-,-,-,-,Automatically Taunt target after using Disarm.,Taunted enemies have a 50% chance to miss you,Automatically Lunge after Taunted targets' turns,[50.0;3;2],code,-
+enchantspear,EnchantSpear,Enchant Spear,Enchant Spr,-,-,-,-,"After using a SkillType.Spell skill, gain a stack of Enchant Spear, max 5. Next Vine Spear consumes all stacks to deal 1x FCS SkillType.Energy damage per stack.",Added damage ignores defenses,Each stack has 50% chance to not be consumed,-,code+file,-
+enchantedblade,EnchantedBlade,Enchanted Blade,Enchant Bld,-,-,-,-,Deal up to current MP as SkillType.Energy damage with SkillType.Attack skills but lose 10% MP.,Damage pierces 50% of defenses,Gain permanent True Strike,[0.5;0.9;1.0;3;2],file,-
+enchantedcore,EnchantedCore,Enchanted Core,EnchCore,-,-,-,-,Regenerate MP while downed and resurrect when at full MP. Gain Free Turns when last alive.,Gain 10% of MP cost from SkillType.Spell skills used by allies while downed,MP regenerates at 5x rate,[0.1;5.0;3;2],code,-
+endlessembers,EndlessEmbers,Endless Embers,-,-,-,-,-,-,Deal 5% increased damage for each stack of Inner Fire,Inner Fire cannot be dispelled,[0.05;3;2],code,-
+energybody,EnergyBody,Energy Body,Energy Body,-,-,-,-,Immune to SkillType.Energy damage and effects from SkillType.Energy skills.,Take 50% decreased damage from SkillType.Fire SkillType.Lightning and SkillType.Ice,"When hit by a SkillType.Melee attack, return 1x FCS SkillType.Energy damage to attacker",[0.2;0.5;3;2;4],code+file,-
+engineering,Engineering,Engineering,-,-,-,-,-,Restores SkillType.Gadget skills on Transform.,Decreases turn delay of SkillType.Gadget skills by 35%,Increases skill level of non-passive SkillType.Gadget skills by +1,[0.65;1.0;3;2],code,-
+enragedform,EnragedForm,Enraged Form,-,-,-,-,-,Body has changed into Enraged form. Speed and Focus increased.,-,-,[0.5;0.6;1.0],code,-
+entertainer,Entertainer,Entertainer,Entertainer,-,-,-,-,Gain +10 Technique after every skill use.,Allies regenerate MP after OWNER.NAME gets a critical hit,Allies are healed for 5% of their Max HP after OWNER.NAME gets a critical hit,[0.05;10.0;2;3],file,-
+envenom,Envenom,Envenom,Envenom,-,-,-,-,SkillType.Attack skills deal up to 10% Max HP SkillType.Poison damage each turn for 3 turns. Stacks 3 times.,Decreases target Technique by 15% per stack,Decreases target Power by 15% per stack,[0.1;0.85;2;3],file,-
+erratic,Erratic,Erratic,Erratic,-,-,-,-,35% chance to lose control on turn start. Lasts 3 turns.,35% increased direct damage dealt while active,Decreased turn delay while active,[0.35;0.5;35.0;2],file,-
+erudite,Erudite,Erudite,-,-,-,-,-,Increases Wisdom by up to +100 based on current HP pct.,Increases Discipline by up to +100,Increases Focus by up to +50,-,code,-
+ethereal,Ethereal,Ethereal,-,-,-,-,-,Immune to damage until first turn.,-,-,[0.15;0.2;1.0],code,-
+exosuit,ExoSuit,ExoSuit,-,-,-,-,-,Reduces MP cost of SkillType.Attack skills by 35%.,Adds an extra chance to try to dodge,Gain 1 Resist every turn,[0.65;2;3],code,-
+extinguishedsoul,ExtinguishedSoul,Extinguished Soul,Extinguished,-,-,-,-,Maximum MP is set to 300 and skills cost 0 MP. Lose 50 MP every turn.,Lose 50% less MP every turn,Maximium MP is now 450,[-50.0;-25.0;3;2],code,-
+faceless,Faceless,Faceless,-,-,-,-,-,"On Death, be replaced by another Agent up to 3 times, as long as at least one other ally is alive and not downed. ",Reduces Bleed Out to one turn,Gain Free Turn when replaced,[0.15;1.25;1.45;3],code,-
+facesofsin,FacesOfSin,Faces of Sin,FaceOfSin,-,-,-,-,Sin changes faces after taking damage.,-,-,[0.015;0.25;0.4;0.5;0.66;1.0],code,-
+faemagic,FaeMagic,Fae Magic,-,-,-,-,-,SkillType.Buff effects applied by Blueberry cannot be dispelled.,SkillType.Debuff cannot be dispelled,SkillType.Buff and SkillType.Debuff last one extra turn,[1.0;3;2],code,-
+falconsvision,FalconsVision,Falcon's Vision,Flcn Vision,-,-,-,-,Summon master's TEC and FCS increased by +15.,-,-,[15.0],code,-
+fallengrace,FallenGrace,Fallen Grace,-,-,-,-,-,"Gain 5 Sin after using SkillType.Holy skills, but sacrifice 15% of current HP.",Converts all SkillType.Holy damage dealt into SkillType.Dark,Decreases SkillType.Holy skill MP cost to 0,[-0.15;2],code,-
+feud,Feud,Feud,Feud,-,-,-,-,Taunt also hits adjacent enemies.,Gain +50 Power for each Taunted enemy.,Always hit Taunted enemies,[3],file,-
+fickle,Fickle,Fickle,-,-,-,-,-,"If a non-summon ally bleeds out or all allies are downed, Keekuko is also removed from the party.","Replace self with a random reserve party member, if available",Reserve's stamina is fully restored,[0.25;1.0;3.25;3;2],code,-
+fightorflight,FightOrFlight,Fight Or Flight,FightOrFlight,-,-,-,-,Speed greatly increased when critical HP.,-,-,[1.0;2.5],code,-
+fightingspirit,FightingSpirit,Fighting Spirit,Fighting Spirit,-,-,-,-,Take 50% decreased damage when at critical HP.,"Regenerate 10-20% of Max HP when critical, regenerating more when at lower HP",Dispel one SkillType.Debuff when critical,[0.05;0.15;0.5;1.0;2;3],file,-
+financialcrisis,FinancialCrisis,Financial Crisis,Recession,-,-,-,-,"After inflicting 8 stacks of Debt, automatically inflicts all enemies and allies with Debt.",Skips allies 50% of the time,Enemies have 35% chance to gain extra Debt,[0.25;0.75;1.0;1.25;1.6],code,-
+firesafety,FireSafety,Fire Safety,Fire Sfty,-,-,-,-,Allies have 50% chance to dodge SkillType.Fire damage.,Taken SkillType.Fire damage cannot critically hit,Decreases taken SkillType.Fire damage by 35%,[0.5;0.65;50.0;3;2],file,-
+fireteam,FireTeam,Fire Team,Fire Team,-,-,-,-,Automatically fire Pulse Rifle at the same target when an ally in the same row as Carmen uses a SkillType.Ranged attack.,Pulse Rifle deals 15% increased damage,Ally's attack is always a critical hit,[0.15;2;3],code+file,-
+firewall,Firewall,Firewall,Firewall,-,-,-,-,Start battle with 3 Resist and gain 1 Resist every turn.,Gain 1 stack of RAM when resisting a SkillType.Debuff,Deal 1x Focus SkillType.Fire damage to attacker when resisting a SkillType.Debuff,[3;2],file,-
+firstresponder,FirstResponder,First Responder,1st Rspndr,-,-,-,-,Gain 50% increased Speed if an ally is critical HP.,"Automatically use Protect on critical HP allies, if possible",Gain a Free Turn when an non-summon ally is Downed,[1.5;2;7;3],file,-
+firststrike,FirstStrike,First Strike,-,-,-,-,-,Grants a free turn at the start of battle.,-,-,-,code,-
+firsttofight,FirstToFight,First to Fight,First to Fight,-,-,-,-,Gain 50% turn progress at start of battle.,25% increased damage for first turn,Cannot miss during first turn,[0.1;0.25;1.2;50.0;3;2],file,-
+flamewreath,FlameWreath,Flame Wreath,F.Wreath,-,-,-,-,Blocks up to 2x Focus SkillType.Melee damage and deals SkillType.Fire damage to attackers. Activates at less than 50% HP.,-,-,[0.5;2.0;2;3;4;5],code,-
+flashfire,FlashFire,Flash Fire,-,-,-,-,-,Increases SkillType.Fire damage by 15% but skills cost 25% more MP.,"Increases SkillType.Fire damage the lower your MP, up to double.",Decreases MP cost the lower your MP,[0.15;0.5;1.0;1.25;3;2],code,-
+flashfreeze,FlashFreeze,Flash Freeze,Flash Frz,-,-,-,-,"Once per battle, prevents all damage and heals 50% of HP. Activates when at critical HP.",Deals 0.5x Focus damage when hit by SkillType.Attack skills,Grants Free Turn on end,[0.25;0.5;2],file,-
+flickering,Flickering,Flickering,Flickering,-,-,-,-,Sacrifices 10% of current HP at start of turn.,Passive MP regen rate tripled,Gain +10 Focus whenever OWNER.NAME sacrifices HP. Stacks up to 10 times.,[0.1;3.0;10.0;2;3;10],file,-
+floralburst,FloralBurst,Floral Burst,Burst,-,-,-,-,Heals all allies when Downed.,-,-,[0.2;0.25;0.35;0.4;0.5],code,-
+footballpads,FootballPads,Football Pads,FBallPads,-,-,-,-,50% Chance to negate SkillType.Physical hits taken.,Reduces HP damage taken by 20%,Cannot be critically hit,[0.8;50.0;3;2],code+file,-
+forgeborn,Forgeborn,Forgeborn,Forgeborn,-,-,-,-,Decreases SkillType.Fire damage taken by 90%.,Convert SkillType.Fire damage taken into restored MP,"Convert SkillType.Fire damage taken into a bonus to all attributes, up to 200%",[5],file,-
+fortify,Fortify,Fortify,Fortify,-,-,-,-,Ally directly in front of OWNER.NAME gains 35% of OWNER.NAME's attributes.,Ally's MP regen is doubled,Ally gains 1 Resist per turn,[0.25;0.35;0.5;1.0;36.0;3;2],file,-
+frigidarmor,FrigidArmor,Frigid Armor,-,-,-,-,-,Using a SkillType.Ice skill automatically casts Frost Shield on self.,Damage taken decreased by 25% when Frost Shield active,Frost Shield applies Frostbite to attacker when hit by SkillType.Attack skills,[0.75;2;3],code,-
+frostbarrier,FrostBarrier,Frost Barrier,F.Barrier,-,-,-,-,Blocks up to 3x Toughness damage and restores HP when activated. Incoming damage decreased by 50% while active.,-,-,[0.25;0.33;0.5;0.95;1.0;1.5;3.0;2;3;4],code,-
+frostbite,Frostbite,Frostbite,Frostbite,-,-,-,-,Apply Frostbite with SkillType.Ice damage. Each stack deals up to 15 SkillType.Ice damage whenever target is hit by SkillType.Physical damage. Max 10 stacks.,Each stack decreases Toughness by 10%,"At max stacks, all damage taken is critical",[0.9;15.0;2;3],file,-
+frozenshell,FrozenShell,Frozen Shell,Frozen Shell,-,-,-,-,"When hit by a SkillType.Melee Attack, reduce attacker's speed. Breaks after taking 25% HP damage.",-,-,[0.5;0.75],code+file,-
+fullrestore,FullRestore,-,-,-,-,-,-,-,-,-,-,none,-
+gamblersluck,GamblersLuck,Gambler's Luck,Gamblr Luck,-,-,-,-,Critical hit chance increased by 25% when dealing non-crit damage. Stackable. All stacks lost when landing a crit.,Increased to 35% per stack,Critical hit damage increased by 50%,[0.5;1.25;1.35;3;2],file,-
+growthspores,GrowthSpores,Growth Spores,Growth Spr,-,-,-,-,"Heals all allies for 1x Focus and gives all allies +50 FCS, POW and SPD for 3 turns when downed.",-,-,[0.2;0.33;50.0],file,-
+guardimp,GuardImp,Guard Imp,Guard Imp,-,-,-,-,Bound Imp takes 35% of incoming damage.,Imp takes 50% of incoming damage,Imp counter attacks when hit,[3],file,-
+guardianshield,GuardianShield,Guardian Shield,Guardian Shld,-,-,-,-,Blocks up to 2.5x Endurance damage and activates Bulwark every turn.,-,-,[0.5;2.5;5;2;3;4],code,-
+guidesouls,GuideSouls,Guide Souls,GuideSouls,-,-,-,-,OWNER.NAME and Spirit allies share 35% of attributes with each other.,Deal 25% increased damage for each Spirit ally,Take 25% decreased damage for each Spirit ally,-,code,-
+hardtokill,HardToKill,Hard To Kill,HardToKill,-,-,-,-,Can only be downed by damage over 10% of max HP.,-,-,[0.1],code,-
+hardened,Hardened,Hardened,-,-,-,-,-,Start battle with 3 Resist stacks.,-,-,-,code,-
+haywireprotocol,HaywireProtocol,Haywire Protocol,Haywire,-,-,-,-,KillBot's Power is increased by 100% if Otto is Downed.,Speed increased by 50%,KillBot gains a free turn immediately,[2;3],code,-
+headstart,HeadStart,Head Start,-,-,-,-,-,Grants partial turn progress at start of battle.,-,-,-,code,-
+heartbreaker,Heartbreaker,Heartbreaker,-,-,-,-,-,Deals 5x Technique SkillType.Sonic damage when Lover's Trance ends.,Gain 35% turn progress when triggered,Gain HP equal to 50% of damage dealt,[-15.0;0.05;0.2;0.25;0.5;1.0;14.0;15.0;23.0;3;5],code,-
+heartymeal,HeartyMeal,Hearty Meal,Hearty Ml,-,-,-,-,Served Meals heal target ally for 25% missing HP for three turns.,Ally gains 25% increased attributes,Ally gains +350 Max HP,[0.25;1.0;1.25;3;2],file,-
+heavyweight,Heavyweight,Heavyweight,-,-,-,-,-,Cannot be shifted by enemy skills.,Healing received increased by 25%,25% increased damage dealt against enemies with lower Toughness,[0.25;2;3],code,-
+hellishvigor,HellishVigor,Hellish Vigor,Hell Vigor,-,-,-,-,Adds up to 1x OWNER.NAME's Focus to Bound Imp's damage for 3 turns after binding.,Imp deals 50% increased damage,Imp always deals critical damage,[0.5;1.0;3],file,-
+heroism,Heroism,Heroism,-,-,-,-,-,"Gain +10 increased attributes after every skill use. When ally is downed, 50% chance to lose each stack.",Each stack reduces MP cost by 5%,Each stack reduces damage taken by 5%,[0.95;10.0;50.0;3],code,-
+hoard,Hoard,Hoard,Hoard,-,-,-,-,Allies cannot bleed out. Gain 20% of ally's Focus and Endurance on their death.,-,-,[0.2],file,-
+holywrit,HolyWrit,Holy Writ,-,-,-,-,-,Deal 25% more damage against Undead enemies.,Damage always critical against Undead,Automatically cast Last Rites when Undead are downed,[0.25;2;3],code,-
+honk,Honk,Honk,-,-,-,-,-,"When targeted, 50% chance to use MP to interrupt non-boss enemy skill.",Heal random ally for 10% Max HP when triggered,25% chance to interrupt all non-boss enemy skills,[0.1;1.5;25.0;50.0;3;2],code,-
+honor,Honor,Honor,Honor,-,-,-,-,Taking Redirect damage increases damage dealt by 10%. Loses some stacks each turn.,Increases Power by +10 per stack,Increases Technique by +10 per stack,[0.1;10.0;50.0;2;3],file,-
+horde,Horde,Horde,-,-,-,-,-,Decreases all attributes by 65%,-,-,[0.35],code,-
+humility,Humility,Humility,-,-,-,-,-,SkillType.Healing output increased by 0.25x Discipline. Cannot target self.,Healing allies also heals yourself for 33% of health restored,Also heals your Blessing target for 33% of health restored,[0.25;4],code,-
+hunterstance,HunterStance,Hunter Stance,Hunter Stnc,-,-,-,-,Stance. Counterattack for 1x Power when targeted by SkillType.Melee skills. Active while in front row.,Adds up to 1x Technique to hits with SkillType.Attack skills,Increases piercing by 50% for SkillType.Attack skills while active,[0.5;0.8;1.0;2;8;3;6;7;5],file,-
+huskmindshield,HuskMindShield,Mind Barrier,-,-,-,-,-,Blocks 100% of all damage taken. Percentage blocked reduced after an ally husk is downed.,-,-,[0.5;1.0],code,-
+hydraulicsuit,HydraulicSuit,Hydraulic Suit,Hyd.Suit,-,-,-,-,Increase Power by +25 for each SkillType.Attack use.,50% increased chance to hit with SkillType.Attack skills,Reduce turn delay with SkillType.Attack skills by 35%,[0.65;1.0;1.5;25.0;3;2],code+file,-
+hypnoticpresence,HypnoticPresence,Hypnotic Presence,Hypno Prsnce,-,-,-,-,Enemies take 1.75x Technique SkillType.Sleep damage before every turn.,Decreases dodge chance by up to 50% based on Sleep,Increases damage taken by up to 35% based on Sleep,[0.35;0.5;1.0;1.75;2;3],file,-
+iaido,Iaido,Iaido,-,-,-,-,-,Deals 1x Power SkillType.Physical damage to a random enemy at start of turn.,Restore 20% of MP when triggered,Uses OWNER.NAME's first skill instead when triggered,[0.2;3;2],code,-
+icespikes,IceSpikes,Ice Spikes,-,-,-,-,-,"When hit by a SkillType.Melee Attack, return SkillType.Ice damage to attacker based on Toughness. Applies Frostbite.",-,-,-,code,-
+icyspikes,IcySpikes,Icy Spikes,Icy Spikes,-,-,-,-,"When hit by a SkillType.Melee Attack, return 50% of damage received as SkillType.Ice damage to attacker.",-,-,[0.5],code+file,-
+imitation,Imitation,Imitation,-,-,-,-,-,"Whenever an ally uses a skill copied by Martial Database, OWNER.NAME has a 50% chance to use the same skill if possible.",Targets enemy with Assign Target effect if possible,Skill no longer costs MP,[3;2],code,-
+imperialguard,ImperialGuard,Imperial Guard,ImperialGuard,-,-,-,-,Automatically use Bulwark at start of turn.,Deal 25% increased damage during Bulwark,Gain 5% turn progress when taking redirect damage,[0.25;5.0;2;3],code,-
+impervious,Impervious,Impervious,-,-,-,-,-,"Cannot take damage or healing, and resists all debuffs.",-,-,[5],code,-
+impetus,Impetus,Impetus,-,-,-,-,-,Bound Imp gains 50% turn progress at the end of OWNER.NAME's turn.,Increases Imp's Speed by 100 for 1 turn,Imp heals for 25% of missing HP,[0.25;1.0;50.0;2;3],code,-
+incorporeal,Incorporeal,Incorporeal,-,-,-,-,-,"Takes 50% increased damage from SkillType.Spell skills, but 50% less from other sources.",No longer take extra SkillType.Spell damage,Automatically Fade after being hit,[0.5;2],code,-
+incorruptible,Incorruptible,Incorruptible,-,-,-,-,-,Resist all Taunt and Charm enemy effects.,Immune to SkillType.Sleep damage,Start battle with 3 Resist,[0.2;3;2;4],code,-
+increasedendurance,IncreasedEndurance,Endurance,-,-,-,-,-,Increases Endurance (AI only skill),-,-,[1.25],code,-
+infernalheat,InfernalHeat,Infernal Heat,Heat,-,-,-,-,Gain Focus and Endurance at start of turn.,-,-,[0.05;25.0],code,-
+infernalspirit,InfernalSpirit,Infernal Spirit,Infernal,-,-,-,-,"With 4 or more stacks of Inner Fire, deal 1x Focus SkillType.Fire damage to everyone at the end of your turn.",Consumes 10% of current MP to increase damage,Damage gains 35% piercing,[0.35;1.0;3],code,-
+infinitybarrier,InfinityBarrier,Infinity Barrier,Inf.Barrier,-,-,-,-,Blocks an unknown amount of HP damage.,-,-,[3;2;4],code,-
+infinitygenerator,InfinityGenerator,Infinity Generator,InfGen,-,-,-,-,Restore 10% Max MP every turn.,Increases all MP healing received by 35%,Works during Forcefield,[0.1;0.35;2;3],code,-
+infusedrobe,InfusedRobe,Infused Robe,-,-,-,-,-,Gain Spellscreen at the start of OWNER.NAME's turn.,Spellscreen has 2x absorption on OWNER.NAME,OWNER.NAME's Spellscreen now blocks damage from all hit types,[2.0;2;7;5],code,-
+ingenuity,Ingenuity,Ingenuity,-,-,-,-,-,Reduces MP cost of all skills to 0.,Damage and healing increased by 20% for SkillType.Gadget skills,Decreases turn delay of SkillType.Gadget skills by 15%.,[0.2;0.85;1.0;2],code,-
+innerpeace,InnerPeace,Inner Peace,Inner Peace,-,-,-,-,Regenerate 5-10% of max HP at the start of every turn.,SkillType.MP damage taken decreased by 75%,Lose 25% less Stamina when traveling through conduit space portals,[0.05;0.25;0.75;2;3],file,-
+inorganic,Inorganic,Inorganic,-,-,-,-,-,"Cannot be controlled. Immune to damage and healing, and prevents Bleedout. Always Rooted.",Attributes cannot be reduced below base,Resist all SkillType.Debuff effects,[2;3;5],code,-
+inspirational,Inspirational,Inspirational,Inspirational,-,-,-,-,Allies affected by SkillType.Song skills gain 0.1x OWNER.NAME's Technique as MP every turn.,Adds up to 0.20x Technique damage to ally skills,Ally skills have 10% decreased turn delay,[0.1;0.2;0.9;1.0;2;3],file,-
+insurance,Insurance,Insurance,-,-,-,-,-,"Gain Direct Billing healing as a shield, up to 1x Max MP.",Shield takes 35% less damage,Start battle at max shield,[0.5;3;2;4],code,-
+interdimensional,Interdimensional,Interdimensional,Intdimnsnl,-,-,-,-,Immune to HP damage and stamina loss.,50% decreased SkillType.MP damage taken,Start battle with 3 Resist,[0.5;2;3],code,-
+interest,Interest,Interest,Interest,-,-,-,-,Gain 25% of damage done by Debt as healing.,Gain 25% of the healing gained as Toughness up to +100,Gain 25% of the healing gained as Power up to +100,-,file,-
+invincible,Invincible,Invincible,-,-,-,-,-,Cannot be downed.,-,-,-,code,-
+ironwill,IronWill,Iron Will,Iron Will,-,-,-,-,Take 50% decreased damage when at critical HP.,Take 50% decreased SkillType.Stun and SkillType.Sleep damage,"Once per battle, revive self at 50% HP the turn after being downed",[0.5;2],file,-
+junkarmor,JunkArmor,Junk Armor,Junk Armor,-,-,-,-,Negates SkillType.Physical damage taken. Three uses.,Regain full uses after Transform,Restores other SkillType.Gadget skills on use,[0.1;3;2],code+file,-
+justice,Justice,Justice,Justice,-,-,-,-,Gain 50% increased Speed if an ally is critical.,Gain 50% increased Technique if an ally is critical,Damage gains 50% piercing if an ally is critical,[0.5;1.0;1.5;2;3],code+file,-
+killbot,KillBot,KillBot,-,-,-,-,-,Automatically summon KillBot in battle.,KillBot gains Eye Laser skill,KillBot gains copies of your equipped relics,[0.25;3],code,-
+killbothaywire,KillBot_Haywire,Haywire,-,-,-,-,-,KillBot's Power is increased by 100% if Otto is Downed.,Speed increased by 50%,KillBot gains a free turn immediately,[1.5;2],code,-
+lastgasp,LastGasp,Last Gasp,-,-,-,-,-,Automatically take an extra turn when downed.,-,-,-,code,-
+lawman,Lawman,Lawman,Lawman,-,-,-,-,Enemies become Lawbreakers after targeting your party.,Adds up to 0.5x OWNER.NAME's TEC to damage on hits against Lawbreakers,Allies always hit Lawbreakers,[0.5;3],file,-
+leadfists,LeadFists,Lead Fists,-,-,-,-,-,Gain a stack of Resolve when missing with a SkillType.Melee skill hit.,SkillType.Melee skills deal 35% increased critical hit damage,Adds up to 0.35x Toughness to SkillType.Melee skill hits,[0.35;3;2],code,-
+legacycode,LegacyCode,Legacy Code,-,-,-,-,-,Skills granted by Relics deal 25% increased damage and healing.,Increases SkillType.Gadget skill uses by 1,Skills granted by Relics have 25% reduced turn delay,[0.25;0.75;1.0;2;3],code,-
+lethaltoxicity,LethalToxicity,Lethal Toxicity,Toxicity,-,-,-,-,"When hit by a SkillType.Melee Attack, badly poison the attacker.",-,-,[0.2;0.8],file,-
+lifeonhit,LifeOnHit,Life Steal,LifeSteal,-,-,-,-,Restores HP based on damage dealt.,-,-,[0.35],code,-
+lifesupportsystem,LifeSupportSystem,Life Support System,Life Support,-,-,-,-,Regenerate 10% of missing HP at the start of every turn.,Removes one debuff,Lingers when using Transform,[0.1;3;2],file,-
+liquidmetal,LiquidMetal,Liquid Metal,Liquid Mtl,-,-,-,-,"Take 60% decreased SkillType.Physical and SkillType.Stun damage, but 2x damage from SkillType.Fire and SkillType.Ice.","When hit by a SkillType.Melee attack, return 2x TGH SkillType.Stun damage to attacker",Stamina loss decreased by 75%,[0.4;1.0;2;3],file,-
+livingsnowforms,LivingSnowForms,Snow Drift,Snow Drift,-,-,-,-,Living snow changes forms at certain times.,-,-,[0.5;0.6;0.8;1.0;1.05;3;2],code+file,-
+lonesurvivor,LoneSurvivor,Lone Survivor,-,-,-,-,-,Speed and power increased based on number of allies remaining.,-,-,[0.75;1.0;1.25;5.0],code,-
+lonewolf,LoneWolf,Lone Wolf,-,-,-,-,-,Acts on his own in battle.,Increases all attributes by 20%,35% reduced Stamina loss when traveling through conduit space,[0.65;1.2;2;3],code,-
+lootgoblin,LootGoblin,Loot Goblin,-,-,-,-,-,Gain one extra item from battle rewards.,Increases particles earned from battle rewards by 15%,25% chance for an added rare item drop from battle rewards,[1.15;2],code,-
+lucidmind,LucidMind,Lucid Mind,-,-,-,-,-,Spirit Shield cannot be dispelled and activates at start of battle.,Discipline increased by 35% of Wisdom,Wisdom and Discipline cannot be reduced below base,[0.35;2;3],code,-
+luminous,Luminous,Luminous,Luminous,-,-,-,-,Dodge chance increased by 50%.,Increases hit chance and critical hit chance by 35%,Adjacent allies' dodge chance increased by 25%,[0.65;1.25;1.35;1.5;2;3],code+file,-
+mun8,MUN8,MU-N8,M,-,-,-,-,Allies lose one SkillType.Debuff effect every turn.,SkillType.Poison damage taken by allies reduced by 50%,Allies gain 1 Resist after their turn,[0.5;2;3],code+file,-
+macuahuitl,Macuahuitl,Macuahuitl,Macuahuitl,-,-,-,-,Hits with SkillType.Attack skills cause 50% SkillType.Physical damage over 3 turns. Stacks.,Deals 5% more damage per stack,Damage can critically hit,[0.05;0.5;1.0;3;2;4],file,-
+magmabeastforms,MagmaBeastForms,Rock Shell,Rock Shell,-,-,-,-,Magma Beast changes forms when its rock shell is broken.,-,-,[0.5;5.0;2;3;4],code+file,-
+magmabody,MagmaBody,Magma Body,-,-,-,-,-,"When hit by a SkillType.Physical SkillType.Melee Attack, return 1x Focus SkillType.Fire damage to attacker.",-,-,-,code,-
+magmaspray,MagmaSpray,Magma Spray,Magma Spray,-,-,-,-,"At start of next turn, hit a random enemy with ranged SkillType.Fire damage.",-,-,[0.05;0.8;1.0;4.0;5.0],code+file,-
+manashield,ManaShield,Mana Shield,-,-,-,-,-,"100% of damage taken is converted to SkillType.MP damage, unless MP is too low.",MP regen rate increased by 4x,Speed increased by 100% when MP is below 25% remaining,[0.25;4.0;3;2],code,-
+manifestation,Manifestation,Manifestation,Manifest,-,-,-,-,Increases Toughness and Endurance by 35% each time an ally is Downed. Max 5 stacks.,Heal 20% Max HP when an ally is Downed,Max 10 stacks,[0.2;0.35;1.0;5.0;10.0;2;3],code,-
+mantra,Mantra,Mantra,Mantra,-,-,-,-,Increases Focus by +15 before every turn.,Restores 5% of max HP at the start of turn,Gain 1 Resist every turn,[0.05;15.0;2;3],file,-
+markedtarget,MarkedTarget,Marked Target,Marked Target,-,-,-,-,Random enemy becomes Marked. Can only target that enemy but deal 50% more damage.,Counterattack Marked enemy after every turn,Always hit Marked enemy,[1.5;3;2],file,-
+martialprodigy,MartialProdigy,Martial Prodigy,-,-,-,-,-,OWNER.NAME's first SkillType.Attack skill hit on a target cannot miss and is always critical.,Adds 50% of Technique to Discipline,Adds up to 0.5x Discipline damage to SkillType.Attack hits,[0.5;2],code,-
+masterofmagic,MasterOfMagic,Master of Magic,Master Magic,-,-,-,-,MP cost of SkillType.Spell skills decreased by 50%.,Chance to hit with SkillType.Spell skills increased by 50%,Skill level of non-passive SkillType.Spell skills increased by +1,[0.5;1.5;3;2],code,-
+masterofsong,MasterOfSong,Master of Song,Songmaster,-,-,-,-,OWNER.NAME's different SkillType.Song skills can stack with each other. Technique decreased by 10% for each song past the first.,MP cost decreased by 25% for SkillType.Song skills,Turn delay decreased by 20% for SkillType.Song skills,[0.8;1.0;3],code,-
+matrixcapacitor,MatrixCapacitor,Matrix Capacitor,Matrix Cpctr,-,-,-,-,Increases maximum MP by 300%.,Adds +20% to maximum MP increase every turn,25% decreased SkillType.MP damage taken,[0.2;0.75;1.0;4.0;2;3],code,-
+mechshield,MechShield,Mech Shield,Mech Shld,-,-,-,-,Blocks damage and reflects SkillType.Ranged attacks.,-,-,[0.5;0.6;5;2;3;4],code,-
+mechanical,Mechanical,Mechanical,-,-,-,-,-,"Immunity to SkillType.Poison damage, but weakness to SkillType.Lighting damage.",-,-,[0.1;0.25;1.0;3.0],code,-
+medslimesplitbottom,MedSlimeSplitBottom,Burst,-,-,-,-,-,Splits into smaller blobs when under 1/3 HP.,-,-,-,code,-
+medslimesplittop,MedSlimeSplitTop,Burst,-,-,-,-,-,Splits into smaller blobs when under 1/4 HP.,-,-,-,code,-
+medicaldegree,MedicalDegree,Medical Degree,MedDegree,-,-,-,-,Increases SkillType.Healing from skills by 25%.,Increases Wisdom by 35%,Increases Max MP by 25%,[0.25;1.0;1.25;1.35;2;3],code,-
+meltdown,Meltdown,Meltdown,-,-,-,-,-,"Die immediately if downed, but deal 2x-3x Power SkillType.Energy damage to all enemies based on Nuclear Battery charge. Not as a summon.",Damage increased to 3x-6x Power,Damage increased to 4x-8x Power,[0.03;0.1;0.2;0.32;0.4;0.5;0.525;0.8;1.0;1.8;2.0;2.9;3;2],code,-
+mentalfortress,MentalFortress,Mental Fortress,Mental Frt,-,-,-,-,Allies gain 50% of Cain's Wisdom.,Reduces MP damage taken by 50% for allies,Doubles MP regeneration for allies,[0.5;2;3],file,-
+mentalist,Mentalist,Mentalist,Mentalist,-,-,-,-,SkillType.Debuff effects cannot be resisted or dispelled when applied by OWNER.NAME to sleeping targets.,SkillType.Buff and SkillType.Debuff effects last one extra turn,"When any enemy falls asleep, gain +15 TEC, up to 5 stacks",[1.0;15.0;2;3],file,-
+merciless,Merciless,Merciless,-,-,-,-,-,Deal 50% increased damage against critical HP enemies.,Deal 10% increased damage for each SkillType.Debuff on target,35% Chance to reduce critical HP non-Boss target HP to one,[0.1;0.5;35.0;3;2],code,-
+midnightcurse,MidnightCurse,Midnight Curse,Midnight Crs,-,-,-,-,"Lose control, but gain Rip and Tear skills and 50% increased attributes, after 3 turns.",35% chance to repeat SkillType.Attack skills,Gain Free Turn when activated,[1.5;35.0;3;2],code+file,-
+mimemaster,MimeMaster,Mime Master,MimeMstr,-,-,-,-,Gain 5% of attributes from characters of currently copied Mimicry skills.,Invisible Wall no longer consumes MP,Pull Rope now applies Prank effect,-,code,-
+mindmirror,MindMirror,Mind Mirror,-,-,-,-,-,"Whenever an enemy uses a SkillType.Spell skill, use the same skill if possible. When an enemy gains a free turn, gain one as well.",-,-,[0.1;0.25;0.4;0.55;0.7;0.85;0.9;2;7],code,-
+mindless,Mindless,Mindless,-,-,-,-,-,Attacks uncontrollably but immune to SkillType.Stun and SkillType.Sleep damage.,-,-,-,code,-
+mirrorclones,MirrorClones,Mirror Clones,-,-,-,-,-,Copies opponent team at the start of battle.,-,-,[5],code,-
+mischievous,Mischievous,Mischievous,-,-,-,-,-,"After Blueberry applies SkillType.Debuff to an enemy, add 1 turn to another random SkillType.Debuff duration on the same target.",Restore 0.75x Focus HP after applying SkillType.Debuff,10% chance to gain Free Turn after an ally applies SkillType.Debuff to an enemy,-,code,-
+monkeysguile,MonkeysGuile,Monkey's Guile,Mnky Guile,-,-,-,-,Summon master's AGI and SPD increased by +15.,-,-,[15.0],code,-
+mortalsin,MortalSin,Mortal Sin,Sin,-,-,-,-,"Gain 2 Sin after using SkillType.Attack skills. Each stack adds up to 0.15x Focus SkillType.Dark damage to SkillType.Attack hits, but increases damage taken by 10%.",Each stack increases SkillType.Attack damage by 5%,Each stack increases Speed by +5,[0.05;0.1;0.15;5.0;3;2],file,-
+mutatedheads,MutatedHeads,Mutated Heads,-,-,-,-,-,The twins' two mutant heads have different strategies.,-,-,[0.35;0.75;2;6;3;4],code,-
+mutatingdna,MutatingDNA,Mutating DNA,MutantDNA,-,-,-,-,"Every turn, gain +25 to a random attribute for 3 turns. Stacks.",Increases 3 attributes,Increases 5 attributes,[25.0;2],code,-
+natureaffinity,NatureAffinity,Nature Affinity,Nature Afn,-,-,-,-,Gain Nature stack after using Nature Magic. Stacks decreases turn delay for Astral Magic. Max 5 stacks.,Each stack increases Toughness by 10,Each stack increases Endurance by 10,[0.85;1.0;10.0;2;3],file,-
+naturesshroud,NaturesShroud,Nature's Shroud,Shroud,-,-,-,-,Lose 25% less stamina when traveling through portals in conduit space.,Start battle with 3 Resist,Take 35% decreased damage from SkillType.Spell skills,[0.65;0.75;3;2],code,-
+nestled,Nestled,Nestled,-,-,-,-,-,Take reduced damage while active.,-,-,[0.05;0.35;0.5;0.65;0.8;0.85;1.0;3;2],code,-
+neurotoxin,Neurotoxin,Neurotoxin,Neurotoxin,-,-,-,-,Apply stack to target on SkillType.Attack skill hits. Target takes 10% Max HP SkillType.Poison damage after each turn for 3 turns.,Target agility reduced by 15% per stack,Target speed reduced by 15% per stack,[0.1;0.85;3;2],code+file,-
+ninelives,NineLives,Nine Lives,-,-,-,-,-,100% chance to survive fatal damage with 1 HP. Chance decreases by 10% each time it triggers.,Restores 50% Max HP when revived,Bleedout time increased by 2 turns,[0.5;0.75;2;3],code,-
+nobleedout,NoBleedOut,-,-,-,-,-,-,Cannot bleed out.,-,-,-,code,-
+nosell,NoSell,No-Sell,No-Sell,-,-,-,-,"The first time Zeke is critical, blocks up to 50% Max HP damage from hits.",Dispels all SkillType.Debuff,Fully charges Finisher,[0.25;0.5;0.95;2;3;4],file,-
+noncombatant,NonCombatant,Non-Combatant,Non-Combatant,-,-,-,-,Cannot be directly targeted by enemies for 5 turns or until targeting an enemy.,25% increased Toughness while active,25% increased Discipline while active,[1.25;2;3],file,-
+nuclearbattery,NuclearBattery,Nuclear Battery,Nuke Battery,-,-,-,-,Gains 1% charge for every 10 damage blocked by Kinetic Barrier.,"Increases damage dealt by SkillType.Attack hits by up to 100%, based on charge",Gain 10% charge passively before turn,[10.0;2;3],code,-
+nuisance,Nuisance,Nuisance,Nuisance,-,-,-,-,Redirects 50% of damage taken to strongest nearby ally.,Taunt interrupted enemies for one turn,50% chance to dodge taunted enemies,[0.05;0.5;50.0;2;7;3],code+file,-
+nullify,Nullify,Nullify,Nullify,-,-,-,-,Reduces SkillType.Fire SkillType.Lightning and SkillType.Ice damage taken by 60%.,Also reduces SkillType.MP SkillType.Stun and SkillType.Sleep damage,Applies to allies at half strength,[0.4;0.7;2;3],file,-
+oneforall,OneForAll,One For All,OneForAll,-,-,-,-,Automatically Protects the weakest adjacent ally.,Protect now redirects 50% more damage,Reduces redirected damage by 50%,-,code,-
+opportunist,Opportunist,Opportunist,-,-,-,-,-,Gain Free Turn the first time an enemy is at critical HP.,Remove all SkillType.Debuff when triggered,Gain Ambush when triggered,[2;3],code,-
+overclocked,Overclocked,Overclocked,Overclocked,-,-,-,-,Gain +18 Speed and Focus every turn.,-,-,-,code+file,-
+overheat,Overheat,Overheat,-,-,-,-,-,"SkillType.Fire skills sometimes increase your damage by 15% per stack, but take 10% Max HP SkillType.Fire damage over time. Stacks 10 times.",Take 50% less SkillType.Fire damage over time,Increases Speed by 10% per stack,[0.1;0.15;0.5;1.0;1.1;3],code,-
+owlpresence,OwlPresence,Owl Presence,OwlPresence,-,-,-,-,Restore 15% MP after every turn.,-,-,[0.15],code,-
+owntempo,OwnTempo,Own Tempo,-,-,-,-,-,Acts on his own in battle. Cannot be commanded. Immune to all Taunt and Charm enemy effects.,Speed cannot be reduced below base,5% chance to gain a free turn after any ally or enemy turn ends,[0.2;5.0;3;2;4],code,-
+pacifist,Pacifist,Pacifist,-,-,-,-,-,Cannot directly target enemies.,Applies a stack of Doom Prophecy to enemies that hit Sandeep,Applies a stack of Nirvana to allies that directly heal Sandeep,[2;3],code,-
+packleader,PackLeader,Pack Leader,Pack Leader,-,-,-,-,"When Ghalib gains a Free Turn, it is transferred to his currently deployed Menagerie Beasts, if possible.","When targeted by a SkillType.Melee skill, Ghalib's summon counter attacks","Ghalib's DSC increased by +15 for each Beast ally, including summons",[2;7],code+file,-
+paleservants,PaleServants,Pale Servants,PaleServants,-,-,-,-,Automatically summon Zombies that block 50% of damage Sovras takes.,Zombies gain increased Endurance,Zombies gain life steal when attacking,[0.05;0.25;0.5;2;3],code,-
+parmula,Parmula,Parmula,Parmula,-,-,-,-,50% Chance to use MP to negate SkillType.Physical hits taken.,Counter with Gladius if Parmula negates damage,Counter with Gladius if any hit is dodged,[50.0;2;7;3],file,-
+pharmaceuticals,Pharmaceuticals,Pharmaceuticals,-,-,-,-,-,Add up to 1x Focus MP Healing from items used by OWNER.NAME.,Healing items also dispel one SkillType.Debuff,Gain an extra item from battle rewards,[1.0;2;3],code,-
+phylactery,Phylactery,Phylactery,-,-,-,-,-,Sacrificed HP charges Blood Essence skill.,Increases Focus by Blood Essence charge percent,Cast Blood Essence automatically if fully charged when Downed,[1.0;2;3],code,-
+piety,Piety,Piety,Piety,-,-,-,-,Each SkillType.Holy skill use increases Focus by 10% of Discipline. Max 5 stacks.,Each SkillType.Holy skill use increases Discipline by 20%,Each cast counts twice,[0.1;1.1;2],file,-
+pitsummoner,PitSummoner,Pit Summoner,-,-,-,-,-,Summons allies from the pits of hell.,-,-,[0.06;0.76;1.0],code,-
+plague,Plague,Plague,Plague,-,-,-,-,Deals 0.25x Focus SkillType.Poison damage over time for 3 turns. Affects additional target every turn.,Affects additional target every turn,Lasts until dispelled,[2;3;4],code+file,-
+plaguebearer,Plaguebearer,Plaguebearer,-,-,-,-,-,"Each turn, randomly spread 5 stacks of Plague.",Spread 5 stacks of Plague when attacked,Allies start with 5 stacks of Plague,[3;2],code,-
+plant,Plant,Photosynthesis,Plant,-,-,-,-,"Weakness to SkillType.Ice damage, but small HP regen per turn.",-,-,[0.05;0.1;0.5;1.0],file,-
+poisonpollen,PoisonPollen,Green Pollen,Grn Pollen,-,-,-,-,Take 15% of current HP as SkillType.Poison damage every turn. Spreads to another ally or enemy every turn.,-,-,[0.05;0.15],file,-
+poisonpollenold,PoisonPollenOld,Poison Pollen,-,-,-,-,-,Take 20% of current HP as SkillType.Poison damage every turn. Stacks every turn.,-,-,[0.2],code,-
+powerarmor,PowerArmor,Power Armor,Power Armor,-,-,-,-,Use MP to nullify incoming damage under 15% of current HP.,Decreases damage from the highest damage type taken by 30%,The first fatal damage received after every turn is nullified,[0.15;0.7;2;3],file,-
+powerup,PowerUp,Power Up,-,-,-,-,-,Power increased by 20%.,-,-,[1.2],code,-
+poweredservos,PoweredServos,Powered Servos,Pwr Servos,-,-,-,-,"Agility increased by up to +100, based on Nuclear Battery charge.",Speed increased by up to +100,Critical hit chance increased by up to 200%,[1.0;2;3],code,-
+predator,Predator,Predator,Predator,-,-,-,-,Increases Power by up to 100% based on current health.,Increases Technique by up to 100%,Increases Speed by up to 100%,-,file,-
+primalroar,PrimalRoar,Primal Roar,P. Roar,-,-,-,-,Deals 1x Power SkillType.Stun damage to all enemies at start of battle. Always hits.,Gain 1 Reckless Attack stack on use,Gain 2 Reckless Attack stacks on use,[0.015;0.1;0.15;0.5;0.65;1.5;16.0;26.0;2;3],code,-
+propagate,Propagate,Propagate,-,-,-,-,-,Resummons Deathcaps and Morels every third turn.,-,-,[0.5;1.0;1.5;6],code,-
+protectionrunes,ProtectionRunes,Protection Runes,-,-,-,-,-,Automatically Protects all adjacent allies.,Adjacent allies gain Spellscreen on OWNER.NAME's turn,Prevents protected allies being downed 25% of the time,[25.0;2;7;3],code,-
+protective,Protective,Protective,-,-,-,-,-,Automatically Protects the weakest adjacent ally.,Protects 2 allies,Protects 3 allies,[2;7;3],code,-
+protectivearmor,ProtectiveArmor,Protective,-,-,-,-,-,Automatically Protects adjacent allies as long as armor is closed.,Protects 2 allies,Protects 3 allies,-,code,-
+protonetics,Protonetics,Protonetics,Protonetics,-,-,-,-,Lose 25% less Stamina when traveling through conduit space. Take 10% Max HP SkillType.Physical damage every turn.,Decreases SkillType.Stun and SkillType.Sleep damage taken by 25%,Reduce duration of SkillType.Debuff to 1,[0.1;0.25;0.75;2;3],file,-
+psibarrier,PsiBarrier,Psi Barrier,Psi Barrier,-,-,-,-,Blocks up to 5x Focus direct damage taken by the party. Activates at battle start.,-,-,[0.25;0.5;1.5;40.0],code+file,-
+psionicshield,PsionicShield,Psionic Shield,-,-,-,-,-,Immune to SkillType.MP damage.,Start battle with 1 Resist and gain 1 Resist every turn,Wisdom and Discipline cannot be reduced below base,[2;3],code,-
+quantummechanics,QuantumMechanics,Quantum Mechanics,Quantum Mech.,-,-,-,-,Gain Free Turn when using Transform.,Decreased turn delay after Transform,Increases Speed by +10 every turn,[10.0;35.0;3;2],file,-
+quickhands,QuickHands,Quick Hands,-,-,-,-,-,SkillType.Attack and SkillType.Gadget skills cannot miss.,Landing a critical hit has a 20% chance to grant a Free Turn,Speed increased by 25% of Technique,[0.25;20.0;3;2],code,-
+r3gnx,R3GnX,R3Gn-X,R3Gn-X,-,-,-,-,"Restores up to 13% Max HP every turn based on missing HP, even if downed. Prevents Bleedout.",Increases Endurance every turn based on amount healed,Increases Toughness every turn based on amount healed,[0.5;4.0;2;3],file,-
+ram,RAM,RAM,RAM,-,-,-,-,"Gain one stack for each SkillType.Buff or SkillType.Debuff dispelled by Hack or Reprogram, lasting 3 turns. Increases Focus by +10 per stack.",Increases Speed by +10 per stack,Gain one stack before every turn,[10.0;2;3],file,-
+racketeer,Racketeer,Racketeer,Racketeer,-,-,-,-,OWNER.NAME steals 10% of all attributes from allies he Protects.,OWNER.NAME steals 10% of all attributes from enemies he Extorts,Take 50% less damage from Extorted enemies,[0.5;0.9;3;2],file,-
+rage,Rage,Rage,Rage,-,-,-,-,"At 3 Reckless Attack stacks, gain 35% increased Power and Toughness for 3 turns, and remove all Reckless Attack stacks.",All taken damage is converted to SkillType.Physical damage,Increases damage dealt by 25%,[0.15;0.25;1.35;3;2;5],file,-
+raider,Raider,Raider,-,-,-,-,-,Gain 10% Turn Progress when dealing damage over time.,Deal 50% increased damage to enemies with lower Power,Frenzy lasts 5 turns,[0.5;10.0;2],code,-
+rallyingpresence,RallyingPresence,Rallying Presence,Rallying Pres.,-,-,-,-,"When entering battle, increases all allies' Speed and Technique by 25% for 3 turns.",Increases Power and Toughness by 25%,Heals allies for 10% of Max HP after every turn,[0.1;1.25;2;3],file,-
+reactionbooster,ReactionBooster,Turbo Boost,Turbo,-,-,-,-,Speed increased by up to 500% based on missing HP.,-,-,[1.0;5.0],code,-
+reactionary,Reactionary,Reactionary,Reactionary,-,-,-,-,"40% chance to counterattack with fight skill after being hit by a melee skill, 100% if it was critical. Gain a free turn when an ally is downed.",-,-,[40.0;2;7],code+file,-
+readomen,ReadOmen,Read Omen,ReadOmen,-,-,-,-,"At start of OWNER.NAME's turn, a random ally gains a Free Turn.",Ally gains 50% of missing MP,OWNER.NAME also gains the ally's restored MP,[0.5;0.65;0.8;1.0;2;3],code,-
+reassemble,Reassemble,Reassemble,-,-,-,-,-,"When Downed, sacrifice 10% Stamina and skip your next turn to revive at full HP.",No longer skip turn after revive,Activate Rekindle after revive,[-0.1;2;3],code,-
+redpollen,RedPollen,Red Pollen,Red Pollen,-,-,-,-,Damage taken increased by 15%. Spreads to another ally or enemy every turn.,-,-,[0.15;0.95],file,-
+redpollenold,RedPollenOld,Red Pollen,-,-,-,-,-,Take 25% increased damage. Stacks every turn.,-,-,[0.25],code,-
+reform,Reform,Reform,-,-,-,-,-,"Once per battle, skip the turn after being downed to revive self at 33% HP",Revive at 66% HP,Activate twice per battle,[0.33;0.66;3;2],code,-
+regeneratingmp,RegeneratingMP,Regenerating,-,-,-,-,-,-,-,-,-,code,-
+regeneration,Regeneration,Regeneration,Regeneration,-,-,-,-,Regenerate 20% of missing HP every turn. Prevented by damage over time.,Chance to dispel one SkillType.Debuff,Ignores one damage over time effect,[0.2;1.0;35.0;3;2],file,-
+relentless,Relentless,Relentless,-,-,-,-,-,Gain Free Turn the first time an enemy is at critical HP or downed.,Deal 25% increased damage against critical HP enemies,Speed increased by 50% when any living enemy is at critical HP,[0.25;1.5;3;2],code,-
+replacement,Replacement,Replacement,-,-,-,-,-,"On Death, be replaced by another Immortal up to 3 times, as long as at least one other ally is alive and not downed.",Reduces Bleed Out to one turn,Gain Free Turn when replaced,-,code,-
+reservebattery,ReserveBattery,Reserve Battery,Reserve Battery,-,-,-,-,Doubles MP Regeneration per turn.,Restores 5-10% Max HP at the start every turn,"Once per battle, skip the turn after being downed to revive self at 50% HP",[0.05;0.5;3;2],code+file,-
+resistelements,ResistElements,Resist Elements,-,-,-,-,-,SkillType.Fire SkillType.Ice and SkillType.Lightning damage taken decreased by 90%.,-,-,[0.1],code,-
+resistant,Resistant,Resistant,-,-,-,-,-,Gain 1 Resist before every turn.,Gain 1 Resist after receiving SkillType.Debuff,SkillType.Debuff last half as long,[3],code,-
+resolve,Resolve,Resolve,Resolve,-,-,-,-,Toughness increased by +15 when hit or taking self damage. Stacks up to 10 times.,Endurance increased by +10 per stack,Critical hit chance increased by 25% per stack,[1.25;10.0;15.0;2;3],file,-
+returnfire,ReturnFire,Return Fire,RtrnFire,-,-,-,-,Use MP to counterattack with your Primary skill when Protected ally is targeted.,Decreases MP cost by 35%,Counterattack gains 25% piercing,[0.25;1.0;2;7;3],code,-
+revenge,Revenge,Revenge,-,-,-,-,-,Gain a free turn when an ally is downed.,-,-,-,code,-
+robotic,Robotic,Robotic,R,-,-,-,-,Prevents Bleedout.,Reduces SkillType.Physical damage taken by 50%,65% reduced Stamina loss,[0.35;0.5;2;3],code,-
+rockarmor,RockArmor,Rock Armor,Rock Armor,-,-,-,-,Take 25% reduced damage when at critical HP.,-,-,[0.75],code+file,-
+rockshell,RockShell,Rock Shell,Rock Shell,-,-,-,-,"Once per battle, prevents all damage and heals 50% of HP. Activates when at critical HP.",-,-,[0.25;0.5;1.0;5;2;3;4],code+file,-
+rogueai,RogueAI,Rogue AI,-,-,-,-,-,Automatically acts in battle. Prevents Bleedout.,Deal 50% increased damage against critical HP enemies,25% increased attributes against Extreme Danger and Bosses,[0.5;1.25;3;2],code,-
+rooted,Rooted,Rooted,-,-,-,-,-,Cannot be shifted.,-,-,[2.1],code,-
+runecarving,Runecarving,Runecarving,-,-,-,-,-,Rune effects last forever and cannot be dispelled.,Runes decrease damage taken by 10%,Runes increase all attributes by 15%,-,code,-
+runicstones,RunicStones,Runic Stones,-,-,-,-,-,HP ratio always equal to MP ratio. Lose increasing MP after every turn.,Decrease MP loss by 25%,Increase Max MP by 10% every turn,[0.1;0.75;1.0;25.0;2;3],code,-
+rupture,Rupture,Rupture,-,-,-,-,-,Deals 2.5x FCS SkillType.Energy damage to all enemies when Downed.,Damage increased by 50% Max MP,Damage gains 50% piercing,[0.015;0.15;0.5;0.65;1.0;1.5;26.0;2;3],code,-
+sabertooth,Sabertooth,Sabertooth,-,-,-,-,-,Automatically summon Ka the Sabertooth in battle.,Ka gains Maul skill,Ka gains Takedown skill,[0.25;2;7;3],code,-
+sacredduty,SacredDuty,Sacred Duty,-,-,-,-,-,"Reduces damage taken from Cultists, Undead, and Bosses by 60%.",Reduces duration of SkillType.Debuff effects to 1 turn,Increases all attributes by 15% of Discipline,[0.15;0.4;1.0;3;2],code,-
+samadhi,Samadhi,Samadhi,-,-,-,-,-,Stamina does not affect Focus or Discipline.,Gain 25% of Focus as Discipline,Gain 25% of Discipline as Focus,[0.1;0.25;0.35;1.0;2;3],code,-
+scarredflesh,ScarredFlesh,Scarred Flesh,-,-,-,-,-,Decreases damage taken by up to 80% based on missing HP.,Stamina has 50% decreased effect on Endurance,Decreases duration of SkillType.Debuff to 1 turn,[0.5;0.8;1.0;2;3],code,-
+scavenge,Scavenge,Scavenge,-,-,-,-,-,Up to 50% chance to restore one SkillType.Gadget use when an enemy is Downed. Decreased chance each trigger.,Restores Ally SkillType.Gadget use as well,Gain an extra item from battle rewards,[1.0;50.0;3;2],code,-
+senseweakness,SenseWeakness,Sense Weakness,Sense Wkns,-,-,-,-,"Can view enemy HP, MP, and Attributes in the status menu.",Critical HP enemies take 25% more damage,Critical HP enemies cannot dodge,[0.25;2;3],file,-
+serve,Serve,Serve,Serve,-,-,-,-,Protected allies gain 20% of of OWNER.NAME's attributes.,Protected allies gain 25% increased SkillType.Healing received,Use MP to counter with Pistol when Protected ally is targeted.,[0.2;0.25;2;7],file,-
+shamanicpath,ShamanicPath,Shamanic Path,ShamanPath,-,-,-,-,Automatically Spirit Walk at the start of battle.,Automatically Meditate when critical,Turn delay decreased by 35% while Channeling,[35.0;2;3],code,-
+shardshatter,ShardShatter,Shatter,-,-,-,-,-,-,-,-,[0.05;0.5;1.5],code,-
+sharpneedles,SharpNeedles,Sharp Needles,-,-,-,-,-,"When hit by a SkillType.Melee attack, return 1.25x Toughness SkillType.Physical damage to attacker.",Returned damage can critically hit,Apply Neurotoxin SkillType.Debuff to attacker,[1.25;2;3],code,-
+shatterrockshell,ShatterRockShell,Shatter Shell,-,-,-,-,-,"Removes magma beast's rock shell, dealing SkillType.Physical damage.",-,-,[1.0],code,-
+shattershell,ShatterShell,Shatter Shell,Shatter Shell,-,-,-,-,"Removes Frozen Blob's frozen shell, increasing its speed and focus, decreasing its toughness, and dealing SkillType.Ice damage.",-,-,[0.5;0.7;0.9;1.0;3.0],code+file,-
+shedskin,ShedSkin,Shed Skin,-,-,-,-,-,Dispel one SkillType.Debuff at the start of turn and heal for 20% of missing HP for each removed.,Dispel 2 debuffs,Dispel 3 debuffs,-,code,-
+shieldoffaith,ShieldOfFaith,Shield of Faith,-,-,-,-,-,Reduces SkillType.Dark and SkillType.Energy damage taken by 50%.,Reduces duration of SkillType.Debuff to 1 turn,Gain 5x stronger Holy Shield at start of battle,[0.5;5.0;2;7;3;5],code,-
+shortcircuit,ShortCircuit,Short Circuit,-,-,-,-,-,Gain 10% Turn Progress when directly hit by an enemy.,20% Turn Progress if damage taken is SkillType.Lightning or SkillType.Energy,Gain 10% Turn Progress when directly healed by an ally,[10.0;20.0;2;3],code,-
+shriek,Shriek,Shriek,-,-,-,-,-,"When an ally is Downed, deals 1x Focus SkillType.Sonic damage to all enemies.",Restore 25% Max HP after using Shriek,Deals 50% more damage for each downed ally,[0.12;0.24;0.25;0.5;1.0;1.5;2.0;26.0;2],code,-
+sinenvy,SinEnvy,Envy,-,-,-,-,-,-,-,-,-,code,-
+singluttony,SinGluttony,Gluttony,-,-,-,-,-,-,-,-,-,code,-
+singreed,SinGreed,Greed,-,-,-,-,-,-,-,-,-,code,-
+sinlust,SinLust,Lust,-,-,-,-,-,-,-,-,-,code,-
+sinpride,SinPride,Pride,-,-,-,-,-,-,-,-,-,code,-
+sinsloth,SinSloth,Sloth,-,-,-,-,-,-,-,-,-,code,-
+sinwrath,SinWrath,Wrath,-,-,-,-,-,-,-,-,-,code,-
+sleepspores,SleepSpores,Sleep Spores,-,-,-,-,-,Inflicts a lot of SkillType.Sleep damage after taking damage.,-,-,[0.1;0.5],code,-
+sleightofhand,SleightOfHand,Sleight of Hand,-,-,-,-,-,"When dodging damage, redirect it to a random melee range enemy instead, if possible.","When dodging damage, steal a random SkillType.Buff from attacker",Dodge chance increased by 50%,[1.5;3;2],code,-
+snakebitecoating,SnakeBiteCoating,Snake Bite Coating,Snk Bite Coat,-,-,-,-,Iana's SkillType.Attack skills cause 10% HP SkillType.Poison damage over time for 3 turns. Stacks 3 times.,Decreases target Agility by 15% per stack,Decreases target Speed by 15% per stack,[0.1;0.85;2;3],code,-
+snapback,Snapback,Snapback,Counter,-,-,-,-,Counter with Venom Bite after being targeted by a SkillType.Melee skill.,Counter with Thrash if possible,Counters cannot miss,[2;3],code+file,-
+solarpower,SolarPower,Solar Power,Solar Power,-,-,-,-,Gain +25% to focus and +30 to speed after every turn.,-,-,[1.25;30.0],code+file,-
+soulnexus,SoulNexus,Soul Nexus,Soul Nexus,-,-,-,-,Allies cannot bleed out. Gain 50% of ally's Power and Endurance on their death.,-,-,[0.2],file,-
+souleater,Souleater,Soul Eater,Soul Eater,-,-,-,-,Drain Life steals Power equal to 0.5x Focus. Limit one. Weaker vs Boss.,Also steals Toughness,Also steals Endurance,-,file,-
+soulless,Soulless,Soulless,-,-,-,-,-,"When Downed, sacrifice 10% Stamina and skip next turn to revive at full HP. HP and MP cannot be healed, except by Devour Soul.",Immune to SkillType.Stun and SkillType.Sleep damage,Prevents Stamina loss through conduit space,[-0.1;2;3],code,-
+spawningspores,SpawningSpores,Spawning Spores,-,-,-,-,-,Summons up to 3 Shrooms into empty spots.,-,-,[0.5;3],code,-
+specialist,Specialist,Specialist,-,-,-,-,-,Turn delay of SkillType.Gadget skills decreased by 25%.,Damage increased by 20% for SkillType.Gadget skills,SkillType.Gadget skills always critical hit,[0.2;0.75;1.0;2;3],code,-
+spectral,Spectral,Spectral,Intangible,-,-,-,-,Becomes impervious to damage for 1 turn after being hit.,-,-,[0.25;0.5;0.8],code+file,-
+spellrefraction,SpellRefraction,Spell Refraction,-,-,-,-,-,"Whenever an ally uses a SkillType.Spell skill, OWNER.NAME has a 50% chance to use the same skill if possible.",OWNER.NAME gains 35% turn progress after use,Skill no longer costs MP,[35.0;3;2],code,-
+spidergrowth,SpiderGrowth,Spider Growth,Spider Growth,-,-,-,-,"Gain Speed, Endurance, Power, and Focus after every turn.",-,-,[10.0;15.0;18.0;6],code+file,-
+spidermother,SpiderMother,Mother's Rage,Mother's Rage,-,-,-,-,Gain Power and counter attack with Sweep Attack whenever a Spiderling or Egg is killed.,-,-,[20.0],code+file,-
+spikybody,SpikyBody,Spiky Body,Spiky,-,-,-,-,"When hit by a SkillType.Melee Attack, return SkillType.Physical damage to attacker based on Toughness.",-,-,[0.5],code+file,-
+spinningblade,SpinningBlade,Spinning Blade,SpinBlade,-,-,-,-,Deals 1.5x Power SkillType.Physical damage to enemies adjacent to target.,-,-,-,code,-
+spiritchanneling,SpiritChanneling,Spirit Channeling,SpiritChannel,-,-,-,-,Sustains your Animal Spirit while active. Lasts 3 turns. Channeled.,Animal Spirits gains all stats equal to 35% of OWNER.NAME's Wisdom,Animal Spirits gain a copy of OWNER.NAME's relics,[0.35],code,-
+spiritnexus,SpiritNexus,Spirit Nexus,-,-,-,-,-,"While at maximum MP, Spirit Shield gives received MP to allies.",Spirit Shield increases MP healing received by 25%,Spirit Shield increases maximum MP by 50%,[0.25;1.5;2;3],code,-
+spritely,Spritely,Spritely,Spritely,-,-,-,-,Agility increased by 25% when hit. Stackable. All stacks are lost when you dodge.,Immune to SkillType.Sleep damage,Agility cannot be reduced below base,[0.25;1.0;2;3],file,-
+squadsupport,SquadSupport,Squad Support,Squad Support,-,-,-,-,"Automatically Supports adjacent allies, sharing 25% of your attributes with them.",Supported allies deal 15% more damage,Heals Supported allies for 10% Max HP after every turn,[0.1;0.15;0.25;2;3],code+file,-
+staffofsupremacy,StaffOfSupremacy,Staff of Supremacy,SupremacyStaff,-,-,-,-,Adds up to 10% Max MP SkillType.Energy damage to SkillType.Spell hits.,Adds damage to ally SkillType.Spell hits during Forcefield,Also adds SkillType.MP damage,[0.1;3],code,-
+stagepresence,StagePresence,Stage Presence,-,-,-,-,-,Heals three random allies for 5% Max HP after every skill use.,"When an enemy falls asleep, all allies are healed for 25% Max HP","When an enemy falls asleep, gain a free turn",-,code,-
+steamtanks,SteamTanks,Steam Tanks,-,-,-,-,-,"Maximum MP is set to 750, and gain 250 MP per turn when not in Steam Mech. Negates MP damage and healing.","Max MP increased to 900, and gain 300 MP per turn",Increases Speed by up to 25% based on current MP when not in Steam Mech,[2],code,-
+strikeasone,StrikeAsOne,Strike As One,StrikeAsOne,-,-,-,-,Cana gains a free turn after Iana uses SkillType.Attack skills.,Cana's next Bite does 50% increased damage,Cana's next Bite is always a critical hit,[0.5;3;2],code,-
+strikeback,Strikeback,Strike Back,Strkbk,-,-,-,-,Counter with Venom Bite after being targeted by a SkillType.Melee skill.,Counter with Pirouette if possible,Counters cannot miss,-,code,-
+stringtheory,StringTheory,String Theory,-,-,-,-,-,Refunds 33% of Particles used for Time Break techs.,Less turn delay after Time Break techs,One free Time Break per battle,[3.0;50.0;3;2],code,-
+stunspores,StunSpores,Stun Spores,Stun Spores,-,-,-,-,Inflicts 0.75x POW SkillType.Stun damage to all enemies.,-,-,[0.5],code+file,-
+stunningmockery,StunningMockery,Stunning Mockery,StunMock,-,-,-,-,Adds up to 1x Technique SkillType.Stun damage to hits from skills.,Deals 50% more added damage from Mimicry skills,Damage can critically hit,[1.5;2;3],code,-
+sturdyframe,SturdyFrame,Sturdy Frame,SturdyFrame,-,-,-,-,Stamina has 50% decreased effect on Endurance.,50% effect on Toughness,50% effect on Power,-,code,-
+submerge,Submerge,Submerge,-,-,-,-,-,"After taking 10% of HP as damage from hits, reduce all damage by 90% until next turn.",Restore 25% of Max MP when activated,Remove all SkillType.Debuff effects when activated,[0.1;0.25;0.5;2;3],code,-
+subterfuge,Subterfuge,Subterfuge,-,-,-,-,-,"Automatically Hide after using SkillType.Debuff skills, if not already active.",Heal for 25% Max HP after using Hide,Deal 50% increased indirect damage while Hide is active,[0.25;0.5;2],code,-
+sulfuricresidue,SulfuricResidue,Sulfuric Residue,-,-,-,-,-,Gain 1 stack of Demon Shield after binding an Imp.,Gain 2 stacks,Gain 3 stacks,[3],code,-
+summonbond,SummonBond,Summon Bond,-,-,-,-,-,Gains 20% of summoner's attributes.,-,-,[0.2],code,-
+surgeprotector,SurgeProtector,Surge Protector,SrgeProtect,-,-,-,-,Blocks up to 500 SkillType.Lightning damage per battle.,Blocks up to 1000 SkillType.Lightning damage per battle,Halves SkillType.Lightning damage taken,[0.3;0.5;3;2],code,-
+survivalist,Survivalist,Survivalist,-,-,-,-,-,Lose 25% less stamina when traveling through portals in conduit space.,Healing items heal 50% more,Gain an extra item from battle rewards,[0.5;0.75;1.0;2;3],code,-
+tacticaladvantage,TacticalAdvantage,Tactical Advantage,Tactical Adv.,-,-,-,-,"Whenever OWNER.NAME would gain a Free Turn, increase Wisdom by 25% instead. Stacks.",Adjacent allies lose one SkillType.Debuff,Adjacent allies gain 25% turn progress,[0.25;1.0;25.0;2;3],file,-
+taintedblood,TaintedBlood,Tainted Blood,Tainted Bld,-,-,-,-,Decreases Endurance and healing received by 5% per stack. Max 10 stacks. Gain stack when healed for 10% of Max HP.,Each stack increases damage and healing dealt by 10%,Heals for 5% Max HP when removed,[0.05;0.1;0.95;1.0;2;3],file,-
+targetingsystems,TargetingSystems,Targeting Systems,Targeting,-,-,-,-,"Can view enemy HP, MP, and Attributes in the status menu.",Cannot miss enemy targets who are in the front row,Critical hit chance doubled,[2;3],code,-
+tauntengarde,Taunt_EnGarde,En Garde,En Garde,-,-,-,-,Automatically Taunt target after using Disarm.,Taunted enemies have a 50% chance to miss you,Automatically Lunge after Taunted targets turn,[0.15;0.25;0.5;0.8;1.1;1.3;1.6;2.05;2.3;40.0],code+file,-
+tentacleshield,TentacleShield,Tentacle Shield,Tentacle Shld,-,-,-,-,Take 35% reduced damage for each living Tentacle.,-,-,[0.65],code,-
+thegreatergood,TheGreaterGood,The Greater Good,Grtr Good,-,-,-,-,"When OWNER.NAME sacrifices HP, restore .25x Focus MP to all allies.",Heal all allies for .5x Focus HP,Fortified ally gains 20% turn progress,[0.25;0.5;20.0;2;3],code,-
+thickfur,ThickFur,Thick Fur,-,-,-,-,-,Decreases SkillType.Physical and SkillType.Ice damage taken by 30%.,Gain 1 Resist before every turn,35% chance for incoming SkillType.Attack skills to miss,[0.35;0.7;35.0;3;2],code,-
+thickskin,ThickSkin,Thick Skin,-,-,-,-,-,35% chance to dispel one SkillType.Debuff at the start of turn.,Toughness increased by 25%,Endurance increased by 25%,[0.2;0.7;1.0;1.25;35.0;2;3],code,-
+thickskull,ThickSkull,Thick Skull,-,-,-,-,-,Immune to SkillType.Stun damage.,Toughness increased by 25%,Endurance increased by 25%,[1.0;1.25;2;3],code,-
+thirdeye,ThirdEye,Third Eye,-,-,-,-,-,"Can view enemy HP, MP, and Attributes in the status menu.",Dodge chance increased by 35%,Applies 2 stacks of Doom Prophecy to enemy after dodging,[1.35;2;3],code,-
+thorned,Thorned,Thorned,Thorned,-,-,-,-,"When hit by a SkillType.Melee Attack, return SkillType.Physical damage to attacker based on Toughness.",-,-,-,code+file,-
+threatscanner,ThreatScanner,Threat Scanner,Threat Scn,-,-,-,-,"Can view enemy HP, MP, and Attributes in the status menu.",Increase critical hit chance by 50%,Gain a Free Turn if an enemy is summoned mid-battle,[1.5;2;3],code,-
+titaniumbones,TitaniumBones,Titanium Bones,-,-,-,-,-,Reduce SkillType.Physical and SkillType.Stun damage taken by 50%,Endurance increased by 25%,Power and Toughness cannot be reduced below base,[0.5;1.0;1.25;2;3],code,-
+tough,Tough,Tough,-,-,-,-,-,Start battle with 1 Resist stack.,-,-,-,code,-
+toxicburst,ToxicBurst,Toxic Burst,Toxic Burst,-,-,-,-,Poisons all enemies when Downed.,-,-,[0.2;0.5;1.0;1.5;3;2;4],file,-
+toxicskin,ToxicSkin,Toxic Skin,Toxic Skin,-,-,-,-,"When hit by a SkillType.Melee Attack, poison the attacker.",-,-,[0.1],file,-
+tranquilstance,TranquilStance,Tranquil Stance,Tranquil,-,-,-,-,Stance. Regenerate 1x Focus HP every turn. Active while in back row.,Adds up to 1x Technique to hits with SkillType.Spell skills,Gain Free Turn when changing stances,[0.8;3;5;9;2],file,-
+trashtalk,TrashTalk,Trash Talker,Trash Tlk,-,-,-,-,Steal 25% of Speed from all Taunted enemies.,Take 25% less damage from Taunted enemies,Deal 35% increased damage to Taunted enemies,[0.35;0.75;2;3],file,-
+turbocharge,TurboCharge,Turbo Charge,Turbo,-,-,-,-,Gain +20 speed every turn.,-,-,[20.0],code+file,-
+ultraarmor,UltraArmor,Ultra Armor,Ult Armor,-,-,-,-,Damage reduced by 95% while active. Removed when using Ultra Laser.,-,-,[0.05;0.25],code,-
+undead,Undead,Undead,-,-,-,-,-,"Cannot bleed out, but weakness to SkillType.Holy damage.",-,-,[0.1;0.5],code,-
+undeadcurse,UndeadCurse,Undead Curse,-,-,-,-,-,Prevents Stamina loss through conduit space. Cannot be healed.,Immune to SkillType.Stun and SkillType.Sleep damage,Decrease SkillType.Physical damage taken by 50%,[0.5;2;3],code,-
+undeterred,Undeterred,Undeterred,Undeterred,-,-,-,-,Increases all attributes by 10% for every active SkillType.Debuff on you.,Heal for 8% Max HP when hit by a SkillType.Debuff,Attributes cannot be reduced below base,[0.05;0.08;0.1;0.75;1.0;2;3],file,-
+undyingsoul,UndyingSoul,Undying Soul,-,-,-,-,-,"Fatal damage converted to SkillType.MP damage, unless MP is too low.",Reduces SkillType.MP damage taken by 25%,Regenerate MP when low on MP,[0.35;0.75;5.0;2;3],code,-
+unholylife,UnholyLife,Unholy Life,-,-,-,-,-,"Once per battle, restores 50% of HP after reaching 1 HP.",-,-,[0.5;1.0],code,-
+unleashforce,UnleashForce,Unleash Force,-,-,-,-,-,"When Forcefield ends, deals 2.5x Focus SkillType.Energy damage to all enemies.",Also deals SkillType.Stun damage,50% increased damage,[0.015;0.15;0.5;0.65;1.5;2.5;26.0;2;3],code,-
+unleashsouls,UnleashSouls,Unleash Souls,-,-,-,-,-,Deals SkillType.Dark damage to all enemies when Downed.,-,-,[1.0],code,-
+unstable,Unstable,Burnout,-,-,-,-,-,Deals SkillType.Fire damage to all enemies when Downed.,-,-,[0.1;1.0],code,-
+unstabledark,UnstableDark,Enshadow,-,-,-,-,-,Deals SkillType.Dark damage and removes one SkillType.Buff from all enemies when Downed.,-,-,[0.5;1.5],code,-
+unstableenergy,UnstableEnergy,Rupture,-,-,-,-,-,Deals 1x FCS SkillType.Energy damage to all enemies when Downed.,-,-,[0.015;0.15;0.5;0.65;1.5;26.0],code,-
+unstablegenerator,UnstableGenerator,Unstable Generator,Unstbl Gen,-,-,-,-,Regenerate MP when dealing SkillType.Lightning damage. MP healing received is reduced by 75%.,"After each turn, a random enemy takes 0.5x Focus SkillType.Lightning damage for every 100 MP you have",Increases Speed by 25% of your current MP,[0.25;0.5;3;2],code,-
+unstableice,UnstableIce,Shatter,-,-,-,-,-,Deals 1x FCS SkillType.Ice damage to all enemies when Downed.,-,-,[0.5;1.5],code,-
+unstablepoison,UnstablePoison,Burst,Burst,-,-,-,-,Poisons all enemies when Downed.,-,-,[0.04;0.5;0.65;0.98;1.0;1.03;1.5;3;2;4],file,-
+uzi,Uzi,Uzi,-,-,-,-,-,Deals 75-125 SkillType.Physical damage to 4 random enemies at start of turn.,Hits 6 times,Hits 8 times,-,code,-
+valor,Valor,Valor,Valor,-,-,-,-,Damage taken is reduced by 25% if attacker has more HP than Leon.,25% increased damage against enemies with more HP,25% increased attributes against Bosses,[0.25;0.75;1.25;3;2],code+file,-
+vendor,Vendor,Vendor,-,-,-,-,-,Vending machine item prices reduced by 25%. Applies in missions and in Town.,Vending machine reroll cost reduced by 50%,Vending machines list 2 additional items,-,code,-
+venerated,Venerated,Venerated,-,-,-,-,-,"Fatal direct enemy damage taken by OWNER.NAME is redirected to Fortified ally, if possible.","25% of all damage taken is redirected, if possible","If downed, all allies restore 50% of HP and MP",-,code,-
+villainphases,VillainPhases,-,-,-,-,-,-,-,-,-,[0.25;1.0;1.8;2.0;2.5;12],none,-
+vinearmor,VineArmor,Vine Armor,-,-,-,-,-,Increases Toughness by 50% of Focus.,Reduces SkillType.Physical damage taken by 35%,Toughness cannot be reduced below base,[0.5;0.65;3],code,-
+vitality,Vitality,Vitality,-,-,-,-,-,Start battle with 3 Resist stacks.,Stamina has 50% decreased effect on Toughness,Stamina has 50% decreased effect on Endurance,[0.5;1.0;2;3],code,-
+vocaltraining,VocalTraining,Vocal Training,-,-,-,-,-,Turn delay of SkillType.Sonic skills decreased by 25%.,Damage and healing increased by 20% for SkillType.Sonic skills,SkillType.Sonic skills always critical hit,[0.2;0.75;1.0;2;3],code,-
+voidcrawl,VoidCrawl,Crawl,-,-,-,-,-,"When Downed, revives next turn as a Crawler.",-,-,-,code,-
+volatilecapacitor,VolatileCapacitor,Volatile Capacitor,VolCapac,-,-,-,-,Reduces maximum MP by 75%. Start battle at 0 MP.,Increases MP regeneration by up to 50% based on current MP,Increases damage dealt by up to 50% based on current MP,[0.25;0.5;1.0;2;3],code,-
+ward,Ward,Ward,-,-,-,-,-,SkillType.Ranged and ranged SkillType.Spell attacks are reflected back at attacker's team.,-,-,[-0.5;0.5;5.0;6.0;36.0;2;3;4],code,-
+warmglow,WarmGlow,Warm Glow,-,-,-,-,-,Restore 2% Max HP every turn for each stack of SkillType.Alcohol on OWNER.NAME.,Also restore 2% Max MP per stack,Speed increased by 5% per stack,[0.02;0.05;1.0;3;2],code,-
+wasteborn,Wasteborn,Wasteborn,Wasteborn,-,-,-,-,SkillType.Poison damage taken is decreased by 75%.,Gain 1 resist every turn,Attributes cannot be lowered past base,[0.25;2],file,-
+weakpollen,WeakPollen,Blue Pollen,Blue Pollen,-,-,-,-,Power decreased by 15%. Spreads to another ally or enemy every turn.,-,-,[0.15;0.85],file,-
+weakpollenold,WeakPollenOld,Weak Pollen,-,-,-,-,-,Power decreased by 25%. Stacks every turn.,-,-,[0.75;1.0],code,-
+weaknessfire,WeaknessFire,Fire Weakness,-,-,-,-,-,Takes extra SkillType.Fire damage.,-,-,[0.25],code,-
+weaknessholy,WeaknessHoly,Holy Weakness,-,-,-,-,-,Takes extra SkillType.Holy damage.,-,-,[0.25],code,-
+weaknessice,WeaknessIce,Ice Weakness,-,-,-,-,-,Takes extra SkillType.Ice damage.,-,-,[0.25],code,-
+weighheart,WeighHeart,Weigh Heart,Weigh Heart,-,-,-,-,Restores MP by 20% Max MP when an enemy is Downed.,Restores MP by 20% Max MP when an ally is Downed,"Downed enemies are instantly killed, instead of bleeding out",[0.2;3;2],file,-
+wellofsouls,WellOfSouls,Well of Souls,Well of Souls,-,-,-,-,Gain +25% Speed and Focus and 35% turn progress when an ally is downed.,-,-,[0.35;1.25],code+file,-
+whammybar,WhammyBar,Whammy Bar,Whammy Bar,-,-,-,-,Adds up to 0.5x Power to hits with SkillType.Sonic skills.,Also adds SkillType.Stun damage,Added damage gains 50% piercing,[0.5;1.0;2;3],file,-
+witchcraft,Witchcraft,Witchcraft,-,-,-,-,-,"Gain 20% current MP as Technique, but lose 15% current MP after casting a SkillType.Spell skill.",MP regeneration increased by 50%,MP cost of SkillType.Spell skills reduced by 50%,[-0.15;0.2;0.5;1.5;2],code,-
+wolfblood,Wolfblood,Wolfblood,-,-,-,-,-,Reduces healing received by 50%.,Gain 15% of SkillType.Attack damage as healing,Automatically use Howl at start of turn,[0.05;0.15;0.5;2;3],code,-
+woodwraithzombify,WoodWraithZombify,Call Souls,-,-,-,-,-,"Downed human allies are turned into zombies, and summons Will-o'-the-Wisps or Phantoms to empty party spots.",-,-,[0.5;1.0],code,-
+xendrospod,XendrosPod,Soul Pod,Soul Pod,-,-,-,-,Blocks all damage.,-,-,[1.0;3.0;6.0;25.0;5],code+file,-
+xenohunter,XenoHunter,Xeno Hunter,-,-,-,-,-,Deal 25% increased damage to non-human enemies.,Deal 50% increased damage to Anomaly enemies,Take 20% decreased damage from non-human enemies,[0.25;0.5;0.8;3;2],code,-
+zombieburst,ZombieBurst,Zombie Burst,Zombie Burst,-,-,-,-,Poisons and confuses 3 enemies when Downed.,-,-,[0.5;1.0;1.5;7;3;2;4],file,-
+zombified,Zombified,Zombified,-,-,-,-,-,"Power and Toughness are increased by up to 25% based on current HP, but prevents healing from allies.",-,-,[0.25],code,-
+zombify,Zombify,Zombify,-,-,-,-,-,-,-,-,[0.5;0.75;1.0;3],code,-
