@@ -146,6 +146,11 @@ h1,h2{margin:0;font-weight:700;letter-spacing:.02em}
 .hs-card-head{display:flex;align-items:center;gap:8px;margin-bottom:2px}
 .hs-name{font-size:13px;font-weight:800}
 .hs-card .chips{margin:4px 0 2px}
+/* ---- items browser (24px icons at exact 2x) ---- */
+.item-card{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start}
+.item-card .reff{margin:2px 0 0}
+.item-icon{width:48px;height:48px}
+.item-icon img{width:48px;height:48px;image-rendering:pixelated}
 .sk-levels{display:flex;flex-direction:column;gap:5px;margin-top:6px}
 .sk-lvl{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:baseline;background:var(--panel);border:1px solid var(--edge);border-radius:8px;padding:7px 10px}
 .sk-lvl-n{font-size:10px;font-weight:800;color:var(--cyan);letter-spacing:.04em;white-space:nowrap}

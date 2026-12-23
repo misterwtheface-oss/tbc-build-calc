@@ -3,7 +3,7 @@
    build-first view, two-root overlays (#overlay-root / #detail-overlay-root),
    statically-sized panels, pending→Confirm selection, event delegation,
    scroll-preserving refreshOverlay. Stat table per trait-and-stat-conventions.md. */
-import { computeEffective } from './engine.mjs?v=53b54327';
+import { computeEffective } from './engine.mjs?v=d7e77cb3';
 
 const TBC = window.TBC_DATA || { classes: [], relics: [], filters: [] };
 const $ = s => document.querySelector(s);
@@ -303,6 +303,41 @@ function openHeroSkills(classId) {
   rt.classList.remove('hidden'); rt.setAttribute('aria-hidden', 'false');
 }
 
+// ═══════════════════ ITEMS BROWSER (#detail-overlay-root) ═══════════════════
+// Read-only reference list of every item (topbar "Browse Items"); no effect on team stats.
+const itemsSorted = (TBC.items || []).slice().sort((a, b) => a.name.localeCompare(b.name));
+const ITEM_GROUPS = [['item', 'Items'], ['modifier', 'Mission modifiers']];
+let itemSearch = '';
+const itemText = t => String(t || '').replace(/SkillType\./g, '').replace(/^\[Bundle Item\]\s*/, '');
+function itemCard(it) {
+  return `<div class="hs-card item-card">
+    <div class="item-icon"><img src="${esc(it.sprite)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+    <div><div class="hs-name">${esc(it.name)}</div>
+      <p class="reff">${it.effect ? esc(itemText(it.effect)) : 'No description in game data.'}</p></div></div>`;
+}
+function refreshItems() {
+  const scroll = $('#detail-overlay-root .item-scroll'); if (!scroll) return;
+  const top = scroll.scrollTop, q = itemSearch.trim().toLowerCase();
+  const list = itemsSorted.filter(it => !q || (it.name + ' ' + it.effect).toLowerCase().includes(q));
+  scroll.innerHTML = ITEM_GROUPS.map(([cat, label]) => {
+    const g = list.filter(it => it.category === cat);
+    return g.length ? `<div class="rt-section">${label.toUpperCase()} (${g.length})</div><div class="hs-group">${g.map(itemCard).join('')}</div>` : '';
+  }).join('') || '<p class="muted">No matches.</p>';
+  scroll.scrollTop = top;
+}
+function openItems() {
+  const rt = $('#detail-overlay-root');
+  rt.innerHTML = `<div class="overlay-panel" role="dialog" aria-modal="true">
+      <div class="overlay-header"><h2>Items</h2>
+        <button class="overlay-close" data-action="close-detail" aria-label="Close">&times;</button></div>
+      <div class="overlay-body"><div class="ovl-center">
+        <div class="ovl-center-search"><input class="ovl-search item-search" type="search" placeholder="Search items…" autocomplete="off" value="${esc(itemSearch)}"></div>
+        <div class="ovl-center-scroll detail-main item-scroll"></div></div></div>
+      <div class="overlay-footer"><button class="btn primary" data-action="close-detail">Close</button></div></div>`;
+  rt.classList.remove('hidden'); rt.setAttribute('aria-hidden', 'false');
+  refreshItems();
+}
+
 // ═══════════════════ DETAIL OVERLAY (#detail-overlay-root, stacks above) ═══════════════════
 function openDetail(kind, id) {
   const root = $('#detail-overlay-root');
@@ -383,6 +418,9 @@ $('#overlay-root').addEventListener('input', e => {
   if (!e.target.classList.contains('ovl-search') || !ovl) return;
   ovl.search = e.target.value; refreshOverlay();
 });
+$('#detail-overlay-root').addEventListener('input', e => {
+  if (e.target.classList.contains('item-search')) { itemSearch = e.target.value; refreshItems(); }
+});
 $('#detail-overlay-root').addEventListener('click', e => {
   const el = act(e);
   if ((el && el.dataset.action === 'close-detail') || e.target.id === 'detail-overlay-root') closeDetail();
@@ -392,6 +430,7 @@ document.addEventListener('keydown', e => {
   if (!$('#detail-overlay-root').classList.contains('hidden')) return closeDetail();
   if (ovl) closeOverlay(false);
 });
+$('#browseItems').onclick = openItems;
 $('#clearTeam').onclick = () => { team = Array(N).fill(null); selected = null; save(); render(); };
 
 // ---- init ----

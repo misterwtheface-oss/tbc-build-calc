@@ -133,6 +133,11 @@ if (!existsSync(dataPath)) {
   // no dangling tags anywhere (the core guardrail)
   ok('no dangling skill tags', D.skills.every(s => (s.tags||[]).every(t => tagSet.has(t))));
   ok('no dangling relic tags', D.relics.every(r => (r.tags||[]).every(t => tagSet.has(t))));
+  // items browser: every item from code, named, categorised, icon on disk
+  ok('≥45 items', (D.items||[]).length >= 45, (D.items||[]).length);
+  ok('every item named + categorised', D.items.every(i => i.name && ['item', 'modifier'].includes(i.category)));
+  ok('every item icon file exists', D.items.every(i => existsSync(join(ROOT, i.sprite))),
+     D.items.filter(i => !existsSync(join(ROOT, i.sprite))).map(i => i.id).join(','));
   // every filter maps to an icon that exists on disk (the tag→icon mapping)
   ok('every filter has an assets/tag icon', D.filters.every(f => f.icon && f.icon.startsWith('assets/tag/')),
      D.filters.filter(f => !f.icon).map(f => f.tag).join(','));
