@@ -6,3 +6,17 @@ Progress.md
 # relic icons kept locally but not tracked (unassigned / purpose TBD)
 assets/relic/frozen_heart.png
 assets/relic/empty.png
+
+# Intent / planning docs are private (G-private-data, DECISIONS D-005): history lives in .localhist/
+# (python ../tools/ctx/localgit.py side .), never in this public repo.
+CLAUDE.md
+PRD.md
+DECISIONS.md
+PLAN.md
+PRODUCT.md
+DESIGN.md
+SPEC_PLAN.md
+WIKI_CONTEXT.md
+docs/
+/.localhist/
+_shot_*.html
