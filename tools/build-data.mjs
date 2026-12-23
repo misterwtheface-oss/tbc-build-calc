@@ -114,23 +114,28 @@ function filterIcon({ dimension, key, token }) {
     frame = ({ Healing: 'ei_healing_up.png', MPHealing: 'si_mphealing.png' })[key] || `ei_${key.toLowerCase()}.png`;
   return frame ? `assets/tag/${frame}` : null;
 }
-// Skill tags: damage type from the modifier's element (authoritative), skill-type/damage
-// tokens from the skill's own text, and mechanic → glossary mapping (heal→Healing,
-// summon→Summon, stat_mod→Buff + the attribute, status→Debuff [heuristic]). Filtered to the vocab.
+// Skill tags, all from code (rule A-tags-from-code; _tbc_extract/tbc_re_skill_effects.py, each modifier row cites
+// its method@address): the skill's own SkillType list (constructor +0x78) -> skill_type (and damage_type for the
+// element types), the damage type field (+0x1c0) of its damage/heal rows and the added-damage type (+0x248) ->
+// damage_type, summon calls -> Summon, attribute effects -> Buff/Debuff + the attribute (x>1 / +N = buff).
 function tagSkill(skill, mods, validTags) {
   const tags = new Set();
+  for (const t of skill.skillTypes || []) {
+    tags.add(`skill_type:${t}`); tags.add(`damage_type:${t}`);
+    if (t === 'Buff' || t === 'Debuff') tags.add(`status:${t}`);
+  }
   for (const m of mods) {
-    for (const el of String(m.element || '').split(';').map(s => s.trim()).filter(Boolean)) tags.add(`damage_type:${el}`);
+    if (['damage', 'heal', 'added_damage'].includes(m.type) && m.element) tags.add(`damage_type:${m.element}`);
     if (m.type === 'heal') tags.add('skill_type:Healing');
     if (m.type === 'summon') tags.add('skill_type:Summon');
-    if (m.type === 'stat_mod' || m.type === 'stat_gain') {
-      tags.add('status:Buff');
+    if (m.type === 'buff') tags.add('status:Buff');
+    if (m.type === 'stat_mod') {
+      const v = String(m.value), x = v.startsWith('x') ? parseFloat(v.slice(1)) : NaN;
+      const up = v.startsWith('x') ? x > 1 : !v.startsWith('-');
+      tags.add(up ? 'status:Buff' : 'status:Debuff');
       const k = STAT_WORD[String(m.stat || '').toLowerCase()]; if (k) tags.add(`attribute:${k}`);
     }
-    if (m.type === 'status') tags.add('status:Debuff');     // heuristic: applied statuses are usually enemy debuffs
   }
-  const text = [skill.name, skill.short, ...(skill.levels || [])].join(' ');
-  for (const tm of text.matchAll(/SkillType\.(\w+)/g)) { tags.add(`skill_type:${tm[1]}`); tags.add(`damage_type:${tm[1]}`); }
   return [...tags].filter(t => validTags.has(t));
 }
 // Relic tags: attributes it boosts (from parsed statMods/scaleMods), SkillType/damage tokens
@@ -226,21 +231,24 @@ function orderClasses(list) {
   for (const c of list) c.region = regionById.get(c.id) || '';   // selector section header
 }
 
-// Skills — skill_master.csv (861: computation + coefficients + text).
+// Skills — skill_master.csv (860: code computation + SkillType list + damage type + text).
 const skills = table('skill_master.csv').map(r => ({
   id: r.skill_id, codename: r.codename, name: r.name, short: r.short_name,
   category: r.category, nLevels: num(r.n_levels),
   levels: [r.level_1, r.level_2, r.level_3, r.level_4, r.level_5].filter(x => x && x !== '-'),
   ...params(r), textSource: r.text_source,
-  computation: r.computation, nModifiers: num(r.n_modifiers), modSummary: r.mod_summary,
+  computation: r.computation, damageType: r.damage_type || '',
+  skillTypes: String(r.skill_types || '').split(';').filter(Boolean),
+  nModifiers: num(r.n_modifiers), modSummary: r.mod_summary,
 }));
 const skillIds = new Set(skills.map(s => s.id));
 const skillByNorm = new Map(skills.map(s => [norm(s.name), s.id]));
 
-// Skill modifiers — skill_modifiers.csv (1085 typed records; the engine's damage inputs).
+// Skill modifiers — skill_modifiers.csv (read from game code, tbc_re_skill_effects.py; `site` = method@address).
 const skillModifiers = table('skill_modifiers.csv').map(r => ({
   skillId: r.skill_id, name: r.name, category: r.category, level: num(r.level),
   type: r.mod_type, stat: r.target_stat, value: r.value, element: r.element,
+  cond: r.cond === '1', site: r.site,
 }));
 for (const m of skillModifiers)
   if (m.skillId && !skillIds.has(m.skillId))

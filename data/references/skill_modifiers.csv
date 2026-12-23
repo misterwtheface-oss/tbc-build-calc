@@ -1,1245 +1,1434 @@
-skill_id,name,category,level,mod_type,target_stat,value,element
-absorb,Absorb,enemy,1,stat_gain,Endurance,100%,
-absorbsoul,Absorb Soul,enemy,1,damage,Focus,0.75,Dark
-absorbsoul,Absorb Soul,enemy,1,heal,,,
-accelerate,Accelerate,drone,1,grant,,,
-acidcloud,Acid Cloud,defend,1,damage,Focus,0.33,Poison
-acidcloud,Acid Cloud,defend,1,status,Poison,3turn,
-acidspray,Acid Burn,root,1,damage,Focus,0.6,Poison;Fire
-acidspray,Acid Burn,root,1,status,Poison,,
-acidvial,Acid Vial,inventions,1,damage,,,Poison
-acidvial,Acid Vial,inventions,1,status,Poison,5turn,
-activate,Activate,enemy,1,summon,,,
-adrenalinerush,Adrenaline Rush,root,1,damage,,,
-adrenalinerush,Adrenaline Rush,root,2,stat_mod,Power,+50%,
-adrenalinerush,Adrenaline Rush,root,3,stat_mod,Toughness,+50%,
-advance,Advance,fight,3,damage,,,
-aimedshot,Aimed Shot,root,1,damage,Power,2,Physical
-aimedshot,Aimed Shot,root,2,damage,,,
-airstrike,Air Strike,root,1,damage,,,Physical;Fire
-alarm,Alarm,root,1,grant,,,
-allrise,All Rise,root,1,heal,,,
-ambush,Ambush,root,1,damage,,,
-ambush,Ambush,root,2,stat_mod,Technique,+25%,
-ambush,Ambush,root,3,damage,,,
-ampitup,Amp it Up,root,1,damage,,,Sonic
-analyze,Analyze,fight,2,damage,,,
-annihilate,Annihilate,enemy,1,damage,Power,1,Energy
-anthem,Anthem,root,2,damage,,,
-arcaneconduit,Arcane Conduit,root,2,damage,,,Spell
-arcaneconduit,Arcane Conduit,root,3,damage,Focus,1,Energy
-arcticjet,Arctic Jet,root,1,damage,Focus,1.5,Physical;Ice
-arcticjet,Arctic Jet,root,2,damage,,,Stun
-arcticjet,Arctic Jet,root,2,status,Stun,,
-arcticjet,Arctic Jet,root,3,damage,,,
-armchainlaser,Arm Chain Laser,defend,1,damage,,,Energy
-armflamethrower,Arm Flmthrower,defend,1,damage,,,Fire
-armmissilepod,Arm Missile Pod,defend,1,damage,,,Physical
-armrailcannon,Arm Rail Cannon,defend,1,damage,,,Physical
-assigntarget,Assign Target,root,1,damage,,,
-astralmagic,Astral Magic,root,1,grant,,,
-autocrossbow,Auto Crossbow,root,1,damage,Power,0.65,Physical
-autocrossbow,Auto Crossbow,root,2,damage,,,
-autocrossbow,Auto Crossbow,root,3,damage,,,
-bsod,BSOD,enemy,1,damage,Focus,3.0,Lightning
-backhand,Backhand,enemy,1,damage,,,Physical;Stun
-backhand,Backhand,enemy,1,status,Stun,,
-ballad,Ballad,root,3,damage,,,
-balloon,Balloon,defend,1,damage,,,
-balloon,Balloon,defend,1,heal,,,
-balloon,Balloon,defend,2,damage,,,Stun
-balloon,Balloon,defend,2,status,Stun,,
-banish,Banish,root,1,damage,,,
-banish,Banish,root,3,damage,Focus,1.5,Dark
-bankrupt,Bankrupt,root,1,damage,,,
-bankrupt,Bankrupt,root,2,damage,,,
-bankrupt,Bankrupt,root,3,damage,,,
-bargain,Bargain,root,2,damage,,,
-barkskin,Barkskin,root,1,damage,,,Physical
-barkskin,Barkskin,root,2,damage,,,Poison
-barkskin,Barkskin,root,2,status,Poison,,
-barkskin,Barkskin,root,3,heal,,,
-barricade,Barricade,enemy,1,damage,,,Physical
-bash,Bash,fight,1,damage,Power,1.35,Physical;Stun
-bash,Bash,fight,1,status,Stun,,
-bash,Bash,fight,2,damage,,,Stun
-bash,Bash,fight,2,status,Stun,,
-bash,Bash,fight,3,damage,,,Physical
-bashmaul,Maul,fight,1,damage,Power,1.35,Physical;Stun
-bashmaul,Maul,fight,1,status,Stun,,
-bashmaul,Maul,fight,2,damage,,,Stun
-bashmaul,Maul,fight,2,status,Stun,,
-bashmaul,Maul,fight,3,damage,,,Physical
-batswarm,Bat Swarm,root,1,damage,Power,0.45,Physical
-batsfur,Bat's Fur,root,1,damage,,,Dark
-battlecry,Battle Cry,root,3,heal,,,
-bearswat,Swat,root,1,damage,Power,1.33,Physical
-beartrap,Bear Trap,root,2,damage,,,Physical
-beatdown,Beat Down,root,1,damage,Power,0.6,Physical
-beatdown,Beat Down,root,2,damage,Power,0.6,Stun
-beatdown,Beat Down,root,2,status,Stun,,
-belch,Belch,enemy,1,damage,Focus,1,Poison
-belch,Belch,enemy,1,status,Poison,,
-bigslam,Big Slam,enemy,1,damage,,,Physical;Stun;Poison
-bigslam,Big Slam,enemy,1,status,Stun,,
-bigslam,Big Slam,enemy,1,status,Poison,,
-bigslamdigest,Digest,enemy,1,damage,,,Poison
-bigslamdigest,Digest,enemy,1,status,Poison,,
-binddarkimp,Dark Imp,root,1,status,Channel,,
-bindmageimp,Mage Imp,root,1,status,Channel,,
-bindredimp,Red Imp,root,1,status,Channel,,
-biobomb,Biobomb,root,1,damage,,,Poison
-biobomb,Biobomb,root,1,status,Poison,5turn,
-biobomb,Biobomb,root,3,damage,,,
-blazingslam,Blazing Slam,enemy,1,damage,,,Fire;Poison
-blazingslam,Blazing Slam,enemy,1,status,Poison,,
-blessedwater,Blessed Water,root,1,damage,,,Holy
-blind,Blind,defend,1,damage,,,
-blitzstance,Blitz Stance,root,1,damage,Speed,0.5,
-blitzstance,Blitz Stance,root,2,stat_mod,Technique,+35%,
-blizzard,Blizzard,root,1,damage,Focus,0.5,Ice
-block,Block,defend,1,damage,,,Attack
-block,Block,defend,2,damage,,,
-block,Block,defend,3,damage,,,
-bloodessence,Blood Essence,root,1,heal,,,
-bloodessence,Blood Essence,root,2,stat_gain,healing done,10%,
-bloodshield,Blood Shield,root,1,damage,Focus,2.5,
-bloodshield,Blood Shield,root,2,stat_gain,current HP when cast,10%,
-bloodshield,Blood Shield,root,2,status,Shield,,
-bloodtrance,Blood Trance,defend,1,damage,,,Attack
-bloodtrance,Blood Trance,defend,2,damage,,,Attack
-bloodtrance,Blood Trance,defend,2,heal,,,
-bloodlet,Bloodlet,defend,1,damage,,,Physical;Debuff
-bloodlet,Bloodlet,defend,2,damage,,,
-bloodlet,Bloodlet,defend,2,heal,,,
-bloodlet,Bloodlet,defend,3,damage,,,
-bloodsuck,Bloodsuck,enemy,1,damage,Power,1.0,Physical
-bloom,Bloom,root,2,heal,,,
-boarspirit,Boar Spirit,root,1,summon,,,
-boarspirit,Boar Spirit,root,2,damage,,,
-boast,Boast,enemy,1,stat_mod,Focus,+15%,
-bodyblows,Body Blows,root,1,damage,Power,0.75,Physical
-bodyblows,Body Blows,root,2,damage,,,Stun
-bodyblows,Body Blows,root,2,status,Stun,,
-boltgun,Boltgun,root,1,damage,MP,0.66,Physical
-bombpunch,Bomb Punch,enemy,1,damage,Focus,1,Fire
-boneshield,Bone Shield,defend,1,damage,Toughness,2.5,
-boneshield,Bone Shield,defend,2,damage,Toughness,1,Physical
-booming,Booming,root,1,damage,,,Spell
-bramblebulwark,Vine Guard,enemy,1,damage,,,
-bramblebulwark,Vine Guard,enemy,3,damage,,,Stun
-bramblebulwark,Vine Guard,enemy,3,status,Stun,,
-breakbones,Break Bones,root,1,damage,Power,1.35,Physical
-breakice,Break Ice,root,1,damage,Focus,0.75,Ice
-brewingstorm,Brewing Storm,enemy,1,damage,Focus,1,Lightning
-buboburst,Bubo Burst,root,2,heal,,,
-bulletpunch,Bullet Punch,enemy,1,damage,Power,0.1,Physical;Stun
-bulletpunch,Bullet Punch,enemy,1,damage,Focus,1,
-bulletpunch,Bullet Punch,enemy,1,status,Stun,,
-bulwark,Bulwark,root,1,damage,,,
-bulwark,Bulwark,root,2,damage,,,
-burn,Burn,enemy,1,damage,Focus,0.35,Fire
-burningfist,Burning Fist,root,1,damage,Power,0.8,Physical;Fire
-burningfist,Burning Fist,root,2,damage,Power,0.4,Fire
-burningfist,Burning Fist,root,3,damage,Power,0.6,
-callbomb,Call Bomb,enemy,1,summon,,,
-callcultist,Call Cultist,enemy,1,summon,,,
-calldrone,Call Drone,enemy,1,summon,,,
-callforbackup,Call Backup,root,1,summon,,,
-callguardian,Call Guardian,enemy,1,summon,,,
-callimp,Call Imps,enemy,1,summon,,,
-callnurse,Call Nurse,root,1,summon,,,
-callscorpion,Call Scorpion,enemy,1,summon,,,
-callspiderlings,Call Spiderlings,enemy,1,summon,,,
-callspirits,Call Spirits,enemy,1,summon,,,
-callswarmer,Alarm,enemy,1,summon,,,
-callundead,Call Undead,enemy,1,summon,,,
-callvoidzombie,Call Void,enemy,1,summon,,,
-callwolf,Call Wolf,enemy,1,summon,,,
-caltrops,Caltrops,root,1,damage,,,Physical;Melee
-canabite,Bite,fight,1,damage,Power,0.5,Physical
-canabite,Bite,fight,2,damage,Power,0.5,Physical
-cardthrow,Card Throw,fight,1,damage,Technique,1.0,Physical
-cardthrow,Card Throw,fight,2,damage,,,Physical
-cardthrow,Card Throw,fight,3,damage,,,
-cardthrowclub,Clubs,fight,1,damage,,,
-cardthrowheart,Hearts,fight,1,damage,,,
-cardthrowheart,Hearts,fight,1,heal,,,
-cardthrowspade,Spades,fight,1,damage,,,
-cauterize,Cauterize,root,1,damage,,,Debuff;Fire;Debuff
-cauterize,Cauterize,root,2,stat_mod,Toughness,+15%,
-cauterize,Cauterize,root,3,stat_mod,Endurance,+15%,
-cencomrepair,repair.exe,enemy,1,heal,,,
-chainlaser,Chain Laser,fight,1,damage,Power,0.5,Energy
-chainlightning,Ball Lightning,root,1,damage,Focus,0.75,Lightning
-chainlightning_enemy,Chain Lightning,enemy,1,damage,Focus,1.0,Lightning
-chainlightninglich,Chain Lightning,defend,1,damage,Focus,1,Lightning
-chainsaw,Chainsaw,root,1,damage,,,Physical
-chainsaw,Chainsaw,root,2,damage,,,
-chakra,Chakra,root,1,heal,,,
-channel,Channel,enemy,1,damage,,,
-channel,Channel,enemy,2,damage,,,
-channel,Channel,enemy,3,damage,,,
-charge,Charge,root,1,damage,Power,1,Physical
-charge,Charge,root,2,damage,,,Stun
-charge,Charge,root,2,status,Stun,,
-charge,Charge,root,3,damage,,,
-chargedfist,Charged Fist,inventions,1,damage,,,Lightning
-charm,Charm,defend,2,damage,,,
-chastise,Chastise,fight,1,damage,Focus,1.2,Holy
-chastise,Chastise,fight,2,damage,Focus,0.6,Holy
-chill,Chill,fight,1,damage,Focus,1,Ice
-chill,Chill,fight,2,stat_mod,Speed,-25%,
-chomp,Chomp,enemy,1,damage,Power,1.5,Physical
-chomp,Chomp,enemy,2,damage,,,
-chomp,Chomp,enemy,3,damage,,,
-chop_enemy,Chop,enemy,1,damage,Power,1.2,Physical;Stun
-chop_enemy,Chop,enemy,1,status,Stun,,
-chop,Chop,fight,1,damage,Power,1,Physical
-chop,Chop,fight,2,damage,,,
-chop,Chop,fight,3,damage,,,
-claim,Claim,enemy,1,damage,Focus,1.0,Dark;MP
-clawswipes,Claw Swipes,enemy,1,damage,Power,0.75,Physical
-cleanse,Cleanse,root,1,status,Poison,,
-cleanse,Cleanse,root,3,heal,,,
-cleave,Cleave,root,1,damage,Power,1,Physical
-cleave,Cleave,root,1,damage,Power,0.5,Physical
-cleave,Cleave,root,2,damage,,,Physical
-cleave,Cleave,root,3,status,Bleed,,
-clobber,Clobber,fight,1,damage,Power,1.5,Physical;Stun
-clobber,Clobber,fight,1,damage,Power,1,Stun
-clobber,Clobber,fight,1,status,Stun,,
-clobber,Clobber,fight,2,damage,,,
-clobber,Clobber,fight,3,damage,,,
-clothesline,Clothesline,fight,1,damage,Power,1,Physical;Stun
-clothesline,Clothesline,fight,1,status,Stun,,
-clothesline,Clothesline,fight,2,stat_mod,Toughness,-15%,
-clothesline,Clothesline,fight,3,stat_mod,Speed,-15%,
-clownhammer,Clown Hammer,fight,1,damage,,,Stun
-clownhammer,Clown Hammer,fight,1,status,Stun,,
-clownhammer,Clown Hammer,fight,2,damage,,,
-coagulate,Coagulate,root,1,damage,,,Dark
-coagulate,Coagulate,root,2,damage,,,
-coagulate,Coagulate,root,3,damage,,,
-coldcrush,Cold Crush,enemy,1,damage,Power,0.5,Ice
-coldwallop,Snow Plow,enemy,1,damage,Focus,0.6,Ice
-combatroll,Combat Roll,root,3,heal,,,
-concentrate,Calm,defend,1,stat_mod,Technique,+50%,
-concentrate,Calm,defend,2,stat_mod,Wisdom,+50%,
-conduit,Conduit,enemy,1,damage,,,Dark
-consecrate,Consecrate,root,1,damage,Focus,1,Holy
-consecrate,Consecrate,root,2,damage,,,
-constrict,Constrict,enemy,1,damage,,,
-consume,Consume,enemy,1,heal,,,
-consumeegg,Consume Egg,enemy,1,heal,,,
-coresurge,Core Surge,enemy,1,damage,,,Lightning
-coresurge,Core Surge,enemy,1,stat_mod,Toughness,-25%,
-coresurgeplayer,Core Surge,enemy,1,damage,,,Lightning
-coresurgeplayer,Core Surge,enemy,1,grant,,,
-corruptionblast,Corruption Blast,enemy,1,damage,Focus,1.6,Dark
-cosmichorror,Cosmic Horror,enemy,1,damage,Focus,2,Stun
-cosmichorror,Cosmic Horror,enemy,1,status,Stun,,
-coupdegras,Coup de Gras,root,1,damage,Power,2.5,Physical
-coupdegras,Coup de Gras,root,2,damage,,,
-crucifix,Crucifix,root,1,damage,,,Stun
-crucifix,Crucifix,root,1,status,Stun,,
-crucifix,Crucifix,root,2,damage,,,Holy
-crush,Crush,enemy,1,damage,Power,1.2,Physical;Stun
-crush,Crush,enemy,1,status,Stun,,
-crusharmor,Crush Armor,root,1,damage,,,Physical
-crusharmor,Crush Armor,root,2,stat_mod,Toughness,-75%,
-crusharmor,Crush Armor,root,3,damage,,,Physical
-crushsoul,Crush Soul,root,1,damage,Power,1.35,MP
-crushsoul,Crush Soul,root,1,stat_mod,Discipline,-25%,
-cryogrenade,Cryo Grenade,root,1,damage,,,Ice
-cryoshot,Cryo Shot,enemy,1,damage,Power,1,Ice
-cryoshot,Cryo Shot,enemy,3,damage,,,Ice
-cyclonestaff,Cyclone Staff,root,1,damage,Power,0.65,Physical
-cyclonestaff,Cyclone Staff,root,3,damage,,,
-darkbargain,Dark Bargain,enemy,1,damage,,,Physical
-darkbargain,Dark Bargain,enemy,3,damage,,,Physical
-darkbond,Dark Bond,root,1,damage,,,
-darkbond,Dark Bond,root,3,damage,,,
-darkclaws,Dark Claws,enemy,1,damage,Power,0.75,Dark;MP
-darkflame,Dark Flame,root,1,damage,Focus,1,Dark;Fire
-darkflame,Dark Flame,root,3,damage,,,
-darkmatter,Dark Matter,enemy,1,damage,Focus,1.75,Dark
-darkmatterbomb,Dark Mtr Bomb,inventions,1,damage,,,Dark;MP
-darkmirror,Dark Mirror,enemy,1,summon,,,
-darkprism,Dark Prism,enemy,1,damage,,,Healing;Dark;Healing
-darkestbargain,Darkest Bargain,enemy,1,damage,,,Physical
-dazzle,Dazzle,fight,1,damage,Technique,1,Stun
-dazzle,Dazzle,fight,1,status,Stun,,
-dazzle,Dazzle,fight,2,damage,Technique,.5,MP
-dazzle,Dazzle,fight,3,damage,,,Stun
-dazzle,Dazzle,fight,3,status,Stun,,
-deathshroud,Death Shroud,root,2,stat_gain,Wisdom as Focus while active,100%,
-deathwormburrow,Burrow,enemy,1,damage,,,Physical
-deathwormburrow,Burrow,enemy,2,damage,,,Physical
-deathwormburrow,Burrow,enemy,3,damage,,,Physical
-deathwormburst,Burst,enemy,1,damage,Power,2.25,Physical
-deathwormconsume,Consume,enemy,1,heal,,,
-deathlywind,Deathly Wind,enemy,1,damage,Focus,1,Ice
-defend,Defend,defend,1,damage,,,
-desecrate,Desecrate,root,1,damage,Focus,1,Dark
-desecrate,Desecrate,root,2,damage,,,
-detonate,Detonate,enemy,1,damage,Power,10,Physical
-devastate,Devastate,enemy,1,damage,Power,3.0,Energy
-devour,Devour,enemy,1,damage,,,Physical
-direct,Direct,root,1,summon,,,
-direct,Direct,root,2,damage,,,
-directive,Directive,root,1,grant,,,
-directive,Directive,root,2,damage,,,
-disarm,Disarm,root,1,damage,Power,0.75,Physical
-disarm,Disarm,root,1,stat_mod,Power,-50%,
-disarm,Disarm,root,2,damage,,,Stun
-disarm,Disarm,root,2,status,Stun,,
-discard,Discard,enemy,1,damage,Focus,1.5,Holy
-disengage,Disengage,defend,1,heal,,,
-displacement,Displacement,root,1,grant,,,
-divebomb,Dive Bomb,fight,1,damage,Power,1,Physical
-divebomb,Dive Bomb,fight,2,damage,,,Stun
-divebomb,Dive Bomb,fight,2,status,Stun,,
-divebomb,Dive Bomb,fight,3,damage,,,
-divineshield,Divine Shield,root,1,damage,,,
-dokunoken,Dokunoken,enemy,1,damage,,,Physical;Physical;Poison
-dokunoken,Dokunoken,enemy,1,status,Poison,2turn,
-dominatemind,Dominate Mind,root,2,damage,,,
-doomlance,Doom Lance,enemy,1,damage,Power,2,Dark;MP
-doomprophecy,Doom Prophecy,fight,1,damage,Focus,3,Holy
-doomprophecy,Doom Prophecy,fight,3,damage,Focus,0.2,Holy
-dragunder,Drag Under,enemy,1,damage,,,Physical;Stun;Physical
-dragunder,Drag Under,enemy,1,status,Stun,,
-dragonblade,Dragon Blade,fight,1,damage,Power,1,Physical
-dragonblade,Dragon Blade,fight,2,damage,Focus,0.5,Fire
-dragonrush,Dragon Rush,root,1,damage,Power,2,Physical;Fire
-dragonrush,Dragon Rush,root,2,damage,,,
-dragonrush,Dragon Rush,root,3,damage,,,
-drainhusk,Drain Husk,enemy,1,damage,,,
-drainhusk,Drain Husk,enemy,1,heal,,,
-drainhusk,Drain Husk,enemy,1,grant,,,
-drainhusk,Drain Husk,enemy,2,damage,,,
-drainhusk,Drain Husk,enemy,2,heal,,,
-drainhusk,Drain Husk,enemy,2,grant,,,
-drainhusk,Drain Husk,enemy,3,damage,,,
-drainhusk,Drain Husk,enemy,3,heal,,,
-drainhusk,Drain Husk,enemy,3,grant,,,
-drainlife,Drain Life,root,1,damage,Focus,1.5,Dark
-drainlife,Drain Life,root,1,heal,,,
-drainlife,Drain Life,root,2,damage,,,
-drainlife,Drain Life,root,3,damage,,,
-drainpunch,Drain Punch,enemy,1,damage,Power,0.5,Physical;Dark
-drainingcloud,Draining Cloud,map,1,damage,,,MP
-drawsoul,Draw Soul,root,1,damage,,,MP
-drawsoul,Draw Soul,root,2,damage,,,
-dreamdust,Dream Dust,enemy,1,damage,Focus,5,Sleep
-dreamdust,Dream Dust,enemy,1,damage,Focus,2.5,Sleep
-dreamdust,Dream Dust,enemy,1,status,Sleep,,
-dropkick,Dropkick,root,1,damage,Power,2,Physical
-dropkick,Dropkick,root,2,damage,,,Stun
-dropkick,Dropkick,root,2,status,Stun,,
-drown,Drown,root,1,damage,Focus,2.5,Physical
-drown,Drown,root,2,damage,,,
-duel,Duel,root,2,damage,,,
-duel,Duel,root,3,damage,,,
-dynamite,Dynamite,root,1,damage,,,Physical;Fire
-eagleeye,Eagle Eye,root,1,damage,,,Attack
-eclipse,Eclipse,root,1,damage,Focus,1.5,Dark
-eclipse,Eclipse,root,2,damage,,,
-eclipse,Eclipse,root,3,damage,,,
-electrify,Electrify,enemy,1,damage,,,Attack;Lightning
-elkspirit,Elk Spirit,root,1,summon,,,
-elkspirit,Elk Spirit,root,2,heal,,,
-emberbolt,Ember Bolt,root,1,damage,Focus,0.6,Physical
-emberbolt,Ember Bolt,root,2,damage,,,
-emberbolt,Ember Bolt,root,3,damage,,,
-empower,Empower,enemy,2,damage,,,
-encircle,Encircle,enemy,1,summon,,,
-energize,Energize,root,3,damage,,,
-energizer,Energizer,inventions,1,grant,,,
-energylance,Energy Lance,root,1,damage,Focus,2.5,Energy
-energywave,Energy Wave,root,1,damage,Focus,1.3,Energy
-energywave,Energy Wave,root,2,stat_mod,Technique,-25%,
-enfeeblingray,Enfeebling Ray,root,2,stat_mod,Toughness,-50%,
-enfeeblingray,Enfeebling Ray,root,3,stat_mod,Speed,-35%,
-enrage,Enrage,root,1,damage,,,Physical
-enrage,Enrage,root,2,stat_mod,Speed,+25%,
-enrage,Enrage,root,3,damage,,,
-enragebeast,Enrage Beast,enemy,1,grant,,,
-enragebeast,Enrage Beast,enemy,2,grant,,,
-enragebeast,Enrage Beast,enemy,3,grant,,,
-entangle,Entangle,enemy,1,damage,Power,1,Physical
-entomb,Entomb,root,1,damage,Focus,0.45,Physical
-entomb,Entomb,root,2,damage,,,Stun
-entomb,Entomb,root,2,status,Stun,,
-enzymes,Enzymes,enemy,1,damage,,,Physical
-enzymes,Enzymes,enemy,1,stat_mod,Toughness,-50%,
-execute,Execute,root,1,damage,Power,2.5,Physical
-execute,Execute,root,2,damage,,,
-explode,Explode,drone,1,damage,,,
-exsanguinate,Exsanguinate,root,1,damage,Power,2.5,Physical
-exsanguinate,Exsanguinate,root,2,damage,,,
-eyelaser,Eye Laser,root,1,damage,Power,2.5,Energy
-fade,Fade,root,1,damage,,,
-fade,Fade,root,2,damage,,,
-faithhealing,Faith Healing,root,2,heal,,,
-falchion,Falchion,fight,1,damage,Power,1,Physical
-falchion,Falchion,fight,2,damage,,,
-falchion,Falchion,fight,3,damage,,,
-falconscout,Scout,defend,1,damage,,,
-fallingleaf,Falling Leaf,defend,1,damage,Discipline,1.35,Physical
-fallingleaf,Falling Leaf,defend,2,damage,,,Lightning
-fanofblades,Fan of Blades,root,1,damage,Power,1,Physical
-fanofblades,Fan of Blades,root,2,damage,,,
-fatalspear,Fatal Spear,root,1,damage,Power,2.0,Physical
-fatalspear,Fatal Spear,root,2,damage,,,
-fatalsting,Fatal Sting,enemy,1,damage,Power,6,Physical
-feedback,Feedback,root,1,damage,Focus,1,Energy
-feedback,Feedback,root,2,damage,,,Attack
-fight,Fight,fight,1,damage,Power,1,Physical
-fight,Fight,fight,2,damage,,,
-fight,Fight,fight,3,damage,,,
-finisher,Finisher,root,1,damage,Power,5,Physical
-finisher,Finisher,root,2,damage,,,
-fireblast,Fire Blast,root,1,damage,Focus,0.65,Fire
-fireblast,Fire Blast,root,2,damage,,,Stun
-fireblast,Fire Blast,root,2,status,Stun,,
-fireblast,Fire Blast,root,3,damage,,,
-fireball,Fireball,root,1,damage,Focus,1.2,Fire
-fireball,Fireball,root,3,damage,Focus,0.6,Fire
-firehose,Firehose,root,1,damage,Power,1.5,Physical;Ice
-firehose,Firehose,root,2,damage,,,Stun
-firehose,Firehose,root,2,status,Stun,,
-firehose,Firehose,root,3,damage,,,
-firestorm,Firestorm,defend,1,damage,Focus,1.5,Fire
-firestorm_enemy,Firestorm,enemy,1,damage,,,Fire
-flame,Flame,root,1,damage,Focus,1.5,Fire
-flamejet,Flame Jet,root,1,damage,Focus,1,Fire
-flamejet,Flame Jet,root,2,damage,Focus,0.5,Fire
-flamejet,Flame Jet,root,3,damage,,,Fire
-flamerush,Flame Rush,enemy,1,damage,Focus,1.0,Fire
-flamerush,Flame Rush,enemy,1,damage,Focus,0.5,Fire
-flameshield,Flame Shield,defend,1,damage,Focus,0.35,Fire
-flameshield,Flame Shield,defend,2,damage,Focus,0.5,Fire
-flameshield,Flame Shield,defend,3,damage,,,
-flamecoat,Flamecoat,root,1,damage,Focus,0.5,Fire
-flamecoat,Flamecoat,root,2,damage,Focus,0.5,Fire
-flamecoat,Flamecoat,root,3,damage,,,Fire
-flamethrower,Flamethrower,fight,1,damage,Power,1,Fire
-flamethrower,Flamethrower,fight,1,damage,Power,0.5,Fire
-flashheal,Flash Heal,root,1,heal,,,
-flashheal,Flash Heal,root,2,heal,,,
-flight,Flight,root,1,status,Guard,3turn,
-flight,Flight,root,2,stat_mod,Speed,+50%,
-flight,Flight,root,3,stat_mod,Power,+50%,
-flintlock,Flintlock,defend,1,damage,Power,1,Physical
-flintlock,Flintlock,defend,2,damage,,,
-flourish,Flourish,fight,1,damage,Power,1.25,Physical
-flourish,Flourish,fight,3,damage,,,Alcohol
-flurry,Flurry,fight,1,damage,Power,0.3,Physical
-forcefield,Forcefield,root,1,damage,,,Ranged;MP
-forcefield,Forcefield,root,2,damage,,,Spell
-forcefield,Forcefield,root,3,damage,,,
-foxfire,Foxfire,defend,1,damage,,,Fire
-foxfire,Foxfire,defend,2,heal,,,
-fragility,Dk Word: Fragility,root,1,damage,,,
-fragility,Dk Word: Fragility,root,3,damage,Focus,0.1,
-freezeray,Freeze Ray,root,1,damage,,,Ice
-freezeray,Freeze Ray,root,3,damage,,,Ice
-freezingwind,Freezing Wind,map,1,damage,,,Ice
-frenzy,Frenzy,defend,1,damage,,,
-frenzy,Frenzy,defend,1,stat_mod,Speed,+50%,
-frenzy,Frenzy,defend,2,damage,,,Stun;Sleep
-frenzy,Frenzy,defend,2,status,Stun,,
-frenzy,Frenzy,defend,2,status,Sleep,,
-frostray,Frost Ray,defend,1,damage,Focus,1.2,Ice
-frostray,Frost Ray,defend,1,stat_mod,Speed,-50%,
-frostshield,Frost Shield,root,1,damage,Focus,2,
-frostshield,Frost Shield,root,2,damage,,,Stun
-frostshield,Frost Shield,root,2,status,Stun,,
-froststrike,Frozen Kick,root,1,damage,Power,1.2,Physical;Ice
-froststrike,Frozen Kick,root,2,stat_mod,Toughness,-35%,
-froststrike,Frozen Kick,root,3,damage,,,Fire;Lightning;Ice
-frozenbomb,Frozen Bomb,enemy,1,damage,,,Ice
-frozensolid,Frozen Solid,enemy,1,stat_mod,Toughness,-50%,
-gaiasembrace,Gaia's Embrace,root,1,heal,,,
-gammakaze,Gamma Kaze,enemy,1,damage,Power,2.0,Poison
-gammakaze,Gamma Kaze,enemy,1,status,Poison,3turn,
-gammawave,Gamma Wave,enemy,1,damage,Focus,0.5,Poison
-gammawave,Gamma Wave,enemy,1,status,Poison,6turn,
-gather,Gather Shadows,enemy,1,damage,,,
-gather,Gather Shadows,enemy,1,status,channeling,,
-gavel,Gavel,fight,1,damage,,,Stun
-gavel,Gavel,fight,1,status,Stun,,
-gavel,Gavel,fight,2,damage,,,
-gavel,Gavel,fight,3,damage,,,Debuff
-gaze,Gaze,enemy,1,damage,,,Dark
-geniusfrozen,Frozen,transform,1,status,Frozen,,
-givetreat,Give Treat,root,3,summon,,,
-gladius,Gladius,fight,1,damage,Power,1.25,Physical
-gladius,Gladius,fight,2,damage,,,
-goadingstrike,Goading Strike,fight,1,damage,Power,1.35,Physical
-goadingstrike,Goading Strike,fight,2,damage,,,
-goadingstrike,Goading Strike,fight,3,damage,,,
-gore,Gore,fight,1,damage,,,Physical;Healing
-gore,Gore,fight,2,damage,,,Physical;Healing
-gore,Gore,fight,3,damage,,,Physical;Healing
-grab,Grab,root,1,damage,Speed,1,Physical
-grab,Grab,root,2,damage,,,Stun
-grab,Grab,root,2,status,Stun,,
-grab,Grab,root,3,damage,,,
-grandfinale,Grand Finale,root,2,damage,,,
-grapeshot,Grapeshot,root,1,damage,Power,0.75,Physical
-grapplinghook,Grappling Hook,root,2,damage,Power,1,Stun
-grapplinghook,Grappling Hook,root,2,status,Stun,,
-gravescall,Grave's Call,root,1,damage,Focus,5.5,Dark
-gravescall,Grave's Call,root,2,damage,Focus,2,Dark
-greatshell,Great Shell,defend,1,damage,Discipline,5,
-greatshell,Great Shell,defend,2,damage,,,
-grenade,Grenade,root,1,damage,,,Physical;Fire
-grenadepunch,Grenade Punch,root,1,damage,,,Physical;Fire
-grenadepunch,Grenade Punch,root,2,damage,,,
-guardstrike,Guard Strike,root,1,damage,Power,0.66,Physical
-guitarsolo,Guitar Solo,root,1,damage,,,Sonic
-hack,Hack,root,1,damage,Focus,2,Stun
-hack,Hack,root,1,status,Stun,,
-hack,Hack,root,3,damage,Focus,.75,Lightning
-halt,Halt,fight,3,damage,,,
-harmbeam,H4RM Beam,fight,1,damage,,,Physical
-harmbeam,H4RM Beam,fight,2,damage,,,Physical
-harvest,Harvest,fight,1,damage,,,Physical
-hatchmaggot,Hatch,enemy,1,summon,,,
-hatchspiderling,Hatch,enemy,1,summon,,,
-haunt,Haunt,root,1,damage,Focus,0.5,Dark
-haunt,Haunt,root,2,damage,,,
-haymaker,Haymaker,root,1,damage,Power,1.35,Physical
-haymaker,Haymaker,root,2,damage,,,
-haymaker,Haymaker,root,3,damage,,,Stun
-haymaker,Haymaker,root,3,status,Stun,,
-headbutt,Headbutt,root,1,damage,Power,2,Physical
-headbutt,Headbutt,root,2,damage,,,Stun
-headbutt,Headbutt,root,2,status,Stun,,
-healbeam_drone,Heal Beam,drone,1,heal,,,
-healbeam,Heal Beam,fight,1,heal,,,
-healbeam,Heal Beam,fight,2,heal,,,
-healwave,Heal Wave,drone,1,heal,,,
-healingaria,Healing Aria,root,1,heal,,,
-healingaria,Healing Aria,root,3,heal,,,
-healingrain,Healing Rain,root,1,heal,,,
-healingrain,Healing Rain,root,2,heal,,,
-healingtonic,Healing Tonic,root,1,heal,,,
-healingtonic,Healing Tonic,root,2,damage,,,Stun
-healingtonic,Healing Tonic,root,2,status,Stun,,
-healingvapors,Healing Vapors,root,1,damage,,,Poison
-healingvapors,Healing Vapors,root,1,status,Poison,3turn,
-healingvapors,Healing Vapors,root,3,heal,,,
-healingwisp,Healing Wisp,root,1,summon,,,
-healingwisp,Healing Wisp,root,2,stat_gain,your Focus,50%,
-healingword,Healing Word,root,1,heal,,,
-healingword,Healing Word,root,2,heal,,,
-heartbreak,Heartbreak,enemy,1,damage,Focus,5,Holy
-heatwaveskill,Heat Wave,enemy,1,damage,,,Fire
-heavyarmor,Heavy Armor,defend,1,grant,,,
-heavycannon,Heavy Cannon,fight,1,damage,,,
-heavycannon,Heavy Cannon,fight,1,status,Stun,,
-heavydronelaser,Gatling Laser,enemy,1,damage,Power,0.75,Physical
-heavyrocket,Heavy Rocket,enemy,1,damage,,,
-hellride,Hell Ride,root,1,damage,Power,1.5,Physical;Fire
-hellride,Hell Ride,root,2,damage,,,
-hellclaws,Hellclaws,root,1,damage,Power,0.35,Physical
-hex,Hex,fight,1,damage,,,
-hex,Hex,fight,3,damage,Focus,3,Dark
-hibernate,Hibernate,root,1,stat_gain,max HP and MP,50%,
-hide,Hide,root,1,damage,,,
-hide,Hide,root,2,damage,,,
-holoprojector,Holo Projector,enemy,1,summon,,,
-hologram,Hologram,enemy,1,summon,,,
-holyblast,Holy Blast,root,1,damage,Focus,2,Holy
-holyblast,Holy Blast,root,3,status,Shield,,
-holylance,Holy Lance,fight,1,damage,Power,1.25,Holy
-holyshield,Holy Shield,root,1,damage,Focus,1,
-holyshield,Holy Shield,root,2,damage,,,
-holyshield,Holy Shield,root,2,heal,,,
-holywrath,Holy Wrath,root,1,damage,Power,1,Physical;Holy
-hook,Hook,root,1,damage,Power,0.5,Physical;Stun
-hook,Hook,root,1,status,Stun,,
-hook,Hook,root,2,damage,,,
-hotandsteamy,Hot and Steamy,enemy,1,damage,Power,1,Fire
-howl,Howl,enemy,2,damage,,,
-hypeup,Hype Up,root,2,damage,,,
-hyperbeam,Hyper Beam,root,1,damage,Power,2,Energy
-hypnotize,Hypnotize,defend,1,damage,,,Sleep
-hypnotize,Hypnotize,defend,1,status,Sleep,3turn,
-hypnotize,Hypnotize,defend,2,damage,,,
-hypnotize,Hypnotize,defend,3,status,channeling,,
-ice,Ice,root,1,damage,Focus,1.5,Ice
-ice,Ice,root,2,damage,Focus,1,Stun
-ice,Ice,root,2,status,Stun,,
-ice,Ice,root,3,damage,,,
-icespike,Ice Spike,root,1,damage,Focus,0.8,Ice
-icespike,Ice Spike,root,3,damage,,,
-icevolley,Ice Volley,enemy,1,damage,,,Ice;Physical
-icicle,Icicle,fight,1,damage,Focus,1,Ice
-icybulwark,Wall of Ice,enemy,1,damage,,,
-icyclaws,Icy Claws,fight,1,damage,,,Physical;Ice;Ice
-icygrasp,Icy Grasp,enemy,1,damage,Power,0.5,Ice
-illusion,Illusion,root,1,damage,,,
-illusion,Illusion,root,3,damage,,,Spell
-impgrenade,Imp Grenade,enemy,1,damage,Power,0.5,Fire
-impale,Impale,root,1,damage,,,Physical
-impale,Impale,root,2,damage,,,
-impale,Impale,root,3,damage,,,
-implosion,Implosion,root,1,damage,,,
-implosion,Implosion,root,2,heal,,,
-implosion,Implosion,root,3,damage,,,
-incision,Incision,root,1,damage,Power,0.85,Physical
-incision,Incision,root,1,stat_mod,Endurance,-20%,
-incision,Incision,root,2,damage,,,
-infernalbreath,Infernal Breath,enemy,1,damage,Focus,2.0,Fire
-injunction,Injunction,root,3,damage,Focus,0.35,MP
-inspire,Inspire,root,3,heal,,,
-intangible,Intangible,enemy,1,damage,,,
-intimidate,Intimidate,root,1,damage,Power,1.5,Stun
-intimidate,Intimidate,root,1,status,Stun,,
-intimidate,Intimidate,root,2,damage,,,
-invademind,Invade Mind,enemy,1,heal,,,
-invigoratehusk,Invigorate Husk,enemy,1,grant,,,
-invisiblewall,Invisible Wall,root,1,damage,,,
-invisiblewall,Invisible Wall,root,3,damage,,,
-invisiblewall,Invisible Wall,root,3,status,Shield,,
-ionblast,Ion Blast,fight,1,damage,Power,0.75,Energy
-ionblast,Ion Blast,fight,3,damage,Power,2,Stun
-ionblast,Ion Blast,fight,3,status,Stun,,
-irradiate,Ionize,defend,1,heal,,,
-isolate,isolate.exe,enemy,1,damage,Focus,1,Lightning
-jab,Jab,fight,1,damage,Power,0.75,Physical
-jab,Jab,fight,2,damage,,,Attack
-javelin,Javelin,root,1,damage,Power,1.35,Physical
-javelin,Javelin,root,2,damage,,,
-joust,Joust,root,1,damage,Power,2,Physical
-joust,Joust,root,3,damage,,,
-judgment,Judgment,root,1,damage,Focus,2.0,Dark
-judgment,Judgment,root,3,damage,,,Debuff
-juggle,Juggle,defend,1,damage,Technique,0.35,Stun
-juggle,Juggle,defend,1,status,Stun,,
-juggle,Juggle,defend,2,damage,,,
-kanabo,Kanabote,enemy,1,damage,Power,1.33,Physical
-kappa,Kappa,root,2,stat_gain,Discipline as Power and Toughness while active,50%,
-kappa,Kappa,root,3,damage,,,
-katana,Katana,fight,1,damage,Power,1,Physical
-katana,Katana,fight,2,damage,,,Physical
-katana,Katana,fight,3,damage,,,
-kill,Kill,root,1,damage,,,Physical
-kill,Kill,root,2,damage,,,
-killbeam,K1-LL Beam,root,1,damage,Power,2.5,Energy
-kineticbarrier,Kinetic Barrier,defend,1,damage,,,
-kineticbarrier,Kinetic Barrier,defend,3,damage,,,
-kitsune,Kitsune,root,2,stat_gain,Discipline as Power and Agility while active,50%,
-krakenflail,Flail,enemy,1,damage,Power,0.75,Physical
-krakenroar,Roar,enemy,1,damage,,,Stun
-krakenroar,Roar,enemy,1,status,Stun,,
-kunai,Kunai,root,1,damage,Power,0.8,Physical
-laserpistol,Laser Pistol,fight,1,damage,Focus,1,Energy
-laserpistol,Laser Pistol,fight,2,damage,Focus,0.3,Fire
-laserpistol,Laser Pistol,fight,3,stat_mod,Technique,-20%,
-lastresort,Last Resort,enemy,1,damage,Power,5,Physical
-laugh,Laugh,defend,3,heal,,,
-launchmedicaldrone,Medical Drone,root,1,heal,,,
-launchmedicaldrone,Medical Drone,root,1,summon,,,
-launchutilitydrone,Utility Drone,root,1,summon,,,
-launchvolatiledrone,Volatile Drone,root,1,summon,,,
-layonhands,Lay On Hands,root,1,heal,,,
-layonhands,Lay On Hands,root,2,stat_gain,OWNER,50%,
-leadstorm,Leadstorm,root,2,damage,,,
-lightbeam,Light Beam,fight,1,damage,Focus,1,Energy
-lightbeam,Light Beam,fight,2,stat_mod,Technique,-15%,
-lightbeam,Light Beam,fight,3,damage,,,
-lightblade,LightBlade,inventions,1,damage,,,Energy
-lightning,Lightning,fight,1,damage,Focus,1.2,Lightning
-lightningstrike,Lightning Strike,enemy,1,damage,Focus,1.2,Lightning
-loan,Loan,root,1,grant,,,
-loan,Loan,root,3,damage,,,
-locustswarm,Locust Swarm,fight,1,damage,Focus,0.35,Physical;MP
-locustswarm,Locust Swarm,fight,2,damage,,,
-lovepotion,Love Potion,root,1,damage,,,
-lovepotion,Love Potion,root,2,damage,,,
-loverstrance,Lover's Trance,enemy,3,damage,,,
-lullaby,Lullaby,root,1,damage,,,
-lullaby,Lullaby,root,1,status,Sleep,3turn,
-lullaby,Lullaby,root,2,damage,,,
-lullaby,Lullaby,root,3,damage,,,
-lunge,Lunge,fight,1,damage,Power,1,Physical
-lunge,Lunge,fight,2,damage,,,
-m16,M16,fight,1,damage,,,Physical
-m16,M16,fight,3,damage,,,
-magmabomb,Magma Bomb,enemy,1,damage,,,Fire
-malpractice,Malpractice,root,1,damage,,,Physical
-mark,Mark,fight,1,damage,,,
-mark,Mark,fight,3,damage,,,
-meditate,Meditate,defend,2,damage,,,
-medkit,Medkit,root,1,heal,,,
-megalaser,Mega Laser,enemy,1,damage,Power,1.5,Energy
-melody,Melody,root,3,damage,,,MP
-meltarmor,Melt Armor,root,1,damage,Focus,0.45,Fire
-meltarmor,Melt Armor,root,2,damage,,,Fire;Physical
-menagerie,Menagerie,defend,1,summon,,,
-menagerie,Menagerie,defend,3,summon,,,
-mend,Mend,root,1,heal,,,
-metabolism,Metabolism,tbreak,1,damage,,,Sleep
-metabolism,Metabolism,tbreak,1,status,Sleep,3turn,
-metamorphosis,Metamorphosis,enemy,1,summon,,,
-meteorstrike,Meteor Strike,enemy,1,damage,Focus,1.25,Fire
-mindshade,Mind Shade,enemy,1,damage,Focus,2.5,Dark
-mindshade,Mind Shade,enemy,1,heal,,,
-minilaser,Mini Laser,fight,1,damage,,,Energy
-mirage,Mirage,root,2,damage,,,
-mirrorimage,Mirror Image,root,1,damage,,,
-mirrorimage,Mirror Image,root,1,summon,,,
-mirrorimage,Mirror Image,root,3,damage,,,
-missilebarrage,Missile Barrage,enemy,1,damage,Power,0.6,Physical
-missilepod,Missile Pod,fight,1,damage,Power,0.35,Physical
-mitosis,Mitosis,enemy,1,summon,,,
-molotov,Molotov,root,1,damage,,,Fire
-molotov,Molotov,root,2,damage,,,
-monkeybanana,Banana,defend,1,heal,,,
-monkeyscratch,Scratch,fight,1,damage,Power,0.5,Physical
-moonbeam,Moonbeam,root,1,damage,Focus,0.45,Energy
-moonbeam,Moonbeam,root,2,damage,,,
-mosh,Mosh,root,1,damage,Power,0.5,Physical
-motiontracker,Motion Tracker,fight,1,damage,,,
-motiontracker,Motion Tracker,fight,3,damage,,,
-mugennoken,Mugennoken,enemy,1,damage,Power,0.66,Physical
-munch,Munch,enemy,1,heal,,,
-munchally,Munch,enemy,1,heal,,,
-musket,Musket,root,1,damage,Power,2,Physical
-musket,Musket,root,2,damage,,,
-naturemagic,Nature Magic,root,1,grant,,,
-needlebarrage,Needle Barrage,root,1,damage,Toughness,1,Physical
-needlevolley,Needle Volley,root,1,damage,Toughness,0.45,Physical
-newteye,Newt Eye,root,1,damage,,,Fire
-nightmare,Nightmare,enemy,1,damage,Focus,3,Dark
-nirvana,Nirvana,defend,3,damage,,,
-nourish,Nourish,enemy,1,heal,,,
-oathofjustice,Oath of Justice,root,2,damage,,,Holy
-oathofprotection,Oath of Protection,root,1,status,Shield,,
-oathofprotection,Oath of Protection,root,2,status,Shield,,
-oathofprotection,Oath of Protection,root,3,status,Taunt,,
-oathofprotection,Oath of Protection,root,3,status,Shield,,
-oathofrestoration,Oath of Restoration,root,3,heal,,,
-observe,Observe,root,2,damage,,,
-ooze,Ooze,enemy,1,damage,,,Poison;Poison
-ooze,Ooze,enemy,1,status,Poison,,
-ooze,Ooze,enemy,2,damage,,,Poison;Poison
-ooze,Ooze,enemy,2,status,Poison,,
-ooze,Ooze,enemy,3,damage,,,Poison;Poison
-ooze,Ooze,enemy,3,status,Poison,,
-overclock,Overclock,defend,1,stat_mod,Speed,+100%,
-overclock,Overclock,defend,2,damage,,,
-overpower,Overpower,root,1,damage,Power,2,Physical
-overpower,Overpower,root,1,status,Rage,,
-overpower,Overpower,root,3,damage,,,
-owlspirit,Owl Spirit,root,1,summon,,,
-pr3dmissile,PR3D-Missile,root,1,damage,,,Physical
-painlash,Pain Lash,enemy,1,damage,Power,0.5,Physical
-painkillers,Painkillers,root,1,damage,,,
-pander,Pander,root,1,heal,,,
-pander,Pander,root,2,status,Taunt,,
-pander,Pander,root,3,damage,,,
-parasiticbond,Parasitic Bond,enemy,1,damage,,,
-peace,Peace,defend,1,damage,,,Physical
-peace,Peace,defend,3,damage,,,Stun
-peace,Peace,defend,3,status,Stun,,
-penance,Penance,defend,1,heal,,,
-personalshield,Personal Shield,defend,1,damage,,,MP
-pestilence,Pestilence,root,1,damage,Focus,0.35,Poison;Dark
-pestilence,Pestilence,root,1,status,Poison,,
-phantomcut,Phantom Cut,root,1,damage,Power,0.45,Physical
-piegun,Pie Gun,root,1,damage,,,Stun
-piegun,Pie Gun,root,1,status,Stun,,
-piercinglaser,Piercing Laser,enemy,1,damage,Power,1,Physical
-piercinglaser,Piercing Laser,enemy,2,damage,,,
-piercinglaser,Piercing Laser,enemy,3,damage,,,
-piercingpunch,Piercing Punch,enemy,1,damage,Power,0.6,Physical
-pincushion,Pincushion,root,1,damage,,,Physical
-pincushion,Pincushion,root,3,damage,,,
-pirouette,Pirouette,root,1,damage,Power,0.75,Physical
-pirouette,Pirouette,root,2,damage,,,Stun
-pirouette,Pirouette,root,2,status,Stun,,
-pistol,Service Pistol,fight,1,damage,,,Physical
-pistol,Service Pistol,fight,2,damage,,,
-pistol,Service Pistol,fight,3,damage,,,
-pixiedust,Pixie Dust,fight,1,heal,,,
-pixiedust,Pixie Dust,fight,3,damage,,,Debuff;Sleep;Stun
-pixiedust,Pixie Dust,fight,3,status,Stun,,
-pixiedust,Pixie Dust,fight,3,status,Sleep,,
-plagueburst,Plague Burst,enemy,1,damage,Focus,1,Poison
-plagueburst,Plague Burst,enemy,1,status,Poison,,
-plaguepunch,Plague Punch,enemy,1,damage,Power,0.5,Physical
-plaguepunch,Plague Punch,enemy,1,damage,Focus,0.5,Poison
-plaguepunch,Plague Punch,enemy,1,status,Poison,,
-plunder,Plunder,root,1,damage,Power,3,Physical
-plunder,Plunder,root,3,damage,,,
-plunder,Plunder,root,3,heal,,,
-poisonclaws,Poison Claws,enemy,1,damage,Power,0.75,Poison
-poisonclaws,Poison Claws,enemy,1,status,Poison,,
-poisonsting,Poison Sting,enemy,1,damage,,,Poison
-poisonsting,Poison Sting,enemy,1,status,Poison,,
-poisonsting,Poison Sting,enemy,2,damage,,,Poison
-poisonsting,Poison Sting,enemy,2,status,Poison,,
-poisonsting,Poison Sting,enemy,3,damage,,,Poison
-poisonsting,Poison Sting,enemy,3,status,Poison,,
-posse,Posse,root,1,damage,,,
-possession,Possession,root,1,damage,,,
-possession,Possession,root,2,damage,,,Sonic
-possession,Possession,root,3,grant,,,
-potl,Potion-L,defend,1,heal,,,
-potm,Potion-M,defend,1,heal,,,
-pots,Potion-S,defend,1,heal,,,
-potx,Potion-X,defend,1,heal,,,
-pounce,Pounce,root,3,damage,,,
-powerballad,Power Ballad,root,3,damage,,,
-powerchord,Power Chord,root,1,damage,,,Sonic
-powerfist,Powerfist,fight,1,damage,Power,1,Physical
-powerfist,Powerfist,fight,2,damage,,,
-prank,Prank,root,2,stat_mod,Technique,-20%,
-pray,Pray,fight,1,heal,,,
-prepare,Prepare,defend,3,damage,,,
-preparefood,Prepare Food,root,2,damage,,,
-prescribe,Prescribe,defend,2,heal,,,
-protect,Protect,defend,1,damage,,,
-protect,Protect,defend,2,damage,,,
-protect,Protect,defend,3,damage,,,
-psiwave,Psi Wave,enemy,1,damage,Focus,1,Dark
-pullrope,Pull Rope,root,1,damage,,,Stun
-pullrope,Pull Rope,root,1,status,Stun,,
-pullrope,Pull Rope,root,2,damage,,,
-pulsegrenade,Pulse Grenade,root,1,damage,,,Energy;Stun
-pulsegrenade,Pulse Grenade,root,1,status,Stun,,
-pulsemissile,Pulse Missile,enemy,1,damage,,,Energy
-pulserifle,Pulse Rifle,fight,1,damage,,,Energy
-pulserifle,Pulse Rifle,fight,2,damage,,,
-pummel,Pummel,root,1,damage,Power,0.45,Physical
-pummel,Pummel,root,2,damage,,,Stun
-pummel,Pummel,root,2,status,Stun,,
-pupate,Pupate,enemy,1,damage,,,
-purge,purge.exe,enemy,1,damage,,,Lightning
-queensbite,Queen's Bite,enemy,1,damage,,,Poison;Poison;Poison
-queensbite,Queen's Bite,enemy,1,status,Poison,,
-quickshot,Quick Shot,fight,1,damage,,,Physical
-quickshot,Quick Shot,fight,3,damage,,,
-radioactivesludge,Radioactive Sludge,map,1,damage,,,Poison
-radioactivesludge,Radioactive Sludge,map,1,status,Poison,,
-railcannon,Rail Cannon,fight,1,damage,,,Physical
-rake,Rake,fight,1,damage,Power,0.45,Physical
-ravenous,Ravenous,enemy,1,damage,,,Melee
-ravenous,Ravenous,enemy,1,grant,,,
-ravenous,Ravenous,enemy,2,damage,,,Melee
-ravenous,Ravenous,enemy,2,grant,,,
-ravenous,Ravenous,enemy,3,damage,,,Melee
-ravenous,Ravenous,enemy,3,grant,,,
-reap,Reap,root,1,damage,Focus,1,Dark
-reap,Reap,root,2,damage,,,
-recklessattack,Reckless Attack,fight,1,damage,Power,1.5,Physical
-recklessattack,Reckless Attack,fight,3,damage,,,
-reflectorshield,Reflector Shield,root,1,damage,,,Ranged
-refresh,Refresh,root,3,heal,,,
-regrowth,Regrowth,root,1,heal,,,
-regrowth,Regrowth,root,2,stat_mod,Endurance,+35%,
-regrowth,Regrowth,root,3,heal,,,
-rekindle,Rekindle,root,1,damage,,,Attack;Fire
-rend,Rend,fight,1,damage,,,Physical
-renewal,Renewal,root,1,heal,,,
-repair,Repair,enemy,1,heal,,,
-repel,repel.exe,enemy,1,damage,Focus,0.75,Lightning
-restrainingorder,Restraining Order,root,2,stat_mod,speed,-35%,
-restrainingorder,Restraining Order,root,3,damage,,,
-retch,Retch,enemy,1,damage,Focus,1.0,Poison
-retch,Retch,enemy,1,damage,Focus,0.5,Poison
-retch,Retch,enemy,1,status,Poison,3turn,
-rete,Rete,root,1,damage,,,Stun
-rete,Rete,root,1,status,Stun,3turn,
-retreat,Retreat,defend,1,heal,,,
-retreat,Retreat,defend,3,heal,,,
-revitalizer,Revitalizer,inventions,1,heal,,,
-revivebeam_drone,Revive Beam,drone,1,heal,,,
-revolver,Revolver,fight,1,damage,,,Physical
-revolver,Revolver,fight,2,damage,,,Stun
-revolver,Revolver,fight,2,status,Stun,,
-revolver,Revolver,fight,3,damage,,,
-riff,Riff,root,1,damage,,,Sonic
-rip,Rip,fight,1,damage,Power,0.3,Physical
-risingflame,Rising Flame,fight,1,damage,Power,1,Physical
-risingflame,Rising Flame,fight,2,damage,Agility,1,Fire
-ritual,Ritual,enemy,1,damage,Focus,1,Dark
-ritual,Ritual,enemy,1,heal,,,
-ritual,Ritual,enemy,2,heal,,,
-ritual,Ritual,enemy,3,heal,,,
-rocketburst,Rocket Burst,enemy,1,damage,Power,0.8,Physical
-rolldice,Roll Dice,defend,1,damage,,,
-rolldice,Roll Dice,defend,2,damage,,,
-rolldice,Roll Dice,defend,3,heal,,,
-rum,Rum,root,3,damage,,,
-runeenergy,Energy,root,1,damage,Focus,1.5,Energy
-runeheal,Heal,root,1,heal,,,
-runesonic,Sonic,root,1,damage,Focus,1.5,Sonic
-runestrike,Rune Strike,fight,1,damage,Power,0.8,Physical
-runestrike,Rune Strike,fight,1,stat_gain,Max MP,25%,
-runestun,Stun,root,1,damage,Focus,1.5,Stun
-runestun,Stun,root,1,status,Stun,,
-sacrifice,Offering,defend,2,damage,,,
-safeguard,Safeguard,root,2,stat_gain,your attributes,25%,
-safeguard,Safeguard,root,3,status,Shield,,
-safeguard,Safeguard,root,3,status,channeling,,
-sandstorm,Sandstorm,root,1,damage,Focus,0.45,Physical
-sandstorm,Sandstorm,root,1,stat_mod,Technique,-35%,
-sawcleave,Saw Cleave,enemy,1,damage,Power,2,Physical
-sawcleave,Saw Cleave,enemy,1,damage,Power,1,Physical
-screech,Screech,fight,1,damage,Focus,1,Sonic
-searingheat,Searing Heat,map,1,damage,,,Fire
-servemeal,Serve Meal,root,1,heal,,,
-setdice10,10: Knock em Dead,root,1,damage,Technique,3,Dark
-setdice3,3: Smiling Fortune,root,1,heal,,,
-setdice4,4: Luck's Blessing,root,1,grant,,,
-setdice6,6: Feeling Lucky,root,1,heal,,,
-setdice7,7: Hard Luck,root,1,damage,Technique,1.25,Dark
-setdice8,8: Cursed Luck,root,1,status,Curse,,
-seversoul,Sever Soul,root,1,damage,Power,1.35,MP
-seversoul,Sever Soul,root,2,stat_mod,Discipline,-35%,
-shadowdriver,Shadow Driver,enemy,1,damage,Power,1.5,Physical
-shadowdriver,Shadow Driver,enemy,1,status,channeling,,
-shakeoff,Shake Off,root,3,heal,,,
-shaperune,Shape Rune,root,3,damage,,,
-shatter,Shatter,root,1,damage,Focus,0.75,Energy
-shield,Shield,drone,1,damage,,,
-shieldbash,Shield Bash,root,1,damage,Power,1,Physical;Stun
-shieldbash,Shield Bash,root,1,status,Stun,,
-shieldbash,Shield Bash,root,2,damage,,,
-shieldbash,Shield Bash,root,3,damage,,,
-shock,Shock,root,1,damage,Focus,1.5,Lightning
-shock,Shock,root,2,damage,,,
-shoot,Shoot,fight,1,damage,Power,1,Physical
-shoot,Shoot,fight,2,damage,,,
-shoot,Shoot,fight,3,damage,,,
-shotgunblast,Shotgun Blast,root,1,damage,Power,1.25,Physical
-shotgunblast,Shotgun Blast,root,2,damage,,,Stun
-shotgunblast,Shotgun Blast,root,2,status,Stun,,
-shotgunblast,Shotgun Blast,root,3,damage,,,
-showoff,Show Off,enemy,1,damage,Focus,1.0,Holy
-showoff,Show Off,enemy,1,stat_mod,Technique,-25%,
-shuriken,Shuriken,fight,1,damage,Power,0.45,Physical
-sicem,Sic 'em,root,1,grant,,,
-sicem,Sic 'em,root,2,damage,,,
-sicem,Sic 'em,root,3,damage,,,
-silvernet,Silver Net,root,1,damage,,,Stun;Holy
-silvernet,Silver Net,root,1,status,Stun,3turn,
-simmeringrage,Simmering Rage,enemy,1,damage,,,Fire
-siphonpunch,Siphon Punch,enemy,1,damage,Power,1,Physical;MP
-slash,Slash,fight,1,damage,Power,1,Physical
-slash,Slash,fight,2,damage,,,Physical
-sleepbomb,Sleep Bomb,root,1,damage,,,Sleep
-sleepbomb,Sleep Bomb,root,1,status,Sleep,,
-sleepbomb,Sleep Bomb,root,3,damage,,,
-sleetstorm,Sleet Storm,root,1,damage,,,Ice;Physical
-sliceanddice,Slice and Dice,enemy,1,damage,Power,1.0,Physical
-slimebomb,Slime Bomb,enemy,1,damage,,,Physical;Stun
-slimebomb,Slime Bomb,enemy,1,status,Stun,,
-slimebomb,Slime Bomb,enemy,2,damage,,,Physical;Stun
-slimebomb,Slime Bomb,enemy,2,status,Stun,,
-slimebomb,Slime Bomb,enemy,3,damage,,,Physical;Stun
-slimebomb,Slime Bomb,enemy,3,status,Stun,,
-sloth,Dk Word: Sloth,root,1,stat_mod,Speed,-25%,
-sloth,Dk Word: Sloth,root,2,stat_mod,Agility,-25%,
-smartpistol,Smart Pistol,fight,1,damage,,,Physical
-smartpistol,Smart Pistol,fight,3,damage,,,Ranged
-smash,Smash,root,1,damage,Power,1.35,Physical;Stun
-smash,Smash,root,1,status,Stun,,
-smash,Smash,root,2,damage,,,Stun
-smash,Smash,root,2,status,Stun,3turn,
-smash,Smash,root,3,damage,,,Stun
-smash,Smash,root,3,status,Stun,,
-smite,Smite,fight,1,damage,Focus,0.5,Holy
-smite,Smite,fight,2,damage,,,
-smite,Smite,fight,3,damage,,,
-smog,Smog,enemy,1,damage,,,Poison
-smog,Smog,enemy,1,status,Poison,,
-snakeoil,Snake Oil,root,1,heal,,,
-snakeoil,Snake Oil,root,3,grant,,,
-snowdrone,Snow Drone,root,1,summon,,,
-snowstorm,Snow Storm,enemy,1,damage,Focus,1,Ice
-snowstorm,Snow Storm,enemy,1,heal,,,
-soulblast,Soul Blast,enemy,1,damage,Power,1.0,Physical
-soulbomb,Soul Bomb,enemy,1,damage,Focus,0.8,Dark;MP
-soullance,Soul Lance,fight,1,damage,Power,1.25,Dark;MP
-soulflay,Soulflay,root,1,damage,Power,1.35,MP
-soulflay,Soulflay,root,2,stat_mod,Discipline,-35%,
-sparkbomb,Spark Bomb,enemy,1,damage,,,Lightning
-spellscreen,Spellscreen,root,1,damage,Focus,1,
-spellscreen,Spellscreen,root,2,damage,,,
-spellscreen,Spellscreen,root,3,damage,,,Energy
-spiderlingbite,Spiderling Bite,enemy,1,damage,,,Poison
-spiderlingbite,Spiderling Bite,enemy,1,status,Poison,,
-spikebomb,Spike Bomb,inventions,1,damage,,,Physical;Physical
-spinattack,Spin Attack,root,1,damage,Power,0.5,Physical
-spinningblade,Spinning Blade,root,1,damage,Power,1.5,Physical
-spiritshield,Spirit Shield,root,1,damage,,,MP
-spiritshield,Spirit Shield,root,2,damage,,,
-spiritwalk,Spirit Walk,root,1,damage,,,MP
-spitpoison,Poison Sting,enemy,1,damage,,,Poison
-spitpoison,Poison Sting,enemy,1,status,Poison,,
-spitpoison,Poison Sting,enemy,2,damage,,,Poison
-spitpoison,Poison Sting,enemy,2,status,Poison,,
-spitpoison,Poison Sting,enemy,3,damage,,,Poison
-spitpoison,Poison Sting,enemy,3,status,Poison,,
-splash,Splash,fight,1,damage,Focus,1,Physical;Stun
-splash,Splash,fight,1,status,Stun,,
-splash,Splash,fight,2,stat_mod,Technique,-15%,
-splash,Splash,fight,3,stat_mod,Speed,-15%,
-splitarrow,Split Arrow,root,1,damage,,,Physical
-splitarrow,Split Arrow,root,2,damage,,,
-springboots,Spring Boots,inventions,1,damage,,,Physical
-springbootsstomp,Stomp,inventions,1,damage,,,Physical
-stakebolt,Stakebolt,root,1,damage,Power,1.5,Physical
-stakebolt,Stakebolt,root,2,damage,,,
-stalk,Stalk,root,1,damage,,,
-stalk,Stalk,root,2,stat_mod,Technique,+25%,
-stalk,Stalk,root,3,damage,,,
-stampede,Stampede,root,1,damage,,,Physical
-stampede,Stampede,root,1,summon,,,
-stampedefight,Stampede,root,1,damage,Power,1,Physical
-stampedefight,Stampede,root,2,damage,,,
-stampedefight,Stampede,root,3,damage,,,
-starfury,Star Fury,root,1,damage,Focus,1.5,Physical
-starfury,Star Fury,root,2,damage,,,
-stasisnet,Stasis Net,root,1,damage,,,Lightning;MP
-steammech,Steam Mech,root,2,damage,,,
-sting,Sting,enemy,1,damage,Power,2,Physical
-stomp,Stomp,enemy,1,damage,Power,1,Physical;Stun
-stomp,Stomp,enemy,1,status,Stun,,
-stoneskin,Stoneskin,root,1,damage,,,Physical
-stoneskin,Stoneskin,root,2,damage,,,Fire;Lightning;Ice
-stoneskin,Stoneskin,root,3,damage,,,
-strafe,Strafe,root,1,damage,Power,1,Physical
-strafe,Strafe,root,1,damage,Power,0.5,Physical
-strafe,Strafe,root,2,damage,,,Physical
-strafe,Strafe,root,3,status,Bleed,,
-strangemoonlight,Strange Moonlight,map,1,damage,,,
-strategize,Strategize,root,2,damage,,,Sleep
-strategize,Strategize,root,2,status,Sleep,,
-strategize,Strategize,root,3,damage,,,Stun
-strategize,Strategize,root,3,status,Stun,,
-strikefear,Strike Fear,fight,1,damage,Focus,1.5,Stun
-strikefear,Strike Fear,fight,1,status,Stun,,
-stunburst,Stun Burst,enemy,1,damage,Power,1.5,Stun
-stunburst,Stun Burst,enemy,1,status,Stun,,
-stungrenade,Stun Grenade,root,1,damage,,,Stun
-stungrenade,Stun Grenade,root,1,status,Stun,,
-stungun,Stun Gun,root,1,damage,,,Stun
-stungun,Stun Gun,root,1,status,Stun,,
-stungun,Stun Gun,root,2,damage,,,Stun
-stungun,Stun Gun,root,2,status,Stun,3turn,
-stungun,Stun Gun,root,3,damage,,,Lightning
-stunshot,Stun Laser,enemy,1,damage,Power,2.0,Stun
-stunshot,Stun Laser,enemy,1,status,Stun,,
-subpoena,Subpoena,defend,2,damage,,,
-subsume,Subsume,enemy,1,damage,Power,2.0,Physical
-subsume,Subsume,enemy,1,heal,,,
-suggestion,Suggestion,root,2,damage,,,
-suggestion,Suggestion,root,3,damage,,,
-summonbear,Bear,defend,1,damage,,,
-summonbear,Bear,defend,1,summon,,,
-summonfalcon,Falcon,defend,1,summon,,,
-summonmonkey,Monkey,defend,1,heal,,,
-summonmonkey,Monkey,defend,1,summon,,,
-sunbeam,Sunbeam,root,1,damage,Focus,0.35,Fire
-sunbeam,Sunbeam,root,3,damage,,,
-sunder,Sunder,enemy,1,damage,Focus,3,Dark
-sunder,Sunder,enemy,1,heal,,,
-sunder,Sunder,enemy,2,heal,,,
-sunder,Sunder,enemy,3,heal,,,
-sunsrage,Sun's Rage,enemy,1,damage,Focus,1,Fire
-support,Support,defend,1,stat_gain,your attributes,25%,
-suppressingfire,Suppressing Fire,root,1,damage,Power,0.65,Physical
-suppressingfire,Suppressing Fire,root,1,stat_mod,Technique,-15%,
-suppressingfire,Suppressing Fire,root,2,damage,,,Stun
-suppressingfire,Suppressing Fire,root,2,status,Stun,,
-sweep,Sweep,root,1,damage,Power,1,Physical
-sweep,Sweep,root,1,damage,Power,0.5,Physical
-sweep,Sweep,root,2,damage,,,Physical
-sweep,Sweep,root,3,status,Bleed,,
-sweepattack,Sweep Attack,root,1,damage,Power,1,Physical
-sweepkick,Sweep Kick,root,1,damage,Power,2,Stun
-sweepkick,Sweep Kick,root,1,status,Stun,,
-sweepkick,Sweep Kick,root,3,damage,,,
-swipe_enemy,Shield Swipe,enemy,1,damage,Power,1,Physical
-swipe,Swipe,fight,1,damage,Power,1,Physical
-swipe,Swipe,fight,2,damage,,,
-syrette,Syrette,root,1,damage,,,
-tackle,Tackle,root,1,damage,Power,0.7,Physical;Stun
-tackle,Tackle,root,1,status,Stun,,
-tackle,Tackle,root,2,damage,,,
-tackle,Tackle,root,3,damage,,,
-takedown,Takedown,root,1,damage,Power,2.5,Physical
-takedown,Takedown,root,2,damage,,,
-tarpit,Tar Pit,root,1,damage,Power,1,Physical
-taunt,Taunt,defend,2,damage,,,
-tear,Tear,root,1,damage,Power,1.35,Physical
-tear,Tear,root,3,stat_mod,Endurance,-15%,
-telekinesis,Telekinesis,enemy,1,damage,Focus,1.33,Physical
-temper,Temper,root,1,damage,,,Physical
-temper,Temper,root,3,damage,,,
-tengu,Tengu,root,2,stat_gain,Discipline as Power and Focus while active,50%,
-tengu,Tengu,root,3,damage,,,
-terrify,Terrify,root,1,damage,Focus,2,Stun
-terrify,Terrify,root,1,status,Stun,,
-terrify,Terrify,root,3,damage,,,
-terrorbite,Terror Bite,enemy,1,damage,Power,1.5,Physical
-terrorbite,Terror Bite,enemy,2,damage,,,
-terrorbite,Terror Bite,enemy,3,damage,,,
-terrorspit,Terror Spit,enemy,1,damage,,,Poison;Stun
-terrorspit,Terror Spit,enemy,1,status,Stun,,
-terrorspit,Terror Spit,enemy,1,status,Poison,,
-teslaoverload,Overload,enemy,1,damage,,,Lightning
-thaw,Thaw,enemy,1,damage,,,Ice
-thrash,Thrash,root,1,damage,Power,0.75,Physical
-thrash,Thrash,root,2,damage,,,Stun
-thrash,Thrash,root,2,status,Stun,,
-throwaxe,Throw Axe,root,1,damage,Power,0.75,Physical
-throwaxe,Throw Axe,root,2,damage,,,Physical
-throwblade,Throw Blade,fight,1,damage,Power,1,Physical
-throwblade,Throw Blade,fight,2,damage,,,
-throwknife,Throw Knife,root,1,damage,Power,1,Physical
-throwknife,Throw Knife,root,2,damage,,,
-throwknife,Throw Knife,root,3,damage,,,
-throwskull,Throw Skull,root,1,damage,Power,0.8,Physical
-throwspear,Throw Spear,root,1,damage,Power,1.35,Physical
-throwspear,Throw Spear,root,2,damage,,,
-thunderhammer,Thunder Hammer,root,1,damage,Power,1.0,Physical;Lightning
-thunderhammer,Thunder Hammer,root,2,damage,Power,2.0,Stun
-thunderhammer,Thunder Hammer,root,2,status,Stun,,
-thunderhammer,Thunder Hammer,root,3,damage,Power,0.65,Lightning
-timesavant,Time Savant,root,1,status,Haste,,
-timedcharge,Timed Charge,root,1,damage,,,Physical
-timedcharge,Timed Charge,root,2,damage,,,Stun
-timedcharge,Timed Charge,root,2,status,Stun,,
-tinker,Tinker,root,1,damage,,,Gadget
-toadcap,Toad Cap,root,1,damage,,,Poison
-toadcap,Toad Cap,root,1,status,Poison,,
-toss,Toss,defend,1,damage,,,Physical
-toxicbomb,Toxic Bomb,enemy,1,damage,,,Poison;Poison
-toxicbomb,Toxic Bomb,enemy,1,status,Poison,,
-toxicbomb,Toxic Bomb,enemy,2,damage,,,Poison;Poison
-toxicbomb,Toxic Bomb,enemy,2,status,Poison,,
-toxicbomb,Toxic Bomb,enemy,3,damage,,,Poison;Poison
-toxicbomb,Toxic Bomb,enemy,3,status,Poison,,
-toxicmist,Toxic Mist,enemy,1,damage,,,Poison
-toxicmist,Toxic Mist,enemy,1,status,Poison,,
-toxicmist,Toxic Mist,enemy,2,damage,,,Poison
-toxicmist,Toxic Mist,enemy,2,status,Poison,,
-toxicmist,Toxic Mist,enemy,3,damage,,,Poison
-toxicmist,Toxic Mist,enemy,3,status,Poison,,
-toxicslam,Toxic Slam,enemy,1,damage,,,Poison;Poison
-toxicslam,Toxic Slam,enemy,1,status,Poison,,
-toxicspores,Toxic Spores,enemy,1,damage,,,Poison
-toxicspores,Toxic Spores,enemy,1,status,Poison,,
-toxicspores,Toxic Spores,enemy,2,damage,,,Poison
-toxicspores,Toxic Spores,enemy,2,status,Poison,,
-toxicspores,Toxic Spores,enemy,3,damage,,,Poison
-toxicspores,Toxic Spores,enemy,3,status,Poison,,
-track,Track,root,2,damage,,,
-track,Track,root,3,damage,,,
-trample,Trample,enemy,1,damage,Power,0.8,Physical
-treat,Treat,fight,1,heal,,,
-tremor,Tremor,enemy,1,damage,Power,0.65,Physical
-trilaser,Tri Laser,enemy,1,damage,,,Energy;Fire
-truestrike,True Strike,root,3,damage,,,Attack
-tuneup,Tune Up,enemy,1,grant,,,
-tuneup,Tune Up,enemy,2,grant,,,
-tuneup,Tune Up,enemy,3,grant,,,
-turbo,turbo.bios,enemy,1,grant,,,
-ultralaser,Ultra Laser,enemy,1,damage,Power,1.5,Energy
-unload,Unload,root,1,damage,Power,0.75,Physical
-uppercut,Uppercut,root,1,damage,Power,1.5,Physical;Stun
-uppercut,Uppercut,root,1,status,Stun,,
-vampirebite,Bite,fight,1,damage,Power,0.5,Physical
-vampirebite,Bite,fight,2,damage,Power,0.5,Physical
-vengeance,Vengeance,enemy,1,damage,Focus,1.25,Lightning;Fire
-venombite,Venom Bite,root,1,damage,Power,0.5,Physical
-venombite,Venom Bite,root,1,status,Poison,3turn,
-venombite,Venom Bite,root,2,damage,,,Poison
-venombite,Venom Bite,root,2,status,Poison,,
-venombite,Venom Bite,root,3,damage,,,Poison;Attack
-venombite,Venom Bite,root,3,status,Poison,,
-venomspray,Venom Spray,enemy,1,damage,Focus,0.4,Poison
-venomspray,Venom Spray,enemy,1,damage,Focus,0.2,Poison
-venomspray,Venom Spray,enemy,1,status,Poison,3turn,
-ventsteam,Vent Steam,root,1,heal,,,
-vinegrasp,Vine Grasp,root,1,damage,Focus,0.75,Physical;Stun
-vinegrasp,Vine Grasp,root,1,status,Stun,,
-vinegrasp,Vine Grasp,root,2,stat_mod,Agility,-35%,
-vinegrasp,Vine Grasp,root,3,stat_mod,Speed,-35%,
-vinelash,Vine Lash,enemy,1,damage,Power,1.2,Physical
-vinespear,Vine Spear,root,1,damage,Power,1.35,Physical
-vinespear,Vine Spear,root,2,damage,,,
-vinewhip,Vine Whip,enemy,1,damage,Power,1.2,Physical
-voidbite,Void Bite,enemy,1,damage,Power,1,Dark
-voidbite,Void Bite,enemy,1,heal,,,
-voidblast,Void Blast,enemy,1,damage,Focus,1,Dark
-voidstrike,Void Strike,enemy,1,damage,Focus,1.2,Dark
-wail,Wail,root,1,damage,Focus,0.25,Sonic
-wail,Wail,root,2,damage,,,
-wallop,Wallop,enemy,1,damage,Power,1.33,Physical
-wandstrike,Wand Strike,enemy,1,damage,Power,1,Energy
-war,War,fight,1,damage,,,Physical
-war,War,fight,3,damage,,,
-warmonger,Warmonger,root,3,damage,,,
-weakness,Dk Word: Weakness,root,1,damage,,,
-weaponsplatform,Weapons Platform,fight,2,damage,,,Attack
-weaponsplatform,Weapons Platform,fight,3,damage,,,
-whetstone,Whetstone,root,1,damage,,,Attack
-whip,Whip,fight,1,damage,Power,1.2,Physical
-whip,Whip,fight,3,damage,,,Stun
-whip,Whip,fight,3,status,Stun,,
-whipshot,Whip Shot,root,1,damage,Power,0.75,Physical
-whipshot,Whip Shot,root,2,damage,Power,1,Stun
-whipshot,Whip Shot,root,2,status,Stun,,
-whipshot,Whip Shot,root,3,damage,,,
-whirlwind,Whirlwind,root,1,damage,Power,0.5,Lightning
-whiskey,Whiskey,root,2,damage,,,Stun
-whiskey,Whiskey,root,2,status,Stun,,
-whitewind,White Wind,root,1,heal,,,
-whitewind,White Wind,root,2,status,Stun,,
-whitewind,White Wind,root,2,status,Sleep,,
-wildswing,Wild Swing,fight,1,damage,Power,1,Physical
-windcutter,Wind Cutter,fight,1,damage,Power,1,Physical
-windcutter,Wind Cutter,fight,2,damage,Focus,1,Lightning
-wither,Wither,fight,1,damage,Focus,1,Dark
-wizzardrone,Wizzar Drone,root,1,summon,,,
-wound,Wound,root,1,damage,Power,1.35,Physical
-wound,Wound,root,3,stat_mod,Endurance,-15%,
-wraithstrike,Wraith Strike,fight,1,damage,Power,0.75,Physical
-wraithstrike,Wraith Strike,fight,2,damage,,,
-wrench,Wrench,fight,1,damage,Power,1,Physical
-wrench,Wrench,fight,2,damage,,,
-wrench,Wrench,fight,3,damage,,,
-wristlaser,Wrist Laser,fight,1,damage,Power,1,Energy
-wristlaser,Wrist Laser,fight,3,damage,Power,0.3,Fire
-xcannon,X-Cannon,enemy,1,damage,Power,2,
-xendrossnap,Snap,enemy,1,damage,Focus,1.5,Dark
-yawn,Yawn,enemy,1,damage,Focus,4.0,Sleep
-yawn,Yawn,enemy,1,status,Sleep,,
-yawn,Yawn,enemy,1,heal,,,
-zappunch,Zap Punch,enemy,1,damage,Power,0.5,Physical
-zappunch,Zap Punch,enemy,1,damage,Focus,0.75,Lightning
-zapshot,Zap Shot,enemy,1,damage,Focus,1.25,Lightning;Stun
-zapshot,Zap Shot,enemy,1,status,Stun,,
-zentrance,Zen Trance,defend,1,damage,,,
-zentrance,Zen Trance,defend,1,stat_mod,Speed,-35%,
-zentrance,Zen Trance,defend,2,damage,,,
-zombiebite,Zombie Bite,root,1,damage,Power,0.5,Physical
-zombiebite,Zombie Bite,root,1,status,Poison,,
-zombiebite,Zombie Bite,root,2,damage,,,Poison
-zombiebite,Zombie Bite,root,2,status,Poison,,
-zombiebite,Zombie Bite,root,3,damage,,,
-zonedefense,Zone Defense,root,1,damage,,,
-zonedefense,Zone Defense,root,2,damage,,,
-zonedefense,Zone Defense,root,3,damage,,,
+skill_id,name,category,level,mod_type,target_stat,value,element,cond,site
+absorbsoul,Absorb Soul,enemy,1,damage,Focus,0.75,Dark,,new@0x14188c338
+absorbsoul,Absorb Soul,enemy,1,stat_mod,Focus,x1.35,,1,adjustAttributeEffect@0x1418901f0
+absorbsoul,Absorb Soul,enemy,2,stat_mod,Focus,x1.35,,1,adjustAttributeEffect@0x1418901f0
+absorbsoul,Absorb Soul,enemy,3,stat_mod,Focus,x1.35,,1,adjustAttributeEffect@0x1418901f0
+acidcloud,Acid Cloud,defend,1,damage,Focus,0.33,Poison,,new@0x1406ab513
+acidspray,Acid Burn,root,1,damage,Focus,0.6,Physical,,new@0x143a0b084
+advance,Advance,fight,1,out_damage,,0.25,,,adjustOutDamageEffect@0x1406567c3
+advance,Advance,fight,1,stat_mod,Speed,x1.1,,,adjustAttributeEffect@0x140656539
+advance,Advance,fight,2,stat_mod,Speed,x1.1,,,adjustAttributeEffect@0x140656539
+advance,Advance,fight,3,stat_mod,Speed,x1.1,,,adjustAttributeEffect@0x140656539
+aimedshot,Aimed Shot,root,1,damage,Power,2,Physical,,new@0x1415ce049
+aimedshot,Aimed Shot,root,2,damage_mult,,1.25,,,calculateDamage@0x1415cf5ee
+aimedshot,Aimed Shot,root,3,damage_mult,,1.25,,,calculateDamage@0x1415cf5ee
+ambush,Ambush,root,3,out_damage,,1.2,,,adjustOutDamageEffect@0x140925fb8
+ambush,Ambush,root,1,out_damage,,0.6,,,adjustOutDamageEffect@0x140925fd2
+ambush,Ambush,root,2,out_damage,,0.6,,,adjustOutDamageEffect@0x140925fd2
+ambush,Ambush,root,2,stat_mod,Technique,x1.25,,1,adjustAttributeEffect@0x140925d9b
+ambush,Ambush,root,3,stat_mod,Technique,x1.25,,1,adjustAttributeEffect@0x140925d9b
+ampitup,Amp it Up,root,1,effect,,5,,,_handleTarget@0x1410fb1c0
+ampitup,Amp it Up,root,2,effect,,5,,,_handleTarget@0x1410fb1c0
+ampitup,Amp it Up,root,3,effect,,5,,,_handleTarget@0x1410fb1c0
+ampitup,Amp it Up,root,1,out_damage,,0.35,,,adjustOutDamagePassive@0x1410fc900
+amplify,Amplify,drone,1,buff,,1,,,animate@0x14389f570
+amplify,Amplify,drone,1,effect,,1,,,proc@0x1438a0ad0
+amplify,Amplify,drone,2,effect,,1,,,proc@0x1438a0ad0
+amplify,Amplify,drone,3,effect,,1,,,proc@0x1438a0ad0
+analyze,Analyze,fight,2,inc_damage,,0.25,,,adjustIncDamageEffect@0x1412312fe
+analyze,Analyze,fight,3,inc_damage,,0.25,,,adjustIncDamageEffect@0x1412312fe
+annihilate,Annihilate,enemy,1,damage,Power,1,Energy,,new@0x140f523cb
+annihilate,Annihilate,enemy,1,buff,,1,,,_handlePostProc@0x140f529a0
+annihilate,Annihilate,enemy,1,stat_mod,Power,x1.1,,,adjustAttributeEffect@0x140f53467
+annihilate,Annihilate,enemy,2,stat_mod,Power,x1.1,,,adjustAttributeEffect@0x140f53467
+annihilate,Annihilate,enemy,3,stat_mod,Power,x1.1,,,adjustAttributeEffect@0x140f53467
+anthem,Anthem,root,2,out_damage,,0.25,,,adjustOutDamageEffect@0x141b3d181
+anthem,Anthem,root,3,out_damage,,0.25,,,adjustOutDamageEffect@0x141b3d181
+arcaneconduit,Arcane Conduit,root,2,out_damage,,0.5,,,adjustOutDamageEffect@0x1411958da
+arcaneconduit,Arcane Conduit,root,3,out_damage,,0.5,,,adjustOutDamageEffect@0x1411958da
+arcticjet,Arctic Jet,root,1,damage,Focus,1.5,Physical,,new@0x14373c205
+assigntarget,Assign Target,root,1,inc_damage,,0.25,,,adjustIncDamageEffect@0x14291bf7a
+autocrossbow,Auto Crossbow,root,1,damage,Power,0.75,Physical,,new@0x142b3bd09
+autocrossbow,Auto Crossbow,root,2,damage_mult,,1.33,,,calculateDamage@0x142b3e142
+autocrossbow,Auto Crossbow,root,3,damage_mult,,1.33,,,calculateDamage@0x142b3e142
+bsod,BSOD,enemy,1,damage,Focus,3,Lightning,,new@0x142923116
+backhand,Backhand,enemy,1,damage,Power,1,Physical,,new@0x141172435
+backhand,Backhand,enemy,1,added_damage,Power,2,Stun,,new@0x141172462
+balancedtools,Balanced Tools,city,1,effect,,2,,,_handleTarget@0x1431947b0
+balancedtools,Balanced Tools,city,2,effect,,2,,,_handleTarget@0x1431947b0
+balancedtools,Balanced Tools,city,3,effect,,2,,,_handleTarget@0x1431947b0
+balancedtools,Balanced Tools,city,1,stat_mod,Wisdom,x0.75,,,adjustAttributeEffect@0x143195054
+balancedtools,Balanced Tools,city,2,stat_mod,Wisdom,x0.75,,,adjustAttributeEffect@0x143195054
+balancedtools,Balanced Tools,city,3,stat_mod,Wisdom,x0.75,,,adjustAttributeEffect@0x143195054
+ballad,Ballad,root,3,inc_damage,,0.85,,,adjustIncDamageEffect@0x1439f7fcc
+banish,Banish,root,1,effect,,3,,,_handleTarget@0x14135cec0
+banish,Banish,root,2,effect,,3,,,_handleTarget@0x14135cec0
+banish,Banish,root,3,effect,,3,,,_handleTarget@0x14135cec0
+banish,Banish,root,1,scaling,Focus,1.5,,,onEffectEnd@0x1423a10b0
+banish_city,Banish,city,1,effect,,3,,,_handleTarget@0x14135cec0
+banish_city,Banish,city,2,effect,,3,,,_handleTarget@0x14135cec0
+banish_city,Banish,city,3,effect,,3,,,_handleTarget@0x14135cec0
+bargain,Bargain,root,2,out_damage,,0.25,,,adjustOutDamageEffect@0x1407dd844
+bargain,Bargain,root,3,out_damage,,0.25,,,adjustOutDamageEffect@0x1407dd844
+barkskin,Barkskin,root,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x1432122e0
+barkskin,Barkskin,root,1,scaling,Focus,0.5,,,onTurnEndEffect@0x143212ca1
+barricade,Barricade,enemy,1,effect,,1,,,_handleTarget@0x1412649d0
+barricade,Barricade,enemy,2,effect,,1,,,_handleTarget@0x1412649d0
+barricade,Barricade,enemy,3,effect,,1,,,_handleTarget@0x1412649d0
+bash,Bash,fight,1,damage,Power,1.35,Physical,,new@0x14201da73
+bash,Bash,fight,1,added_damage,Power,1,Stun,,new@0x14201da92
+bash,Bash,fight,2,added_damage_mult,,1.5,,,calculateAddedDamage@0x14201e4ee
+bash,Bash,fight,3,added_damage_mult,,1.5,,,calculateAddedDamage@0x14201e4ee
+bash,Bash,fight,3,damage_mult,,1.15,,,calculateDamage@0x14201e66e
+bashmaul,Maul,fight,1,damage,Power,1.35,Physical,,new@0x14201da73
+bashmaul,Maul,fight,1,added_damage,Power,1,Stun,,new@0x14201da92
+batswarm,Bat Swarm,root,1,damage,Power,0.45,Physical,,new@0x14136caff
+bearswat,Swat,root,1,damage,Power,1.33,Physical,,new@0x141590d86
+beatdown,Beat Down,root,1,damage,Power,0.6,Physical,,new@0x140e6a1f8
+belch,Belch,enemy,1,damage,Focus,1,Physical,,new@0x14258add5
+belch,Belch,enemy,1,effect,,3,,,_handleTarget@0x14258b410
+belch,Belch,enemy,2,effect,,3,,,_handleTarget@0x14258b410
+belch,Belch,enemy,3,effect,,3,,,_handleTarget@0x14258b410
+belch,Belch,enemy,1,stat_mod,Toughness,x0.75,,,adjustAttributeEffect@0x14258c474
+belch,Belch,enemy,2,stat_mod,Toughness,x0.75,,,adjustAttributeEffect@0x14258c474
+belch,Belch,enemy,3,stat_mod,Toughness,x0.75,,,adjustAttributeEffect@0x14258c474
+bigslam,Big Slam,enemy,1,damage,Power,1,Physical,,new@0x140aa7962
+bigslam,Big Slam,enemy,1,scaling,MaxHP,0.2,,,onTurnStartEffect@0x140ab1964
+bigslamdigest,Digest,enemy,1,scaling,MaxHP,0.2,,,_handleTarget@0x14382864e
+biobomb,Biobomb,root,2,inc_damage,,0.5,,,adjustIncDamageEffect@0x1400548f5
+biobomb,Biobomb,root,3,inc_damage,,0.5,,,adjustIncDamageEffect@0x1400548f5
+blazingslam,Blazing Slam,enemy,1,damage,Power,1.3,Fire,,new@0x14172f574
+blessing,Blessing,defend,2,inc_damage,,0.2,,,adjustIncDamageEffect@0x14124ca67
+blessing,Blessing,defend,3,inc_damage,,0.2,,,adjustIncDamageEffect@0x14124ca67
+blessing,Blessing,defend,1,buff,,1,,,animate@0x14124b920
+blinded,Blinded,city,1,effect,,2,,,_handleTarget@0x1401f1a20
+blinded,Blinded,city,2,effect,,2,,,_handleTarget@0x1401f1a20
+blinded,Blinded,city,3,effect,,2,,,_handleTarget@0x1401f1a20
+blinded,Blinded,city,1,stat_mod,Technique,x0.75,,,adjustAttributeEffect@0x1401f22c4
+blinded,Blinded,city,2,stat_mod,Technique,x0.75,,,adjustAttributeEffect@0x1401f22c4
+blinded,Blinded,city,3,stat_mod,Technique,x0.75,,,adjustAttributeEffect@0x1401f22c4
+blitzstance,Blitz Stance,root,2,stat_mod,Technique,0.35xSpeed,,1,addAttributeEffect@0x140ff317e
+blitzstance,Blitz Stance,root,3,stat_mod,Technique,0.35xSpeed,,1,addAttributeEffect@0x140ff317e
+blizzard,Blizzard,root,1,damage,Focus,0.5,Ice,,new@0x14340d0c8
+bloodtrance,Blood Trance,defend,1,out_damage,,0.35,,,adjustOutDamageEffect@0x14280ebef
+bloodtrance,Blood Trance,defend,2,leech,,0.25,,,damageLeechEffect@0x14280f2b7
+bloodtrance,Blood Trance,defend,3,leech,,0.25,,,damageLeechEffect@0x14280f2b7
+bloodlet,Bloodlet,defend,1,damage,MaxHP,0.3,Physical,,new@0x14328b552
+bloodsuck,Bloodsuck,enemy,1,damage,Power,1,Physical,,new@0x14356a07d
+bloodsuck,Bloodsuck,enemy,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x14356b2dc
+bloom,Bloom,root,1,heal,Focus,0.25,Healing,,new@0x1438e5a03
+boarspirit,Boar Spirit,root,1,summon,summon,,,,proc@0x1410a504b
+boast,Boast,enemy,1,buff,,1,,,_handlePostProc@0x142d1d160
+boast,Boast,enemy,1,stat_mod,Focus,x1.15,,1,adjustAttributeEffect@0x142d1ecfa
+boast,Boast,enemy,2,stat_mod,Focus,x1.15,,1,adjustAttributeEffect@0x142d1ecfa
+boast,Boast,enemy,3,stat_mod,Focus,x1.15,,1,adjustAttributeEffect@0x142d1ecfa
+bodyblows,Body Blows,root,1,damage,Power,0.75,Physical,,new@0x1432791f8
+bodyslam,Body Slam,enemy,1,damage,Power,1.5,Physical,,new@0x140638455
+boltgun,Boltgun,root,1,damage_mult,,0.66,,,calculateDamage@0x141085825
+bombpunch,Bomb Punch,enemy,1,damage,Power,1,Physical,,new@0x141569f52
+breakbones,Break Bones,root,1,damage,Power,1.35,Physical,,new@0x14093af83
+breakbones,Break Bones,root,2,inc_damage,,0.75,,,adjustIncDamageEffect@0x14093cf47
+breakbones,Break Bones,root,3,inc_damage,,0.75,,,adjustIncDamageEffect@0x14093cf47
+breakice,Break Ice,root,1,damage,Focus,0.75,Ice,,new@0x1415dc2ef
+bulletpunch,Bullet Punch,enemy,1,damage,Power,0.1,Physical,,new@0x14321d7a4
+burn,Burn,enemy,1,damage,Focus,0.35,Fire,,new@0x143907789
+burn,Burn,enemy,1,effect,,3,,,_handleTarget@0x143907ed0
+burn,Burn,enemy,2,effect,,3,,,_handleTarget@0x143907ed0
+burn,Burn,enemy,3,effect,,3,,,_handleTarget@0x143907ed0
+burningfist,Burning Fist,root,1,damage,Power,1,Physical,,new@0x143682b73
+burningfist,Burning Fist,root,1,added_damage,hit,1,Fire,,new@0x143682b9d
+burningfist,Burning Fist,root,1,added_damage,Focus,0.8,Fire,,new@0x143682bae
+burningfist,Burning Fist,root,1,effect,,3,,,_handleTarget@0x143683430
+burningfist,Burning Fist,root,2,effect,,3,,,_handleTarget@0x143683430
+burningfist,Burning Fist,root,3,effect,,3,,,_handleTarget@0x143683430
+callnurse,Call Nurse,root,1,summon,summon,,,,proc@0x143a2f969
+canabite,Bite,fight,1,damage,Power,0.5,Physical,,new@0x141001c19
+canabite,Bite,fight,1,inc_damage,,0.65,,,adjustIncDamageEffect@0x141002ddc
+canabite,Bite,fight,1,effect,,2,,,onHitPassive@0x141002e60
+canabite,Bite,fight,2,effect,,2,,,onHitPassive@0x141002e60
+canabite,Bite,fight,3,effect,,2,,,onHitPassive@0x141002e60
+canabite,Bite,fight,1,buff,,1,,,onHitPassive@0x141002e60
+cardthrow,Card Throw,fight,1,damage,Technique,1,Physical,,new@0x141a4d6fb
+cardthrowclub,Clubs,fight,1,damage,Technique,1.5,Physical,,new@0x1418182e8
+cardthrowdiamond,Diamonds,fight,1,damage,Technique,1,Physical,,new@0x142471e7e
+cardthrowheart,Hearts,fight,1,damage,Technique,1,Physical,,new@0x142471e7e
+cardthrowspade,Spades,fight,1,damage,Technique,0.5,Physical,,new@0x141897ed8
+cardthrowsubskill,Card Throw,fight,1,damage,Technique,1,Physical,,new@0x142471e7e
+cauterize,Cauterize,root,3,stat_mod,Endurance,x1.15,,1,adjustAttributeEffect@0x143254ec9
+cauterize,Cauterize,root,2,stat_mod,Toughness,x1.15,,1,adjustAttributeEffect@0x143254f1e
+cauterize,Cauterize,root,3,stat_mod,Toughness,x1.15,,1,adjustAttributeEffect@0x143254f1e
+cencomrepair,repair.exe,enemy,1,heal,Focus,1.75,Healing,,new@0x14151fff2
+chainlaser,Chain Laser,fight,1,damage,Power,0.5,Energy,,new@0x14291fb23
+chainlightning,Ball Lightning,root,1,damage,Focus,0.75,Lightning,,new@0x142969d73
+chainlightning_enemy,Chain Lightning,enemy,1,damage,Focus,1,Lightning,,new@0x1421b2f43
+chainlightninglich,Chain Lightning,defend,1,damage,Focus,1,Lightning,,new@0x1418e70c3
+chainsaw,Chainsaw,root,3,inc_damage,,0.6,,,adjustIncDamageEffect@0x1434a706c
+chainsaw,Chainsaw,root,1,damage_mult,,250.0,,,calculateDamage@0x1434a84c4
+chainsaw,Chainsaw,root,1,damage_mult,,200.0,,,calculateDamage@0x1434a84d5
+chainsaw,Chainsaw,root,2,damage_mult,,0.1,,,calculateDamage@0x1434a8693
+chainsaw,Chainsaw,root,3,damage_mult,,0.1,,,calculateDamage@0x1434a8693
+chainsaw,Chainsaw,root,2,damage_mult,,0.05,,,calculateDamage@0x1434a86dc
+chainsaw,Chainsaw,root,3,damage_mult,,0.05,,,calculateDamage@0x1434a86dc
+chakra,Chakra,root,1,heal,Focus,1.25,Healing,,new@0x1438a8f3d
+channel,Channel,enemy,1,stat_mod,Speed,+30,,,addAttributeEffect@0x141999fa9
+channel,Channel,enemy,2,stat_mod,Speed,+30,,,addAttributeEffect@0x141999fa9
+channel,Channel,enemy,3,stat_mod,Speed,+30,,,addAttributeEffect@0x141999fa9
+chaosspores,Chaos Spores,enemy,1,inc_damage,,0.2,,,adjustIncDamageEffect@0x14275db5c
+chaosspores,Chaos Spores,enemy,1,out_damage,,0.5,,,adjustOutDamageEffect@0x14275ddbc
+chaosspores,Chaos Spores,enemy,1,stat_mod,Speed,x0.1,,1,adjustAttributeEffect@0x14275d8fd
+chaosspores,Chaos Spores,enemy,2,stat_mod,Speed,x0.1,,1,adjustAttributeEffect@0x14275d8fd
+chaosspores,Chaos Spores,enemy,3,stat_mod,Speed,x0.1,,1,adjustAttributeEffect@0x14275d8fd
+charge,Charge,root,1,damage,Power,1,Physical,,new@0x141e7b988
+chargedhook,Charged Hook,enemy,1,damage,Power,1.66,Lightning,,new@0x142907a80
+charm,Charm,defend,1,effect,,1,,,proc@0x14304b9b0
+charm,Charm,defend,2,effect,,1,,,proc@0x14304b9b0
+charm,Charm,defend,3,effect,,1,,,proc@0x14304b9b0
+chastise,Chastise,fight,1,scaling,Focus,0.6,,,onTurnEndEffect@0x141d1a730
+chill,Chill,fight,1,damage,Focus,1,Ice,,new@0x14073076b
+chill,Chill,fight,1,stat_mod,Speed,x0.75,,1,adjustAttributeEffect@0x140732a4a
+chill,Chill,fight,2,stat_mod,Speed,x0.75,,1,adjustAttributeEffect@0x140732a4a
+chill,Chill,fight,3,stat_mod,Speed,x0.75,,1,adjustAttributeEffect@0x140732a4a
+chomp,Chomp,enemy,1,damage,Power,1.5,Physical,,new@0x142692bb6
+chomp,Chomp,enemy,2,damage_mult,,1.15,,,calculateDamage@0x1426932bc
+chomp,Chomp,enemy,3,damage_mult,,1.15,,,calculateDamage@0x1426932bc
+chomp,Chomp,enemy,3,damage_mult,,1.15,,,calculateDamage@0x1426932e7
+chomp,Chomp,enemy,1,pierce,,0.5,,,onTargetingPassive@0x1426934fa
+chop_enemy,Chop,enemy,1,damage,Power,1.2,Physical,,new@0x140e4e2a6
+chop_enemy,Chop,enemy,1,damage_mult,,1.5,,,calculateDamage@0x141f30730
+chop_enemy,Chop,enemy,3,damage_mult,,1.3,,,calculateDamage@0x141f30765
+chop_enemy,Chop,enemy,2,pierce,,0.5,,,onTargetingPassive@0x141f3096a
+chop_enemy,Chop,enemy,3,pierce,,0.5,,,onTargetingPassive@0x141f3096a
+chop,Chop,fight,1,damage,Power,1,Physical,,new@0x141f300fc
+chop,Chop,fight,1,damage_mult,,1.5,,,calculateDamage@0x141f30730
+chop,Chop,fight,3,damage_mult,,1.3,,,calculateDamage@0x141f30765
+chop,Chop,fight,2,pierce,,0.5,,,onTargetingPassive@0x141f3096a
+chop,Chop,fight,3,pierce,,0.5,,,onTargetingPassive@0x141f3096a
+claim,Claim,enemy,1,damage,Focus,1,Dark,,new@0x1411ce5fc
+clawswipes,Claw Swipes,enemy,1,damage,Power,0.75,Physical,,new@0x140d140ee
+cleanse,Cleanse,root,1,heal,Focus,0.2,Healing,,new@0x14058157d
+cleanse,Cleanse,root,1,heal,MaxHP,0.025,Healing,,new@0x14058156c
+cleave,Cleave,root,1,damage,Power,1,Physical,,new@0x140067feb
+clobber,Clobber,fight,1,damage,Power,1.5,Physical,,new@0x140abc592
+clothesline,Clothesline,fight,1,damage,Power,1,Physical,,new@0x1406db845
+clothesline,Clothesline,fight,1,stat_mod,Agility,x0.85,,1,adjustAttributeEffect@0x1406def8f
+clothesline,Clothesline,fight,2,stat_mod,Agility,x0.85,,1,adjustAttributeEffect@0x1406def8f
+clothesline,Clothesline,fight,3,stat_mod,Agility,x0.85,,1,adjustAttributeEffect@0x1406def8f
+clothesline,Clothesline,fight,3,stat_mod,Power,x0.85,,1,adjustAttributeEffect@0x1406def8f
+clothesline,Clothesline,fight,2,stat_mod,Toughness,x0.85,,1,adjustAttributeEffect@0x1406def8f
+clothesline,Clothesline,fight,3,stat_mod,Toughness,x0.85,,1,adjustAttributeEffect@0x1406def8f
+coldcrush,Cold Crush,enemy,1,damage,Power,1,Physical,,new@0x1404d9d7c
+coldwallop,Snow Plow,enemy,1,damage,Power,1,Physical,,new@0x1416d46a1
+coldwallop,Snow Plow,enemy,1,effect,,1,,,_handleTarget@0x1416d5da0
+coldwallop,Snow Plow,enemy,2,effect,,1,,,_handleTarget@0x1416d5da0
+coldwallop,Snow Plow,enemy,3,effect,,1,,,_handleTarget@0x1416d5da0
+coldwallop,Snow Plow,enemy,1,scaling,MaxHP,0.2,,,onTurnStartEffect@0x1416d96d9
+consecrate,Consecrate,root,3,out_damage,,0.65,,,adjustOutDamageEffect@0x142f9bf7f
+consume,Consume,enemy,1,scaling,MaxHP,0.5,,,_handleTarget@0x140e8afff
+consumeegg,Consume Egg,enemy,1,damage,MaxHP,1,Physical,,new@0x1420d5497
+coresurge,Core Surge,enemy,1,damage,MaxHP,0.025,Lightning,,new@0x141220c46
+coresurge,Core Surge,enemy,1,stat_mod,Speed,x3,,,adjustAttributeEffect@0x141223db4
+coresurge,Core Surge,enemy,2,stat_mod,Speed,x3,,,adjustAttributeEffect@0x141223db4
+coresurge,Core Surge,enemy,3,stat_mod,Speed,x3,,,adjustAttributeEffect@0x141223db4
+coresurge,Core Surge,enemy,1,stat_mod,Toughness,x0.75,,,adjustAttributeEffect@0x141223de3
+coresurge,Core Surge,enemy,2,stat_mod,Toughness,x0.75,,,adjustAttributeEffect@0x141223de3
+coresurge,Core Surge,enemy,3,stat_mod,Toughness,x0.75,,,adjustAttributeEffect@0x141223de3
+coresurgeplayer,Core Surge,enemy,1,damage,MaxHP,0.1,Lightning,,new@0x14121e423
+coresurgeplayer,Core Surge,enemy,1,stat_mod,Toughness,x0.5,,,adjustAttributeEffect@0x14121e96f
+coresurgeplayer,Core Surge,enemy,2,stat_mod,Toughness,x0.5,,,adjustAttributeEffect@0x14121e96f
+coresurgeplayer,Core Surge,enemy,3,stat_mod,Toughness,x0.5,,,adjustAttributeEffect@0x14121e96f
+corruptionblast,Corruption Blast,enemy,1,damage,Focus,1.6,Dark,,new@0x14062f530
+cosmichorror,Cosmic Horror,enemy,1,damage,Focus,2,Stun,,new@0x14116fe22
+coupdegras,Coup de Gras,root,1,damage,Power,2.5,Physical,,new@0x14296ee03
+coupdegras,Coup de Gras,root,1,damage,MaxHP,0.1,Physical,,new@0x14296edf2
+covet,Covet,enemy,1,damage,Focus,0.5,Dark,,new@0x1428f249d
+crush,Crush,enemy,1,damage,Power,1.2,Physical,,new@0x1412cac16
+crusharmor,Crush Armor,root,1,damage,Power,1.35,Physical,,new@0x14256ae18
+crusharmor,Crush Armor,root,3,inc_damage,,0.5,,,adjustIncDamageEffect@0x14256d0a1
+crusharmor,Crush Armor,root,1,stat_mod,Toughness,x0.25,,,adjustAttributeEffect@0x14256ceb4
+crusharmor,Crush Armor,root,2,stat_mod,Toughness,x0.25,,,adjustAttributeEffect@0x14256ceb4
+crusharmor,Crush Armor,root,3,stat_mod,Toughness,x0.25,,,adjustAttributeEffect@0x14256ceb4
+crushsoul,Crush Soul,root,1,damage,Power,1.35,MP,,new@0x14009d297
+crushsoul,Crush Soul,root,1,effect,,3,,,_handleTarget@0x14009dce0
+crushsoul,Crush Soul,root,2,effect,,3,,,_handleTarget@0x14009dce0
+crushsoul,Crush Soul,root,3,effect,,3,,,_handleTarget@0x14009dce0
+cryogrenade,Cryo Grenade,root,1,effect,,2,,,_handleTarget@0x1418b2540
+cryogrenade,Cryo Grenade,root,2,effect,,2,,,_handleTarget@0x1418b2540
+cryogrenade,Cryo Grenade,root,3,effect,,2,,,_handleTarget@0x1418b2540
+cryogrenade,Cryo Grenade,root,2,stat_mod,Agility,x0.25,,1,adjustAttributeEffect@0x1418b76d8
+cryogrenade,Cryo Grenade,root,3,stat_mod,Agility,x0.25,,1,adjustAttributeEffect@0x1418b76d8
+cryogrenade,Cryo Grenade,root,2,stat_mod,Speed,x0.25,,1,adjustAttributeEffect@0x1418b76d8
+cryogrenade,Cryo Grenade,root,3,stat_mod,Speed,x0.25,,1,adjustAttributeEffect@0x1418b76d8
+cryoshot,Cryo Shot,enemy,1,damage,Power,1,Ice,,new@0x1437464cc
+cryoshot,Cryo Shot,enemy,1,effect,,1,,,_handleTarget@0x143747820
+cryoshot,Cryo Shot,enemy,2,effect,,1,,,_handleTarget@0x143747820
+cryoshot,Cryo Shot,enemy,3,effect,,1,,,_handleTarget@0x143747820
+curse,Curse,enemy,1,inc_damage,,0.1,,,adjustIncDamageEffect@0x140e8219d
+cyclonestaff,Cyclone Staff,root,1,damage,Power,0.65,Physical,,new@0x14300f968
+cyclonestaff,Cyclone Staff,root,3,damage_mult,,2.0,,,calculateDamage@0x143013e79
+darkbargain,Dark Bargain,enemy,1,scaling,MaxHP,0.1,,,onTurnEndEffect@0x141a2648a
+darkclaws,Dark Claws,enemy,1,damage,Power,0.75,Dark,,new@0x140d3cc04
+darkflame,Dark Flame,root,1,damage,Focus,1,Physical,,new@0x1402170fe
+darkflame,Dark Flame,root,3,damage_mult,,0.25,,,calculateDamage@0x140219b1f
+darkmatter,Dark Matter,enemy,1,damage,Focus,1.75,Dark,,new@0x140dab2a8
+darkprism,Dark Prism,enemy,1,damage,Focus,1.5,Physical,,new@0x142f85d92
+darkprism,Dark Prism,enemy,1,effect,,3,,,_handleTarget@0x142f864f0
+darkprism,Dark Prism,enemy,2,effect,,3,,,_handleTarget@0x142f864f0
+darkprism,Dark Prism,enemy,3,effect,,3,,,_handleTarget@0x142f864f0
+darkshroud,Dark Shroud,enemy,1,effect,,2,,,addEffect@0x1417391c0
+darkshroud,Dark Shroud,enemy,2,effect,,2,,,addEffect@0x1417391c0
+darkshroud,Dark Shroud,enemy,3,effect,,2,,,addEffect@0x1417391c0
+darkshroud,Dark Shroud,enemy,1,buff,,1,,,animate@0x141739980
+darkshroud,Dark Shroud,enemy,1,stat_mod,Agility,x0.25,,,adjustAttributeEffect@0x1417397b0
+darkshroud,Dark Shroud,enemy,2,stat_mod,Agility,x0.25,,,adjustAttributeEffect@0x1417397b0
+darkshroud,Dark Shroud,enemy,3,stat_mod,Agility,x0.25,,,adjustAttributeEffect@0x1417397b0
+darkshroud,Dark Shroud,enemy,1,scaling,Focus,0.25,,,addEffect@0x1417392f3
+dazzle,Dazzle,fight,1,damage,Technique,1,Stun,,new@0x140cf2310
+deathwormburst,Burst,enemy,1,damage,Power,2.25,Physical,,new@0x142a521dc
+deathwormconsume,Consume,enemy,1,scaling,MaxHP,0.5,,,_handleTarget@0x14191112f
+deathlywind,Deathly Wind,enemy,1,damage,Focus,1,Ice,,new@0x142fd88ce
+debug,debug.exe,enemy,1,stat_mod,Focus,+20,,,addAttributeEffect@0x1416a95de
+debug,debug.exe,enemy,2,stat_mod,Focus,+20,,,addAttributeEffect@0x1416a95de
+debug,debug.exe,enemy,3,stat_mod,Focus,+20,,,addAttributeEffect@0x1416a95de
+debug,debug.exe,enemy,1,stat_mod,Speed,+20,,,addAttributeEffect@0x1416a95de
+debug,debug.exe,enemy,2,stat_mod,Speed,+20,,,addAttributeEffect@0x1416a95de
+debug,debug.exe,enemy,3,stat_mod,Speed,+20,,,addAttributeEffect@0x1416a95de
+defend,Defend,defend,1,inc_damage,,0.8,,,adjustIncDamageEffect@0x142e82b7d
+defend,Defend,defend,1,effect,,1,,,proc@0x142e82eb0
+defend,Defend,defend,2,effect,,1,,,proc@0x142e82eb0
+defend,Defend,defend,3,effect,,1,,,proc@0x142e82eb0
+defrag,defrag.exe,enemy,1,stat_mod,Focus,+15,,,addAttributeEffect@0x143a6d68e
+defrag,defrag.exe,enemy,2,stat_mod,Focus,+15,,,addAttributeEffect@0x143a6d68e
+defrag,defrag.exe,enemy,3,stat_mod,Focus,+15,,,addAttributeEffect@0x143a6d68e
+defrag,defrag.exe,enemy,1,stat_mod,Speed,+15,,,addAttributeEffect@0x143a6d68e
+defrag,defrag.exe,enemy,2,stat_mod,Speed,+15,,,addAttributeEffect@0x143a6d68e
+defrag,defrag.exe,enemy,3,stat_mod,Speed,+15,,,addAttributeEffect@0x143a6d68e
+desecrate,Desecrate,root,3,inc_damage,,0.15,,,adjustIncDamageEffect@0x1418da4ef
+detonate,Detonate,enemy,1,damage,Power,10,Physical,,new@0x1407e3fa6
+devastate,Devastate,enemy,1,damage,Power,3,Energy,,new@0x142f35b2c
+devastate,Devastate,enemy,1,pierce,,100.0,,,onTargetingPassive@0x142f39a43
+devastate,Devastate,enemy,1,pierce,,50.0,,,onTargetingPassive@0x142f39b22
+devour,Devour,enemy,1,damage,Power,0.75,Physical,,new@0x141665331
+devour,Devour,enemy,1,scaling,MaxHP,-0.25,,,onTurnStartEffect@0x14166d14c
+direclaw,Dire Claw,enemy,1,damage,MaxHP,0.5,Physical,,new@0x140ccd83c
+direclaw,Dire Claw,enemy,1,effect,,3,,,_handleTarget@0x140cce280
+direclaw,Dire Claw,enemy,2,effect,,3,,,_handleTarget@0x140cce280
+direclaw,Dire Claw,enemy,3,effect,,3,,,_handleTarget@0x140cce280
+direclaw,Dire Claw,enemy,1,buff,,1,,,_handleTarget@0x140cce280
+direct,Direct,root,1,out_damage,,0.25,,,adjustOutDamageEffect@0x142e5e5cb
+direct,Direct,root,1,effect,,1,,,onAllySkillStartPassive@0x142e5e780
+direct,Direct,root,2,effect,,1,,,onAllySkillStartPassive@0x142e5e780
+direct,Direct,root,3,effect,,1,,,onAllySkillStartPassive@0x142e5e780
+disarm,Disarm,root,1,damage,Power,0.75,Physical,,new@0x143328fb8
+discard,Discard,enemy,1,damage,Focus,1.5,Holy,,new@0x141c7d5e5
+disengage,Disengage,defend,1,damage_mult,,0.4,,,calculateDamage@0x1407437ac
+divebomb,Dive Bomb,fight,1,damage,Power,1,Physical,,new@0x1432437fe
+divineshield,Divine Shield,root,2,inc_damage,,0.5,,,adjustIncDamageEffect@0x14044a867
+divineshield,Divine Shield,root,3,inc_damage,,0.5,,,adjustIncDamageEffect@0x14044a867
+dokunoken,Dokunoken,enemy,1,damage,Power,1.5,Physical,,new@0x14198a37a
+dokunoken,Dokunoken,enemy,1,effect,,2,,,_handleTarget@0x14198a9c0
+dokunoken,Dokunoken,enemy,2,effect,,2,,,_handleTarget@0x14198a9c0
+dokunoken,Dokunoken,enemy,3,effect,,2,,,_handleTarget@0x14198a9c0
+dominatemind,Dominate Mind,root,2,inc_damage,,0.25,,,adjustIncDamageEffect@0x140dc1cbc
+dominatemind,Dominate Mind,root,3,inc_damage,,0.25,,,adjustIncDamageEffect@0x140dc1cbc
+doomlance,Doom Lance,enemy,1,damage,Power,2,Dark,,new@0x142cac93e
+doomprophecy,Doom Prophecy,fight,2,inc_damage,,0.9,,,adjustIncDamageEffect@0x141dee787
+doomprophecy,Doom Prophecy,fight,3,inc_damage,,0.9,,,adjustIncDamageEffect@0x141dee787
+dragunder,Drag Under,enemy,1,damage,Power,1,Physical,,new@0x142944cca
+dragunder,Drag Under,enemy,1,scaling,MaxHP,-0.35,,,onTurnStartEffect@0x14294d19c
+dragonblade,Dragon Blade,fight,1,damage,Power,1,Physical,,new@0x1408fc6bb
+dragonblade,Dragon Blade,fight,1,scaling,Focus,0.5,,,_handleTarget@0x1408fcf46
+dragonrush,Dragon Rush,root,1,damage,Power,2,Physical,,new@0x142cc57ef
+dragonrush,Dragon Rush,root,1,effect,,3,,,_handlePostProc@0x142cc6190
+dragonrush,Dragon Rush,root,2,effect,,3,,,_handlePostProc@0x142cc6190
+dragonrush,Dragon Rush,root,3,effect,,3,,,_handlePostProc@0x142cc6190
+dragonrush,Dragon Rush,root,2,inc_damage,,0.5,,,adjustIncDamageEffect@0x142cca44c
+dragonrush,Dragon Rush,root,3,inc_damage,,0.5,,,adjustIncDamageEffect@0x142cca44c
+drainhusk,Drain Husk,enemy,1,damage,Focus,1,Dark,,new@0x140f3a850
+drainlife,Drain Life,root,1,damage,Focus,1.5,Dark,,new@0x14306be02
+drainlife,Drain Life,root,3,damage_mult,,2.0,,,calculateDamage@0x14306fabd
+drainpunch,Drain Punch,enemy,1,damage,Power,0.5,Physical,,new@0x141985394
+drawsoul,Draw Soul,root,3,inc_damage,,0.75,,,adjustIncDamageEffect@0x1436e7187
+drawsoul,Draw Soul,root,2,out_damage,,0.25,,,adjustOutDamageEffect@0x1436e7487
+drawsoul,Draw Soul,root,3,out_damage,,0.25,,,adjustOutDamageEffect@0x1436e7487
+dreamdust,Dream Dust,enemy,1,damage,Focus,5,Sleep,,new@0x1412b8d05
+dreamdust,Dream Dust,enemy,1,damage_mult,,0.5,,,calculateDamage@0x1412ba77f
+dropkick,Dropkick,root,1,damage,Power,2,Physical,,new@0x1424d6934
+drown,Drown,root,1,damage,Focus,2.5,Physical,,new@0x14069a6c5
+drown,Drown,root,1,damage,MaxHP,0.1,Physical,,new@0x14069a6b4
+duel,Duel,root,2,inc_damage,,0.35,,,adjustIncDamageEffect@0x140fd93b5
+duel,Duel,root,3,inc_damage,,0.35,,,adjustIncDamageEffect@0x140fd93b5
+duel,Duel,root,3,out_damage,,0.5,,,adjustOutDamageEffect@0x140fd95b1
+eagleeye,Eagle Eye,root,1,out_damage,,0.35,,,adjustOutDamageEffect@0x1431c9c5f
+eclipse,Eclipse,root,1,damage_mult,,0.25,,,calculateDamage@0x1413ccbac
+eclipse,Eclipse,root,3,damage_mult,,1.5,,,calculateDamage@0x1413ccd1d
+eclipse,Eclipse,root,2,pierce,,0.5,,,onTargetingPassive@0x1413cd092
+eclipse,Eclipse,root,3,pierce,,0.5,,,onTargetingPassive@0x1413cd092
+eclipse,Eclipse,root,1,damage,Focus,1.5,Dark,,calculateDamage@0x1413ccc02
+edgehoning,Edge Honing,city,1,effect,,3,,,_handleTarget@0x140c0f5c0
+edgehoning,Edge Honing,city,2,effect,,3,,,_handleTarget@0x140c0f5c0
+edgehoning,Edge Honing,city,3,effect,,3,,,_handleTarget@0x140c0f5c0
+edgehoning,Edge Honing,city,1,stat_mod,Power,x0.99,,,adjustAttributeEffect@0x140c0ff64
+edgehoning,Edge Honing,city,2,stat_mod,Power,x0.99,,,adjustAttributeEffect@0x140c0ff64
+edgehoning,Edge Honing,city,3,stat_mod,Power,x0.99,,,adjustAttributeEffect@0x140c0ff64
+edict,Edict,root,1,effect,,1,,,_handleTarget@0x1424770b0
+edict,Edict,root,2,effect,,1,,,_handleTarget@0x1424770b0
+edict,Edict,root,3,effect,,1,,,_handleTarget@0x1424770b0
+electrify,Electrify,enemy,1,effect,,3,,,_handleTarget@0x142e001e0
+electrify,Electrify,enemy,2,effect,,3,,,_handleTarget@0x142e001e0
+electrify,Electrify,enemy,3,effect,,3,,,_handleTarget@0x142e001e0
+elkspirit,Elk Spirit,root,1,summon,summon,,,,proc@0x142510e0b
+emberbolt,Ember Bolt,root,1,damage,Focus,0.6,Physical,,new@0x142ed2e9f
+emberbolt,Ember Bolt,root,2,damage_mult,,2.0,,,calculateDamage@0x142ed59dd
+emberbolt,Ember Bolt,root,3,damage_mult,,2.0,,,calculateDamage@0x142ed59dd
+energize,Energize,root,1,heal,Focus,0.5,MPHealing,,new@0x1400b478a
+energize,Energize,root,1,out_damage,,0.25,,,adjustOutDamageEffect@0x1400b5b5d
+energizer,Energizer,inventions,1,effect,,1,,,proc@0x141b78f50
+energizer,Energizer,inventions,2,effect,,1,,,proc@0x141b78f50
+energizer,Energizer,inventions,3,effect,,1,,,proc@0x141b78f50
+energylance,Energy Lance,root,1,damage,Focus,0.5,Energy,,new@0x1402b6369
+energywave,Energy Wave,root,1,damage,Focus,1.3,Energy,,new@0x14138cac2
+energywave,Energy Wave,root,1,effect,,2,,,_handleTarget@0x14138cfd0
+energywave,Energy Wave,root,2,effect,,2,,,_handleTarget@0x14138cfd0
+energywave,Energy Wave,root,3,effect,,2,,,_handleTarget@0x14138cfd0
+energywave,Energy Wave,root,1,buff,,1,,,_handleTarget@0x14138cfd0
+enfeeblingray,Enfeebling Ray,root,1,stat_mod,Power,x0.5,,,adjustAttributeEffect@0x1414deb66
+enfeeblingray,Enfeebling Ray,root,2,stat_mod,Power,x0.5,,,adjustAttributeEffect@0x1414deb66
+enfeeblingray,Enfeebling Ray,root,3,stat_mod,Power,x0.5,,,adjustAttributeEffect@0x1414deb66
+enfeeblingray,Enfeebling Ray,root,2,stat_mod,Toughness,x0.5,,1,adjustAttributeEffect@0x1414debc3
+enfeeblingray,Enfeebling Ray,root,3,stat_mod,Toughness,x0.5,,1,adjustAttributeEffect@0x1414debc3
+enfeeblingray,Enfeebling Ray,root,3,stat_mod,Speed,x0.65,,1,adjustAttributeEffect@0x1414dec1b
+enrage,Enrage,root,3,inc_damage,,0.25,,,adjustIncDamageEffect@0x1408eb5e3
+enrage,Enrage,root,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x1408eb5ed
+enrage,Enrage,root,2,inc_damage,,0.5,,,adjustIncDamageEffect@0x1408eb5ed
+enrage,Enrage,root,1,out_damage,,0.5,,,adjustOutDamageEffect@0x1408eb7d0
+enrage,Enrage,root,2,stat_mod,Speed,x1.25,,1,adjustAttributeEffect@0x1408eb423
+enrage,Enrage,root,3,stat_mod,Speed,x1.25,,1,adjustAttributeEffect@0x1408eb423
+enragebeast,Enrage Beast,enemy,1,effect,,3,,,_handleTarget@0x140e67b70
+enragebeast,Enrage Beast,enemy,2,effect,,3,,,_handleTarget@0x140e67b70
+enragebeast,Enrage Beast,enemy,3,effect,,3,,,_handleTarget@0x140e67b70
+enragebeast,Enrage Beast,enemy,1,stat_mod,Power,x1.5,,,adjustAttributeEffect@0x140e68d54
+enragebeast,Enrage Beast,enemy,2,stat_mod,Power,x1.5,,,adjustAttributeEffect@0x140e68d54
+enragebeast,Enrage Beast,enemy,3,stat_mod,Power,x1.5,,,adjustAttributeEffect@0x140e68d54
+enragebeast,Enrage Beast,enemy,1,stat_mod,Endurance,x2.5,,,adjustAttributeEffect@0x140e68d8b
+enragebeast,Enrage Beast,enemy,2,stat_mod,Endurance,x2.5,,,adjustAttributeEffect@0x140e68d8b
+enragebeast,Enrage Beast,enemy,3,stat_mod,Endurance,x2.5,,,adjustAttributeEffect@0x140e68d8b
+enragebeast,Enrage Beast,enemy,1,stat_mod,Speed,x3,,,adjustAttributeEffect@0x140e68dc2
+enragebeast,Enrage Beast,enemy,2,stat_mod,Speed,x3,,,adjustAttributeEffect@0x140e68dc2
+enragebeast,Enrage Beast,enemy,3,stat_mod,Speed,x3,,,adjustAttributeEffect@0x140e68dc2
+entangle,Entangle,enemy,1,damage,Power,1,Physical,,new@0x1400e9aae
+entomb,Entomb,root,1,damage,Focus,0.45,Physical,,new@0x14061dce9
+entomb,Entomb,root,1,stat_mod,Agility,x0.5,,1,adjustAttributeEffect@0x140620287
+entomb,Entomb,root,2,stat_mod,Agility,x0.5,,1,adjustAttributeEffect@0x140620287
+entomb,Entomb,root,3,stat_mod,Agility,x0.5,,1,adjustAttributeEffect@0x140620287
+entomb,Entomb,root,1,stat_mod,Speed,x0.5,,1,adjustAttributeEffect@0x140620287
+entomb,Entomb,root,2,stat_mod,Speed,x0.5,,1,adjustAttributeEffect@0x140620287
+entomb,Entomb,root,3,stat_mod,Speed,x0.5,,1,adjustAttributeEffect@0x140620287
+enzymes,Enzymes,enemy,1,damage,Power,1,Physical,,new@0x141cc8df3
+enzymes,Enzymes,enemy,1,effect,,3,,,_handleTarget@0x141cca1a0
+enzymes,Enzymes,enemy,2,effect,,3,,,_handleTarget@0x141cca1a0
+enzymes,Enzymes,enemy,3,effect,,3,,,_handleTarget@0x141cca1a0
+enzymes,Enzymes,enemy,1,stat_mod,Toughness,x0.5,,,adjustAttributeEffect@0x141ccef94
+enzymes,Enzymes,enemy,2,stat_mod,Toughness,x0.5,,,adjustAttributeEffect@0x141ccef94
+enzymes,Enzymes,enemy,3,stat_mod,Toughness,x0.5,,,adjustAttributeEffect@0x141ccef94
+execute,Execute,root,1,damage,Power,2.5,Physical,,new@0x14296ee03
+execute,Execute,root,1,damage,MaxHP,0.1,Physical,,new@0x14296edf2
+explode,Explode,drone,1,damage,Power,2.1,Physical,,new@0x141009707
+exsanguinate,Exsanguinate,root,1,damage,Power,2.5,Physical,,new@0x14296ee03
+exsanguinate,Exsanguinate,root,1,damage,MaxHP,0.1,Physical,,new@0x14296edf2
+eyelaser,Eye Laser,root,1,damage,Power,2.5,Energy,,new@0x14195f8ed
+fade,Fade,root,1,effect,,1,,,activate@0x14342fc10
+fade,Fade,root,2,effect,,1,,,activate@0x14342fc10
+fade,Fade,root,3,effect,,1,,,activate@0x14342fc10
+fairycurse,Fairy Curse,root,3,inc_damage,,0.1,,,adjustIncDamageEffect@0x142dccd6c
+fairycurse,Fairy Curse,root,1,stat_mod,Technique,x0.5,,,adjustAttributeEffect@0x142dcca34
+fairycurse,Fairy Curse,root,2,stat_mod,Technique,x0.5,,,adjustAttributeEffect@0x142dcca34
+fairycurse,Fairy Curse,root,3,stat_mod,Technique,x0.5,,,adjustAttributeEffect@0x142dcca34
+faithhealing,Faith Healing,root,1,heal,Focus,0.5,Healing,,new@0x1411bf8cd
+falchion,Falchion,fight,1,damage,Power,1,Physical,,new@0x143a704b4
+falchion,Falchion,fight,3,damage_mult,,2.0,,,calculateDamage@0x143a70eb4
+falchion,Falchion,fight,2,pierce,,0.5,,,onTargetingPassive@0x143a7105b
+falchion,Falchion,fight,3,pierce,,0.5,,,onTargetingPassive@0x143a7105b
+falconscout,Scout,defend,1,inc_damage,,0.3,,,adjustIncDamageEffect@0x14303661d
+fallingleaf,Falling Leaf,defend,1,damage,Focus,1.35,Physical,,new@0x142e52c83
+fallingleaf,Falling Leaf,defend,1,damage,Power,1.35,Physical,,new@0x142e52c7c
+fanofblades,Fan of Blades,root,1,damage,Power,1,Physical,,new@0x140278c97
+fatalspear,Fatal Spear,root,1,damage,Power,2,Physical,,new@0x1405f1193
+fatalspear,Fatal Spear,root,1,damage,MaxHP,0.1,Physical,,new@0x14296edf2
+fatalsting,Fatal Sting,enemy,1,damage,Power,6,Physical,,new@0x1408a6d0b
+feedback,Feedback,root,2,out_damage,,0.75,,,adjustOutDamageEffect@0x140f056e7
+feedback,Feedback,root,3,out_damage,,0.75,,,adjustOutDamageEffect@0x140f056e7
+fight,Fight,fight,1,damage,Power,1,Physical,,new@0x14085fd7e
+fight,Fight,fight,2,damage_mult,,1.15,,,calculateDamage@0x1408607cc
+fight,Fight,fight,3,damage_mult,,1.15,,,calculateDamage@0x1408607cc
+fight,Fight,fight,3,damage_mult,,1.15,,,calculateDamage@0x1408607f7
+finisher,Finisher,root,1,damage,Power,5,Physical,,new@0x142163ad9
+fireblast,Fire Blast,root,1,damage,Focus,0.65,Fire,,new@0x1422836df
+fireball,Fireball,root,1,damage,Focus,1.2,Fire,,new@0x14146a9df
+fireball,Fireball,root,1,effect,,2,,,_handleTarget@0x14146b080
+fireball,Fireball,root,2,effect,,2,,,_handleTarget@0x14146b080
+fireball,Fireball,root,3,effect,,2,,,_handleTarget@0x14146b080
+fireball,Fireball,root,2,pierce,,0.5,,,onTargetingPassive@0x141470e12
+fireball,Fireball,root,3,pierce,,0.5,,,onTargetingPassive@0x141470e12
+firehose,Firehose,root,1,damage,Power,1.5,Physical,,new@0x1420d8eae
+firestorm,Firestorm,defend,1,damage,Focus,1.5,Fire,,new@0x141c3b546
+firestorm_enemy,Firestorm,enemy,1,damage,Focus,1.25,Fire,,new@0x1421ba2f9
+flame,Flame,root,1,damage,Focus,1.5,Fire,,new@0x140955b22
+flamejet,Flame Jet,root,1,damage,Focus,1,Fire,,new@0x14310c2b8
+flamejet,Flame Jet,root,1,effect,,2,,,_handleTarget@0x14310c8c0
+flamejet,Flame Jet,root,2,effect,,2,,,_handleTarget@0x14310c8c0
+flamejet,Flame Jet,root,3,effect,,2,,,_handleTarget@0x14310c8c0
+flamejet,Flame Jet,root,3,inc_damage,,0.35,,,adjustIncDamageEffect@0x14310e2cc
+flamerush,Flame Rush,enemy,1,damage,Power,0.5,Physical,,new@0x1424477c1
+flamerush,Flame Rush,enemy,1,effect,,3,,,_handleTarget@0x142448100
+flamerush,Flame Rush,enemy,2,effect,,3,,,_handleTarget@0x142448100
+flamerush,Flame Rush,enemy,3,effect,,3,,,_handleTarget@0x142448100
+flameshield,Flame Shield,defend,1,scaling,Focus,0.5,,,onBeingHitEffect@0x1439ecd8f
+flamecoat,Flamecoat,root,1,effect,,3,,,_handleTarget@0x14318c9a0
+flamecoat,Flamecoat,root,2,effect,,3,,,_handleTarget@0x14318c9a0
+flamecoat,Flamecoat,root,3,effect,,3,,,_handleTarget@0x14318c9a0
+flamecoat,Flamecoat,root,3,out_damage,,0.35,,,adjustOutDamageEffect@0x14318eba1
+flamecoat,Flamecoat,root,1,scaling,Focus,0.5,,,onBeingHitEffect@0x14318ff22
+flamethrower,Flamethrower,fight,1,damage,Power,1,Fire,,new@0x1421978c9
+flamethrower,Flamethrower,fight,1,effect,,3,,,_handleTarget@0x142198000
+flamethrower,Flamethrower,fight,2,effect,,3,,,_handleTarget@0x142198000
+flamethrower,Flamethrower,fight,3,effect,,3,,,_handleTarget@0x142198000
+flashheal,Flash Heal,root,1,heal,Focus,1.5,Healing,,new@0x140ae793f
+flashheal,Flash Heal,root,2,damage_mult,,2.0,,,calculateDamage@0x140ae84da
+flashheal,Flash Heal,root,3,damage_mult,,2.0,,,calculateDamage@0x140ae84da
+flight,Flight,root,2,stat_mod,Speed,x1.5,,1,adjustAttributeEffect@0x14210bf51
+flight,Flight,root,3,stat_mod,Speed,x1.5,,1,adjustAttributeEffect@0x14210bf51
+flintlock,Flintlock,defend,1,damage,Power,1,Physical,,new@0x143159996
+flintlock,Flintlock,defend,1,damage,Technique,0.35,Physical,,calculateDamage@0x14315a54d
+flourish,Flourish,fight,1,damage,Power,1.25,Physical,,new@0x1411136b3
+flourish,Flourish,fight,1,effect,,1,,,_handlePostProc@0x141113fa0
+flourish,Flourish,fight,2,effect,,1,,,_handlePostProc@0x141113fa0
+flourish,Flourish,fight,3,effect,,1,,,_handlePostProc@0x141113fa0
+flourish,Flourish,fight,1,buff,,1,,,_handlePostProc@0x141113fa0
+flourish,Flourish,fight,2,dodge,,1.25,,,adjustDodgeChanceEffect@0x141115463
+flourish,Flourish,fight,3,dodge,,1.25,,,adjustDodgeChanceEffect@0x141115463
+flourish,Flourish,fight,3,damage_mult,,0.1,,,calculateDamage@0x141115edf
+flurry,Flurry,fight,1,damage,Power,0.3,Physical,,new@0x1405c9e45
+forcefield,Forcefield,root,1,damage,Focus,0.45,Energy,,new@0x14132b424
+forcefield,Forcefield,root,3,inc_damage,,0.75,,,adjustIncDamageEffect@0x14132c322
+forcefield,Forcefield,root,1,effect,,3,,,proc@0x14132e8d0
+forcefield,Forcefield,root,2,effect,,3,,,proc@0x14132e8d0
+forcefield,Forcefield,root,3,effect,,3,,,proc@0x14132e8d0
+foxfire,Foxfire,defend,1,damage_mult,,0.75,,,calculateDamage@0x14207bf55
+fragility,Dk Word: Fragility,root,1,effect,,3,,,_handleTarget@0x140058bf0
+fragility,Dk Word: Fragility,root,2,effect,,3,,,_handleTarget@0x140058bf0
+fragility,Dk Word: Fragility,root,3,effect,,3,,,_handleTarget@0x140058bf0
+fragility,Dk Word: Fragility,root,1,inc_damage,,0.15,,,adjustIncDamageEffect@0x14005a1dd
+freezeray,Freeze Ray,root,1,effect,,2,,,_handleTarget@0x142fc6da0
+freezeray,Freeze Ray,root,2,effect,,2,,,_handleTarget@0x142fc6da0
+freezeray,Freeze Ray,root,3,effect,,2,,,_handleTarget@0x142fc6da0
+freezingwind,Freezing Wind,map,1,stat_mod,Agility,x0.65,,1,adjustAttributeEffect@0x1414d6865
+freezingwind,Freezing Wind,map,2,stat_mod,Agility,x0.65,,1,adjustAttributeEffect@0x1414d6865
+freezingwind,Freezing Wind,map,3,stat_mod,Agility,x0.65,,1,adjustAttributeEffect@0x1414d6865
+freezingwind,Freezing Wind,map,1,stat_mod,Speed,x0.65,,1,adjustAttributeEffect@0x1414d6865
+freezingwind,Freezing Wind,map,2,stat_mod,Speed,x0.65,,1,adjustAttributeEffect@0x1414d6865
+freezingwind,Freezing Wind,map,3,stat_mod,Speed,x0.65,,1,adjustAttributeEffect@0x1414d6865
+freezingwind,Freezing Wind,map,1,scaling,MaxHP,0.05,,,onTurnEndEffect@0x1414d6f61
+frenzy,Frenzy,defend,1,out_damage,,0.35,,,adjustOutDamageEffect@0x140ab7fed
+frenzy,Frenzy,defend,1,stat_mod,Speed,x1.5,,,adjustAttributeEffect@0x140ab7c04
+frenzy,Frenzy,defend,2,stat_mod,Speed,x1.5,,,adjustAttributeEffect@0x140ab7c04
+frenzy,Frenzy,defend,3,stat_mod,Speed,x1.5,,,adjustAttributeEffect@0x140ab7c04
+frostray,Frost Ray,defend,1,damage,Focus,1.2,Ice,,new@0x1412179d6
+frostray,Frost Ray,defend,1,effect,,1,,,_handleTarget@0x141218110
+frostray,Frost Ray,defend,2,effect,,1,,,_handleTarget@0x141218110
+frostray,Frost Ray,defend,3,effect,,1,,,_handleTarget@0x141218110
+frostray,Frost Ray,defend,1,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x141219a94
+frostray,Frost Ray,defend,2,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x141219a94
+frostray,Frost Ray,defend,3,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x141219a94
+froststrike,Frozen Kick,root,1,damage,Power,1.2,Physical,,new@0x1406b3b75
+froststrike,Frozen Kick,root,1,added_damage,hit,1,Ice,,new@0x1406b3b9b
+froststrike,Frozen Kick,root,3,inc_damage,,0.35,,,adjustIncDamageEffect@0x1406bd401
+froststrike,Frozen Kick,root,1,stat_mod,Toughness,x0.65,,1,adjustAttributeEffect@0x1406bd16a
+froststrike,Frozen Kick,root,2,stat_mod,Toughness,x0.65,,1,adjustAttributeEffect@0x1406bd16a
+froststrike,Frozen Kick,root,3,stat_mod,Toughness,x0.65,,1,adjustAttributeEffect@0x1406bd16a
+frozenbomb,Frozen Bomb,enemy,1,damage,Power,1,Ice,,new@0x140b0ebbb
+frozenbomb,Frozen Bomb,enemy,1,added_damage,Power,0.5,Stun,,new@0x140b0ebda
+frozenbomb,Frozen Bomb,enemy,1,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x140b161a9
+frozenbomb,Frozen Bomb,enemy,2,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x140b161a9
+frozenbomb,Frozen Bomb,enemy,3,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x140b161a9
+frozensolid,Frozen Solid,enemy,1,effect,,1,,,_handleTarget@0x140c94ef0
+frozensolid,Frozen Solid,enemy,2,effect,,1,,,_handleTarget@0x140c94ef0
+frozensolid,Frozen Solid,enemy,3,effect,,1,,,_handleTarget@0x140c94ef0
+frozensolid,Frozen Solid,enemy,1,stat_mod,Toughness,x0.5,,1,adjustAttributeEffect@0x140c96a5a
+frozensolid,Frozen Solid,enemy,2,stat_mod,Toughness,x0.5,,1,adjustAttributeEffect@0x140c96a5a
+frozensolid,Frozen Solid,enemy,3,stat_mod,Toughness,x0.5,,1,adjustAttributeEffect@0x140c96a5a
+frozensolid,Frozen Solid,enemy,1,scaling,MaxHP,0.2,,,onTurnStartEffect@0x140c999c9
+gaiasembrace,Gaia's Embrace,root,1,heal,Focus,5,Healing,,new@0x14263717b
+gammakaze,Gamma Kaze,enemy,1,damage,Power,2,Poison,,new@0x1438cc9dc
+gammakaze,Gamma Kaze,enemy,1,stat_mod,Power,x0.66,,,adjustAttributeEffect@0x1438d07e3
+gammakaze,Gamma Kaze,enemy,2,stat_mod,Power,x0.66,,,adjustAttributeEffect@0x1438d07e3
+gammakaze,Gamma Kaze,enemy,3,stat_mod,Power,x0.66,,,adjustAttributeEffect@0x1438d07e3
+gammakaze,Gamma Kaze,enemy,1,stat_mod,Toughness,x0.66,,,adjustAttributeEffect@0x1438d07e3
+gammakaze,Gamma Kaze,enemy,2,stat_mod,Toughness,x0.66,,,adjustAttributeEffect@0x1438d07e3
+gammakaze,Gamma Kaze,enemy,3,stat_mod,Toughness,x0.66,,,adjustAttributeEffect@0x1438d07e3
+gammawave,Gamma Wave,enemy,1,damage,Focus,0.5,Physical,,new@0x141c2ffbf
+gammawave,Gamma Wave,enemy,1,stat_mod,Speed,x0.85,,,adjustAttributeEffect@0x141c32744
+gammawave,Gamma Wave,enemy,2,stat_mod,Speed,x0.85,,,adjustAttributeEffect@0x141c32744
+gammawave,Gamma Wave,enemy,3,stat_mod,Speed,x0.85,,,adjustAttributeEffect@0x141c32744
+gammawave,Gamma Wave,enemy,1,stat_mod,Toughness,x0.85,,,adjustAttributeEffect@0x141c3277b
+gammawave,Gamma Wave,enemy,2,stat_mod,Toughness,x0.85,,,adjustAttributeEffect@0x141c3277b
+gammawave,Gamma Wave,enemy,3,stat_mod,Toughness,x0.85,,,adjustAttributeEffect@0x141c3277b
+gather,Gather Shadows,enemy,1,effect,,1,,,_handleTarget@0x14383efe0
+gather,Gather Shadows,enemy,2,effect,,1,,,_handleTarget@0x14383efe0
+gather,Gather Shadows,enemy,3,effect,,1,,,_handleTarget@0x14383efe0
+gather,Gather Shadows,enemy,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x1438407fa
+gladius,Gladius,fight,1,damage,Power,1.25,Physical,,new@0x1435e7076
+gladius,Gladius,fight,1,effect,,1,,,_handlePostProc@0x1435e7540
+gladius,Gladius,fight,2,effect,,1,,,_handlePostProc@0x1435e7540
+gladius,Gladius,fight,3,effect,,1,,,_handlePostProc@0x1435e7540
+gladius,Gladius,fight,1,buff,,1,,,_handlePostProc@0x1435e7540
+gladius,Gladius,fight,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x1435e8a48
+gladius,Gladius,fight,2,pierce,,0.5,,,onTargetingPassive@0x1435e936b
+gladius,Gladius,fight,3,pierce,,0.5,,,onTargetingPassive@0x1435e936b
+gladius,Gladius,fight,1,stat_mod,Agility,x1.25,,1,adjustAttributeEffect@0x1435e87b6
+gladius,Gladius,fight,2,stat_mod,Agility,x1.25,,1,adjustAttributeEffect@0x1435e87b6
+gladius,Gladius,fight,3,stat_mod,Agility,x1.25,,1,adjustAttributeEffect@0x1435e87b6
+gluebomb,Glue Bomb,root,1,effect,,3,,,_handleTarget@0x142257c30
+gluebomb,Glue Bomb,root,2,effect,,3,,,_handleTarget@0x142257c30
+gluebomb,Glue Bomb,root,3,effect,,3,,,_handleTarget@0x142257c30
+gluebomb,Glue Bomb,root,1,stat_mod,Agility,x0.5,,,adjustAttributeEffect@0x14225afa3
+gluebomb,Glue Bomb,root,2,stat_mod,Agility,x0.5,,,adjustAttributeEffect@0x14225afa3
+gluebomb,Glue Bomb,root,3,stat_mod,Agility,x0.5,,,adjustAttributeEffect@0x14225afa3
+gluebomb,Glue Bomb,root,1,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x14225afa3
+gluebomb,Glue Bomb,root,2,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x14225afa3
+gluebomb,Glue Bomb,root,3,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x14225afa3
+goadingstrike,Goading Strike,fight,1,damage,Power,1.35,Physical,,new@0x141a4f045
+goadingstrike,Goading Strike,fight,2,damage_mult,,1.15,,,calculateDamage@0x141a500cc
+goadingstrike,Goading Strike,fight,3,damage_mult,,1.15,,,calculateDamage@0x141a500cc
+goadingstrike,Goading Strike,fight,3,damage_mult,,1.15,,,calculateDamage@0x141a500f7
+gore,Gore,fight,1,damage,Power,1.35,Physical,,new@0x141327859
+gore,Gore,fight,1,effect,,3,,,_handleTarget@0x141328110
+gore,Gore,fight,2,effect,,3,,,_handleTarget@0x141328110
+gore,Gore,fight,3,effect,,3,,,_handleTarget@0x141328110
+gore,Gore,fight,1,buff,,1,,,_handleTarget@0x141328110
+gore,Gore,fight,1,inc_damage,,0.75,,,adjustIncDamageEffect@0x14132905b
+grapeshot,Grapeshot,root,1,damage,Power,0.75,Physical,,new@0x140fbee9c
+gravescall,Grave's Call,root,1,damage,Focus,0.5,Dark,,new@0x143266929
+gravescall,Grave's Call,root,1,damage_mult,,10.0,,,calculateDamage@0x143268d96
+gravescall,Grave's Call,root,1,damage_mult,,0.25,,,calculateDamage@0x143268da8
+greatshell,Great Shell,defend,2,inc_damage,,0.65,,,adjustIncDamageEffect@0x1401acdec
+greatshell,Great Shell,defend,3,inc_damage,,0.65,,,adjustIncDamageEffect@0x1401acdec
+grenadepunch,Grenade Punch,root,2,damage_mult,,1.5,,,calculateDamage@0x142624eae
+grenadepunch,Grenade Punch,root,3,damage_mult,,1.5,,,calculateDamage@0x142624eae
+growl,Growl,enemy,1,stat_mod,Power,x1.25,,1,adjustAttributeEffect@0x143676f30
+growl,Growl,enemy,2,stat_mod,Power,x1.25,,1,adjustAttributeEffect@0x143676f30
+growl,Growl,enemy,3,stat_mod,Power,x1.25,,1,adjustAttributeEffect@0x143676f30
+growl,Growl,enemy,1,stat_mod,Speed,x1.25,,1,adjustAttributeEffect@0x143676f30
+growl,Growl,enemy,2,stat_mod,Speed,x1.25,,1,adjustAttributeEffect@0x143676f30
+growl,Growl,enemy,3,stat_mod,Speed,x1.25,,1,adjustAttributeEffect@0x143676f30
+growl,Growl,enemy,1,stat_mod,Technique,x1.25,,1,adjustAttributeEffect@0x143676f30
+growl,Growl,enemy,2,stat_mod,Technique,x1.25,,1,adjustAttributeEffect@0x143676f30
+growl,Growl,enemy,3,stat_mod,Technique,x1.25,,1,adjustAttributeEffect@0x143676f30
+guardstrike,Guard Strike,root,1,damage,Power,0.66,Physical,,new@0x140b18371
+guardstrike,Guard Strike,root,1,inc_damage,,0.75,,,adjustIncDamageEffect@0x140b1935d
+guitarsolo,Guitar Solo,root,1,damage,Technique,0.65,Sonic,,new@0x140eb6929
+hack,Hack,root,1,damage,Focus,2,Stun,,new@0x140109c62
+hack,Hack,root,1,damage_mult,,2.0,,,calculateDamage@0x14010cb90
+halt,Halt,fight,1,out_damage,,0.5,,,adjustOutDamageEffect@0x1416a2ab3
+halt,Halt,fight,1,stat_mod,Speed,x0.9,,,adjustAttributeEffect@0x1416a2829
+halt,Halt,fight,2,stat_mod,Speed,x0.9,,,adjustAttributeEffect@0x1416a2829
+halt,Halt,fight,3,stat_mod,Speed,x0.9,,,adjustAttributeEffect@0x1416a2829
+harmbeam,H4RM Beam,fight,1,damage,Focus,0.75,Physical,,new@0x1400384e2
+harmbeam,H4RM Beam,fight,1,damage,Power,0.75,Physical,,new@0x1400384db
+harmbeam,H4RM Beam,fight,1,effect,,3,,,_handleTarget@0x140039c70
+harmbeam,H4RM Beam,fight,2,effect,,3,,,_handleTarget@0x140039c70
+harmbeam,H4RM Beam,fight,3,effect,,3,,,_handleTarget@0x140039c70
+harvest,Harvest,fight,1,damage,Power,1,Physical,,new@0x1405cf795
+harvest,Harvest,fight,1,effect,,3,,,_handleTarget@0x1405d01a0
+harvest,Harvest,fight,2,effect,,3,,,_handleTarget@0x1405d01a0
+harvest,Harvest,fight,3,effect,,3,,,_handleTarget@0x1405d01a0
+haste,Haste,tbreak,1,effect,,5,,,_handleTarget@0x140844490
+haste,Haste,tbreak,2,effect,,5,,,_handleTarget@0x140844490
+haste,Haste,tbreak,3,effect,,5,,,_handleTarget@0x140844490
+haste,Haste,tbreak,1,stat_mod,Speed,+100,,,addAttributeEffect@0x140844b29
+haste,Haste,tbreak,2,stat_mod,Speed,+100,,,addAttributeEffect@0x140844b29
+haste,Haste,tbreak,3,stat_mod,Speed,+100,,,addAttributeEffect@0x140844b29
+haunt,Haunt,root,1,damage,Focus,0.5,Dark,,new@0x142619c56
+haunt,Haunt,root,1,damage,Power,0.6,Dark,,new@0x142b17cce
+haunt,Haunt,root,1,effect,,3,,,_handleTarget@0x14261a210
+haunt,Haunt,root,2,effect,,3,,,_handleTarget@0x14261a210
+haunt,Haunt,root,3,effect,,3,,,_handleTarget@0x14261a210
+haunt,Haunt,root,1,effect,,3,,,onEffectEnd@0x14261cb50
+haunt,Haunt,root,2,effect,,3,,,onEffectEnd@0x14261cb50
+haunt,Haunt,root,3,effect,,3,,,onEffectEnd@0x14261cb50
+haymaker,Haymaker,root,1,damage,Power,1.35,Physical,,new@0x141b58822
+haymaker,Haymaker,root,2,damage_mult,,1.35,,,calculateDamage@0x141b599de
+haymaker,Haymaker,root,3,damage_mult,,1.35,,,calculateDamage@0x141b599de
+headbutt,Headbutt,root,1,damage,Power,2,Physical,,new@0x1424d6934
+healbeam_drone,Heal Beam,drone,1,heal,Focus,1,Healing,,new@0x141658cb2
+healbeam_drone,Heal Beam,drone,1,effect,,3,,,proc@0x140904580
+healbeam_drone,Heal Beam,drone,2,effect,,3,,,proc@0x140904580
+healbeam_drone,Heal Beam,drone,3,effect,,3,,,proc@0x140904580
+healbeam,Heal Beam,fight,1,heal,Focus,1,Healing,,new@0x140902b70
+healbeam,Heal Beam,fight,1,effect,,3,,,proc@0x140904580
+healbeam,Heal Beam,fight,2,effect,,3,,,proc@0x140904580
+healbeam,Heal Beam,fight,3,effect,,3,,,proc@0x140904580
+healwave,Heal Wave,drone,1,heal,Focus,0.7,Healing,,new@0x141ae252a
+healingrain,Healing Rain,root,1,heal,Focus,0.75,Healing,,new@0x143690507
+healingtonic,Healing Tonic,root,1,heal,MaxHP,0.5,Healing,,new@0x14046384b
+healingtonic,Healing Tonic,root,2,inc_damage,,0.75,,,adjustIncDamageEffect@0x1404656f8
+healingtonic,Healing Tonic,root,3,inc_damage,,0.75,,,adjustIncDamageEffect@0x1404656f8
+healingtonic,Healing Tonic,root,3,stat_mod,Power,x1.15,,1,adjustAttributeEffect@0x14046550e
+healingtonic,Healing Tonic,root,3,stat_mod,Toughness,x1.15,,1,adjustAttributeEffect@0x14046550e
+healingvapors,Healing Vapors,root,1,buff,,1,,,_handleTarget@0x14281e760
+healingvapors,Healing Vapors,root,1,inc_damage,,0.2,,,adjustIncDamageEffect@0x142820b00
+healingwisp,Healing Wisp,root,1,effect,,5,,,proc@0x1404f4dd0
+healingwisp,Healing Wisp,root,2,effect,,5,,,proc@0x1404f4dd0
+healingwisp,Healing Wisp,root,3,effect,,5,,,proc@0x1404f4dd0
+healingwisp,Healing Wisp,root,1,summon,summon,,,,proc@0x1404f4ece
+healingword,Healing Word,root,1,heal,Focus,0.8,Healing,,new@0x140098ef0
+healingword,Healing Word,root,1,heal,MaxHP,0.05,Healing,,new@0x140098edf
+heartbreak,Heartbreak,enemy,1,damage,Focus,5,Physical,,new@0x142b4fe28
+heatwaveskill,Heat Wave,enemy,1,damage,Focus,1,Fire,,new@0x142a32cde
+heavycannon,Heavy Cannon,fight,1,damage,Power,1.2,Physical,,new@0x1411cce93
+heavydronelaser,Gatling Laser,enemy,1,damage,Power,0.75,Physical,,new@0x140fbee9c
+heavyrocket,Heavy Rocket,enemy,1,damage,Power,1,Physical,,new@0x141004653
+hellride,Hell Ride,root,1,damage,Power,1.5,Physical,,new@0x142acb017
+hellride,Hell Ride,root,1,added_damage,hit,1,Fire,,new@0x142acb052
+hellride,Hell Ride,root,2,damage_mult,,0.5,,,calculateDamage@0x142acfc8a
+hellride,Hell Ride,root,3,damage_mult,,0.5,,,calculateDamage@0x142acfc8a
+hellclaws,Hellclaws,root,1,damage,Power,0.35,Physical,,new@0x140526128
+hex,Hex,fight,3,inc_damage,,0.25,,,adjustIncDamageEffect@0x141b223aa
+hex,Hex,fight,1,scaling,Focus,3,,,onEffectEnd@0x141b2283e
+hide,Hide,root,1,effect,,1,,,_handleTarget@0x14379b140
+hide,Hide,root,2,effect,,1,,,_handleTarget@0x14379b140
+hide,Hide,root,3,effect,,1,,,_handleTarget@0x14379b140
+hide,Hide,root,2,inc_damage,,0.25,,,adjustIncDamageEffect@0x14379bdf0
+hide,Hide,root,3,inc_damage,,0.25,,,adjustIncDamageEffect@0x14379bdf0
+hide,Hide,root,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x14379bdfa
+holoprojector,Holo Projector,enemy,1,effect,,5,,,proc@0x1411545f0
+holoprojector,Holo Projector,enemy,2,effect,,5,,,proc@0x1411545f0
+holoprojector,Holo Projector,enemy,3,effect,,5,,,proc@0x1411545f0
+hologram,Hologram,enemy,1,effect,,5,,,proc@0x143180070
+hologram,Hologram,enemy,2,effect,,5,,,proc@0x143180070
+hologram,Hologram,enemy,3,effect,,5,,,proc@0x143180070
+holyblast,Holy Blast,root,1,damage,Focus,2,Holy,,new@0x1415e2d9a
+holylance,Holy Lance,fight,1,damage,Power,1.25,Holy,,new@0x141626c3a
+holywrath,Holy Wrath,root,1,damage,Power,1,Physical,,new@0x140917bd1
+holywrath,Holy Wrath,root,2,pierce,,0.35,,,onTargetingPassive@0x14091b772
+holywrath,Holy Wrath,root,3,pierce,,0.35,,,onTargetingPassive@0x14091b772
+hook,Hook,root,1,damage,Power,0.5,Physical,,new@0x1416e79f3
+hotandsteamy,Hot and Steamy,enemy,1,damage,Power,1.5,Fire,,new@0x1415fbab8
+hotandsteamy,Hot and Steamy,enemy,1,stat_mod,Discipline,x0.5,,1,adjustAttributeEffect@0x1415fcb95
+hotandsteamy,Hot and Steamy,enemy,2,stat_mod,Discipline,x0.5,,1,adjustAttributeEffect@0x1415fcb95
+hotandsteamy,Hot and Steamy,enemy,3,stat_mod,Discipline,x0.5,,1,adjustAttributeEffect@0x1415fcb95
+hotandsteamy,Hot and Steamy,enemy,1,stat_mod,Toughness,x0.5,,1,adjustAttributeEffect@0x1415fcb95
+hotandsteamy,Hot and Steamy,enemy,2,stat_mod,Toughness,x0.5,,1,adjustAttributeEffect@0x1415fcb95
+hotandsteamy,Hot and Steamy,enemy,3,stat_mod,Toughness,x0.5,,1,adjustAttributeEffect@0x1415fcb95
+howl,Howl,enemy,2,inc_damage,,0.5,,,adjustIncDamageEffect@0x1425ff766
+howl,Howl,enemy,3,inc_damage,,0.5,,,adjustIncDamageEffect@0x1425ff766
+howl,Howl,enemy,1,stat_mod,Power,x1.25,,1,adjustAttributeEffect@0x1425ff4b0
+howl,Howl,enemy,2,stat_mod,Power,x1.25,,1,adjustAttributeEffect@0x1425ff4b0
+howl,Howl,enemy,3,stat_mod,Power,x1.25,,1,adjustAttributeEffect@0x1425ff4b0
+howl,Howl,enemy,1,stat_mod,Speed,x1.25,,1,adjustAttributeEffect@0x1425ff4b0
+howl,Howl,enemy,2,stat_mod,Speed,x1.25,,1,adjustAttributeEffect@0x1425ff4b0
+howl,Howl,enemy,3,stat_mod,Speed,x1.25,,1,adjustAttributeEffect@0x1425ff4b0
+howl,Howl,enemy,1,stat_mod,Technique,x1.25,,1,adjustAttributeEffect@0x1425ff4b0
+howl,Howl,enemy,2,stat_mod,Technique,x1.25,,1,adjustAttributeEffect@0x1425ff4b0
+howl,Howl,enemy,3,stat_mod,Technique,x1.25,,1,adjustAttributeEffect@0x1425ff4b0
+hypeup,Hype Up,root,2,out_damage,,0.5,,,adjustOutDamageEffect@0x14303ae3c
+hypeup,Hype Up,root,3,out_damage,,0.5,,,adjustOutDamageEffect@0x14303ae3c
+hypeup,Hype Up,root,1,stat_mod,Speed,x1.5,,,adjustAttributeEffect@0x14303ac64
+hypeup,Hype Up,root,2,stat_mod,Speed,x1.5,,,adjustAttributeEffect@0x14303ac64
+hypeup,Hype Up,root,3,stat_mod,Speed,x1.5,,,adjustAttributeEffect@0x14303ac64
+hyperbeam,Hyper Beam,root,1,damage,Power,2,Energy,,new@0x142ca989e
+hypnosis,Hypnosis,city,1,effect,,2,,,activate@0x14101e320
+hypnosis,Hypnosis,city,2,effect,,2,,,activate@0x14101e320
+hypnosis,Hypnosis,city,3,effect,,2,,,activate@0x14101e320
+hypnosis,Hypnosis,city,1,stat_mod,Speed,x0.85,,,adjustAttributeEffect@0x14101ea44
+hypnosis,Hypnosis,city,2,stat_mod,Speed,x0.85,,,adjustAttributeEffect@0x14101ea44
+hypnosis,Hypnosis,city,3,stat_mod,Speed,x0.85,,,adjustAttributeEffect@0x14101ea44
+hypnotize,Hypnotize,defend,3,stat_mod,Speed,x0.25,,1,adjustAttributeEffect@0x1422362b3
+icu,ICU,root,1,effect,,2,,,proc@0x141e90ca0
+icu,ICU,root,2,effect,,2,,,proc@0x141e90ca0
+icu,ICU,root,3,effect,,2,,,proc@0x141e90ca0
+icu,ICU,root,1,scaling,MaxHP,0.35,,,onEffectEnd@0x141e8c201
+ice,Ice,root,1,damage,Focus,1.5,Ice,,new@0x14061a5a8
+ice,Ice,root,3,damage_mult,,1.5,,,calculateDamage@0x14061d0b4
+icespike,Ice Spike,root,1,damage,Focus,0.4,Physical,,new@0x14153d23c
+icevolley,Ice Volley,enemy,1,damage,Toughness,0.2,Ice,,new@0x1416af376
+icicle,Icicle,fight,1,damage,Focus,1,Ice,,new@0x1424fe200
+icyclaws,Icy Claws,fight,1,damage,Power,0.65,Physical,,new@0x140a1db80
+icyclaws,Icy Claws,fight,1,added_damage,Power,0.65,Ice,,new@0x140a1dbae
+icyclaws,Icy Claws,fight,1,stat_mod,Discipline,x0.65,,,adjustAttributeEffect@0x140a1ed19
+icyclaws,Icy Claws,fight,2,stat_mod,Discipline,x0.65,,,adjustAttributeEffect@0x140a1ed19
+icyclaws,Icy Claws,fight,3,stat_mod,Discipline,x0.65,,,adjustAttributeEffect@0x140a1ed19
+icygrasp,Icy Grasp,enemy,1,damage,Power,1,Physical,,new@0x141b41d4f
+illusion,Illusion,root,3,out_damage,,0.5,,,adjustOutDamageEffect@0x14192534f
+impgrenade,Imp Grenade,enemy,1,damage,Power,1,Physical,,new@0x1424e812a
+impale,Impale,root,1,damage,Power,3,Physical,,new@0x141321d63
+impale,Impale,root,2,damage_mult,,0.1,,,calculateDamage@0x141322a1c
+impale,Impale,root,3,damage_mult,,0.1,,,calculateDamage@0x141322a1c
+implosion,Implosion,root,1,out_damage,,0.5,,,adjustOutDamageEffect@0x1412f77db
+incision,Incision,root,1,damage,Power,0.85,Physical,,new@0x1400dba83
+incision,Incision,root,2,inc_damage,,0.25,,,adjustIncDamageEffect@0x1400dd36c
+incision,Incision,root,3,inc_damage,,0.25,,,adjustIncDamageEffect@0x1400dd36c
+incision,Incision,root,1,stat_mod,Endurance,x0.8,,1,adjustAttributeEffect@0x1400dd18a
+incision,Incision,root,2,stat_mod,Endurance,x0.8,,1,adjustAttributeEffect@0x1400dd18a
+incision,Incision,root,3,stat_mod,Endurance,x0.8,,1,adjustAttributeEffect@0x1400dd18a
+infernalbreath,Infernal Breath,enemy,1,damage,Focus,2,Fire,,new@0x1425bc890
+injunction,Injunction,root,1,scaling,Focus,0.35,,,_handleTarget@0x143175052
+innerfire,Inner Fire,enemy,1,stat_mod,Focus,+12,,,addAttributeEffect@0x1406257c3
+innerfire,Inner Fire,enemy,2,stat_mod,Focus,+12,,,addAttributeEffect@0x1406257c3
+innerfire,Inner Fire,enemy,3,stat_mod,Focus,+12,,,addAttributeEffect@0x1406257c3
+innerfire,Inner Fire,enemy,1,stat_mod,Power,+12,,,addAttributeEffect@0x1406257c3
+innerfire,Inner Fire,enemy,2,stat_mod,Power,+12,,,addAttributeEffect@0x1406257c3
+innerfire,Inner Fire,enemy,3,stat_mod,Power,+12,,,addAttributeEffect@0x1406257c3
+innerfire,Inner Fire,enemy,1,stat_mod,Speed,+12,,,addAttributeEffect@0x1406257c3
+innerfire,Inner Fire,enemy,2,stat_mod,Speed,+12,,,addAttributeEffect@0x1406257c3
+innerfire,Inner Fire,enemy,3,stat_mod,Speed,+12,,,addAttributeEffect@0x1406257c3
+inspire,Inspire,root,1,buff,,1,,,_handleTarget@0x1418500f0
+intangible,Intangible,enemy,1,effect,,1,,,_handleTarget@0x1420b9fb0
+intangible,Intangible,enemy,2,effect,,1,,,_handleTarget@0x1420b9fb0
+intangible,Intangible,enemy,3,effect,,1,,,_handleTarget@0x1420b9fb0
+intangible,Intangible,enemy,1,inc_damage,,0.05,,,adjustIncDamageEffect@0x1420ba9fd
+intimidate,Intimidate,root,1,damage,Power,1.5,Stun,,new@0x14175f304
+intimidate,Intimidate,root,2,damage_mult,,1.5,,,calculateDamage@0x1417622c1
+intimidate,Intimidate,root,3,damage_mult,,1.5,,,calculateDamage@0x1417622c1
+invigorate,Invigorate,root,1,heal,Focus,1.5,MPHealing,,new@0x1430a30b8
+invigorate,Invigorate,root,1,damage_mult,,1.5,,,calculateDamage@0x1430a4d07
+invigorate_drone,Invigorate,drone,1,damage_mult,,1.5,,,calculateDamage@0x1430a4d07
+invigoratehusk,Invigorate Husk,enemy,1,effect,,3,,,_handleTarget@0x140fc9010
+invigoratehusk,Invigorate Husk,enemy,2,effect,,3,,,_handleTarget@0x140fc9010
+invigoratehusk,Invigorate Husk,enemy,3,effect,,3,,,_handleTarget@0x140fc9010
+invigoratehusk,Invigorate Husk,enemy,1,buff,,1,,,_handleTarget@0x140fc9010
+ionblast,Ion Blast,fight,1,damage,Power,0.75,Energy,,new@0x141fb43e3
+ionblast,Ion Blast,fight,1,scaling,Power,2,,,_handleTarget@0x141fb4ccb
+irradiate,Ionize,defend,1,scaling,MaxHP,0.1,,,proc@0x1413fcbce
+isolate,isolate.exe,enemy,1,effect,,3,,,_handleTarget@0x141929ca0
+isolate,isolate.exe,enemy,2,effect,,3,,,_handleTarget@0x141929ca0
+isolate,isolate.exe,enemy,3,effect,,3,,,_handleTarget@0x141929ca0
+jab,Jab,fight,1,damage,Power,0.75,Physical,,new@0x1406fd6b8
+jab,Jab,fight,1,out_damage,,0.35,,,adjustOutDamageEffect@0x1406fe41f
+jam,Jam,defend,1,effect,,3,,,_handleTarget@0x1433ef030
+jam,Jam,defend,2,effect,,3,,,_handleTarget@0x1433ef030
+jam,Jam,defend,3,effect,,3,,,_handleTarget@0x1433ef030
+javelin,Javelin,root,1,damage,Power,1.35,Physical,,new@0x1412c0677
+joust,Joust,root,1,damage,Power,2,Physical,,new@0x14355d473
+joust,Joust,root,3,damage_mult,,0.1,,,calculateDamage@0x143560f37
+judgment,Judgment,root,1,damage,Focus,2,Dark,,new@0x1409b64e3
+judgment,Judgment,root,3,damage_mult,,0.25,,,calculateDamage@0x1409b962f
+judgment,Judgment,root,3,damage_mult,,0.25,,,calculateDamage@0x1409b972b
+juggle,Juggle,defend,1,damage_mult,,0.35,,,calculateDamage@0x1430670d6
+kanabo,Kanabote,enemy,1,damage,Power,1.33,Physical,,new@0x143654366
+katana,Katana,fight,1,damage,Power,1,Physical,,new@0x140c2beaf
+katana,Katana,fight,1,effect,,3,,,_handleTarget@0x140c2c5d0
+katana,Katana,fight,2,effect,,3,,,_handleTarget@0x140c2c5d0
+katana,Katana,fight,3,effect,,3,,,_handleTarget@0x140c2c5d0
+kill,Kill,root,1,damage,Power,2.5,Physical,,new@0x14296ee03
+kill,Kill,root,1,damage,MaxHP,0.1,Physical,,new@0x14296edf2
+killbeam,K1-LL Beam,root,1,damage,Power,2.5,Energy,,new@0x143067b8f
+kitsune,Kitsune,root,3,dodge,,0.04,,,adjustDodgeChanceEffect@0x1413e2e1e
+kitsune,Kitsune,root,3,dodge,,0.85,,,adjustDodgeChanceEffect@0x1413e2e26
+kitsune,Kitsune,root,3,dodge,,0.5,,,adjustDodgeChanceEffect@0x1413e2e4a
+krakenflail,Flail,enemy,1,damage,Power,0.75,Physical,,new@0x1411d8ad4
+krakenroar,Roar,enemy,1,damage,Power,1.5,Stun,,new@0x141d52452
+krakenroar,Roar,enemy,1,stat_mod,Power,x1.05,,1,adjustAttributeEffect@0x141d533a5
+krakenroar,Roar,enemy,2,stat_mod,Power,x1.05,,1,adjustAttributeEffect@0x141d533a5
+krakenroar,Roar,enemy,3,stat_mod,Power,x1.05,,1,adjustAttributeEffect@0x141d533a5
+krakenroar,Roar,enemy,1,stat_mod,Speed,x1.05,,1,adjustAttributeEffect@0x141d533a5
+krakenroar,Roar,enemy,2,stat_mod,Speed,x1.05,,1,adjustAttributeEffect@0x141d533a5
+krakenroar,Roar,enemy,3,stat_mod,Speed,x1.05,,1,adjustAttributeEffect@0x141d533a5
+kunai,Kunai,root,1,damage,Power,0.8,Physical,,new@0x141416dc8
+laserpistol,Laser Pistol,fight,1,damage,Focus,1,Energy,,new@0x142a4e9d1
+laserpistol,Laser Pistol,fight,1,effect,,3,,,_handleTarget@0x142a4f500
+laserpistol,Laser Pistol,fight,2,effect,,3,,,_handleTarget@0x142a4f500
+laserpistol,Laser Pistol,fight,3,effect,,3,,,_handleTarget@0x142a4f500
+laserpistol,Laser Pistol,fight,3,stat_mod,Technique,x0.8,,1,adjustAttributeEffect@0x142a50013
+laserpistol,Laser Pistol,fight,1,scaling,Focus,0.3,,,_handleAddedDamage@0x142a4ef44
+lastresort,Last Resort,enemy,1,damage,Power,5,Physical,,new@0x1400a011c
+leadstorm,Leadstorm,root,2,out_damage,,0.25,,,adjustOutDamageEffect@0x1420ce7ea
+leadstorm,Leadstorm,root,3,out_damage,,0.25,,,adjustOutDamageEffect@0x1420ce7ea
+leadstorm,Leadstorm,root,1,stat_mod,Technique,x0.5,,1,adjustAttributeEffect@0x1420ce56f
+leadstorm,Leadstorm,root,2,stat_mod,Technique,x0.5,,1,adjustAttributeEffect@0x1420ce56f
+leadstorm,Leadstorm,root,3,stat_mod,Technique,x0.5,,1,adjustAttributeEffect@0x1420ce56f
+lightbeam,Light Beam,fight,1,damage,Focus,1,Energy,,new@0x1437d79d7
+lightbeam,Light Beam,fight,1,effect,,3,,,_handleTarget@0x1437d7fb0
+lightbeam,Light Beam,fight,2,effect,,3,,,_handleTarget@0x1437d7fb0
+lightbeam,Light Beam,fight,3,effect,,3,,,_handleTarget@0x1437d7fb0
+lightbeam,Light Beam,fight,3,damage_mult,,1.25,,,calculateDamage@0x1437d8e4e
+lightbeam,Light Beam,fight,3,stat_mod,Technique,x0.85,,1,adjustAttributeEffect@0x1437d8ac3
+lightning,Lightning,fight,1,damage,Focus,1.2,Lightning,,new@0x1419ccee6
+lightning,Lightning,fight,2,damage_mult,,0.8,,,calculateDamage@0x1419ce312
+lightning,Lightning,fight,3,damage_mult,,0.8,,,calculateDamage@0x1419ce312
+lightning,Lightning,fight,1,damage_mult,,1.2,,,calculateDamage@0x1419ce36a
+lightningstrike,Lightning Strike,enemy,1,damage,Focus,1.2,Lightning,,new@0x14107b1dd
+loan,Loan,root,1,effect,,3,,,_handleTarget@0x1435a2240
+loan,Loan,root,2,effect,,3,,,_handleTarget@0x1435a2240
+loan,Loan,root,3,effect,,3,,,_handleTarget@0x1435a2240
+loan,Loan,root,3,out_damage,,0.2,,,adjustOutDamageEffect@0x1435a46bb
+locustswarm,Locust Swarm,fight,1,damage,Focus,0.35,Physical,,new@0x14206843b
+loverstrance,Lover's Trance,enemy,3,out_damage,,0.65,,,adjustOutDamageEffect@0x1438dd9bd
+loverstrance,Lover's Trance,enemy,1,effect,,3,,,proc@0x1438e14c0
+loverstrance,Lover's Trance,enemy,2,effect,,3,,,proc@0x1438e14c0
+loverstrance,Lover's Trance,enemy,3,effect,,3,,,proc@0x1438e14c0
+lunge,Lunge,fight,1,damage,Power,1,Physical,,new@0x140ec1966
+m16,M16,fight,2,pierce,,1.5,,,onTargetingPassive@0x142d0047b
+m16,M16,fight,3,pierce,,1.5,,,onTargetingPassive@0x142d0047b
+magmabomb,Magma Bomb,enemy,1,damage,Focus,1,Fire,,new@0x1437bc0ec
+malpractice,Malpractice,root,2,pierce,,0.5,,,onTargetingPassive@0x14144ef82
+malpractice,Malpractice,root,3,pierce,,0.5,,,onTargetingPassive@0x14144ef82
+mark,Mark,fight,3,inc_damage,,0.3,,,adjustIncDamageEffect@0x141f7d7c0
+mark,Mark,fight,1,inc_damage,,0.15,,,adjustIncDamageEffect@0x141f7d7ca
+mark,Mark,fight,2,inc_damage,,0.15,,,adjustIncDamageEffect@0x141f7d7ca
+maul,Maul,fight,1,damage,Power,1.35,Physical,,new@0x14269b423
+meditate,Meditate,defend,1,heal,MaxHP,0.15,Healing,,new@0x14288a2ec
+meditate,Meditate,defend,1,out_damage,,0.25,,,adjustOutDamageEffect@0x14288bfd9
+megalaser,Mega Laser,enemy,1,damage,Power,1.5,Energy,,new@0x140ca2a4e
+melody,Melody,root,3,inc_damage,,0.5,,,adjustIncDamageEffect@0x1406798b9
+meltarmor,Melt Armor,root,1,damage,Focus,0.45,Fire,,new@0x1429260e5
+meltarmor,Melt Armor,root,1,damage_mult,,3.0,,,calculateDamage@0x142929287
+metabolism,Metabolism,tbreak,1,scaling,MaxHP,0.15,,,onTurnEndEffect@0x142e7b957
+meteorstrike,Meteor Strike,enemy,1,damage,Focus,1.5,Physical,,new@0x140a0e621
+meteorstrike,Meteor Strike,enemy,1,damage,Power,0.6,Physical,,new@0x142b17cce
+meteorstrike,Meteor Strike,enemy,1,added_damage,Focus,1.25,Fire,,new@0x140a0e7f4
+mindshade,Mind Shade,enemy,1,damage,Focus,2.5,Dark,,new@0x14120f4a3
+minilaser,Mini Laser,fight,3,pierce,,10.0,,,onTargetingPassive@0x142ae7a56
+mirage,Mirage,root,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x143354651
+mirage,Mirage,root,1,effect,,3,,,proc@0x1433559b0
+mirage,Mirage,root,2,effect,,3,,,proc@0x1433559b0
+mirage,Mirage,root,3,effect,,3,,,proc@0x1433559b0
+mirrorimage,Mirror Image,root,1,out_damage,,0.65,,,adjustOutDamageEffect@0x14223d60a
+mirrorimage,Mirror Image,root,2,out_damage,,0.65,,,adjustOutDamageEffect@0x14223d60a
+missilebarrage,Missile Barrage,enemy,1,damage,Power,0.6,Physical,,new@0x140d96af9
+missilepod,Missile Pod,fight,1,damage,Power,0.35,Physical,,new@0x141785504
+molotov,Molotov,root,1,effect,,3,,,_handleTarget@0x140a067b0
+molotov,Molotov,root,2,effect,,3,,,_handleTarget@0x140a067b0
+molotov,Molotov,root,3,effect,,3,,,_handleTarget@0x140a067b0
+monkeyscratch,Scratch,fight,1,damage,Power,0.5,Physical,,new@0x1435f3dee
+moonbeam,Moonbeam,root,1,damage,Focus,0.45,Energy,,new@0x142ab1a94
+moonbeam,Moonbeam,root,2,damage_mult,,1.25,,,calculateDamage@0x142ab4fee
+moonbeam,Moonbeam,root,3,damage_mult,,1.25,,,calculateDamage@0x142ab4fee
+mosh,Mosh,root,1,damage,Power,0.5,Physical,,new@0x1438bd114
+mourn,Mourn,defend,1,heal,MaxHP,0.15,Healing,,new@0x142d5b023
+mugennoken,Mugennoken,enemy,1,damage,Power,0.66,Physical,,new@0x141b6b92c
+munch,Munch,enemy,1,scaling,MaxHP,0.33,,,_handleTarget@0x141eee4b3
+musket,Musket,root,1,damage,Power,2,Physical,,new@0x1415ce049
+needlebarrage,Needle Barrage,root,1,damage,Toughness,1,Physical,,new@0x1414d87d4
+needlevolley,Needle Volley,root,1,damage,Toughness,0.45,Physical,,new@0x140333bef
+nightmare,Nightmare,enemy,1,damage,Focus,3,Dark,,new@0x14256f687
+nightmare,Nightmare,enemy,1,damage,MaxHP,0.1,Dark,,new@0x14256f676
+nightmare,Nightmare,enemy,1,stat_mod,Discipline,x0.75,,,adjustAttributeEffect@0x1425737c4
+nightmare,Nightmare,enemy,2,stat_mod,Discipline,x0.75,,,adjustAttributeEffect@0x1425737c4
+nightmare,Nightmare,enemy,3,stat_mod,Discipline,x0.75,,,adjustAttributeEffect@0x1425737c4
+nourish,Nourish,enemy,1,heal,Focus,1,Healing,,new@0x140bd953a
+nourish,Nourish,enemy,1,stat_mod,Power,+25,,,addAttributeEffect@0x140bdab2e
+nourish,Nourish,enemy,2,stat_mod,Power,+25,,,addAttributeEffect@0x140bdab2e
+nourish,Nourish,enemy,3,stat_mod,Power,+25,,,addAttributeEffect@0x140bdab2e
+nourish,Nourish,enemy,1,stat_mod,Speed,+25,,,addAttributeEffect@0x140bdab2e
+nourish,Nourish,enemy,2,stat_mod,Speed,+25,,,addAttributeEffect@0x140bdab2e
+nourish,Nourish,enemy,3,stat_mod,Speed,+25,,,addAttributeEffect@0x140bdab2e
+oathofjustice,Oath of Justice,root,2,out_damage,,0.35,,,adjustOutDamagePassive@0x1416bd29d
+oathofjustice,Oath of Justice,root,3,out_damage,,0.35,,,adjustOutDamagePassive@0x1416bd29d
+oathofrestoration,Oath of Restoration,root,2,out_damage,,0.5,,,adjustOutDamagePassive@0x1405472de
+oathofrestoration,Oath of Restoration,root,3,out_damage,,0.5,,,adjustOutDamagePassive@0x1405472de
+observe,Observe,root,1,buff,,1,,,proc@0x14305ae50
+observe_enemy,Observe,enemy,1,buff,,1,,,proc@0x14305ae50
+ooze,Ooze,enemy,1,damage,Power,0.7,Poison,,new@0x14306af5e
+ooze,Ooze,enemy,1,damage,MaxHP,0.1,Poison,,new@0x1405722ef
+overclock,Overclock,defend,2,out_damage,,0.25,,,adjustOutDamageEffect@0x141fe4215
+overclock,Overclock,defend,3,out_damage,,0.25,,,adjustOutDamageEffect@0x141fe4215
+overpower,Overpower,root,1,damage,Power,2,Physical,,new@0x142176694
+owlspirit,Owl Spirit,root,1,summon,summon,,,,proc@0x140d6037b
+painlash,Pain Lash,enemy,1,damage,Power,0.5,Physical,,new@0x14333faf1
+peace,Peace,defend,2,pierce,,1.5,,,onTargetingPassive@0x14155606b
+peace,Peace,defend,3,pierce,,1.5,,,onTargetingPassive@0x14155606b
+penance,Penance,defend,1,heal,Focus,0.1,Healing,,new@0x14395c325
+pestilence,Pestilence,root,1,damage,Focus,0.35,Physical,,new@0x14124fa61
+phantomcut,Phantom Cut,root,1,damage,Power,0.45,Physical,,new@0x140cb5175
+piercinglaser,Piercing Laser,enemy,1,damage,Power,1,Energy,,new@0x14085fd7e
+piercingpunch,Piercing Punch,enemy,1,damage,Power,0.6,Physical,,new@0x140c3b22d
+pincushion,Pincushion,root,1,damage,Power,0.45,Physical,,new@0x141b4ecba
+pirouette,Pirouette,root,1,damage,Power,0.75,Physical,,new@0x1423f0cad
+pistol,Service Pistol,fight,3,damage_mult,,1.5,,,calculateDamage@0x1407f8bae
+pixiedust,Pixie Dust,fight,1,heal,Focus,0.5,Healing,,new@0x142b5912e
+plagueburst,Plague Burst,enemy,1,damage,Power,1,Physical,,new@0x140fd0d04
+plaguepunch,Plague Punch,enemy,1,damage,Power,0.5,Physical,,new@0x143167d90
+plaguepunch,Plague Punch,enemy,1,scaling,Focus,0.5,,,_handleTarget@0x1431685a2
+plunder,Plunder,root,1,damage,Power,3,Physical,,new@0x1427ab92e
+plunder,Plunder,root,3,leech,,0.5,,,damageLeechPassive@0x1427ae154
+poisonclaws,Poison Claws,enemy,1,damage,Power,0.75,Poison,,new@0x1420ca9d5
+poisonclaws,Poison Claws,enemy,1,stat_mod,Toughness,x0.9,,,adjustAttributeEffect@0x1420cc194
+poisonclaws,Poison Claws,enemy,2,stat_mod,Toughness,x0.9,,,adjustAttributeEffect@0x1420cc194
+poisonclaws,Poison Claws,enemy,3,stat_mod,Toughness,x0.9,,,adjustAttributeEffect@0x1420cc194
+poisonclaws,Poison Claws,enemy,1,scaling,MaxHP,0.1,,,onTurnEndEffect@0x1420ccb0c
+poisonsting,Poison Sting,enemy,1,damage,Power,0.6,Poison,,new@0x140b92b41
+poisonsting,Poison Sting,enemy,1,damage,MaxHP,0.1,Poison,,new@0x140b92b30
+poisonsting,Poison Sting,enemy,1,stat_mod,Endurance,x0.9,,,adjustAttributeEffect@0x140b94924
+poisonsting,Poison Sting,enemy,2,stat_mod,Endurance,x0.9,,,adjustAttributeEffect@0x140b94924
+poisonsting,Poison Sting,enemy,3,stat_mod,Endurance,x0.9,,,adjustAttributeEffect@0x140b94924
+potl,Potion-L,defend,1,scaling,MaxHP,0.75,,,_handleTarget@0x14317d6ca
+potm,Potion-M,defend,1,scaling,MaxHP,0.5,,,_handleTarget@0x140152b7a
+pots,Potion-S,defend,1,scaling,MaxHP,0.25,,,_handleTarget@0x14327f25a
+pounce,Pounce,root,1,damage,Power,0.45,Physical,,new@0x1419051eb
+pounce,Pounce,root,3,out_damage,,0.25,,,adjustOutDamageEffect@0x141907e5d
+powerchord,Power Chord,root,1,damage,Technique,1.2,Sonic,,new@0x1426abf75
+powerfist,Powerfist,fight,1,damage,Power,1,Physical,,new@0x140ec1966
+powerfist,Powerfist,fight,2,damage_mult,,1.25,,,calculateDamage@0x140ec4d71
+powerfist,Powerfist,fight,3,damage_mult,,1.25,,,calculateDamage@0x140ec4d71
+prank,Prank,root,2,stat_mod,Technique,x1.2,,1,adjustAttributeEffect@0x140bcd433
+prank,Prank,root,3,stat_mod,Technique,x1.2,,1,adjustAttributeEffect@0x140bcd433
+pray,Pray,fight,1,heal,Focus,0.15,Healing,,new@0x140f4fab8
+preparefood,Prepare Food,root,1,heal,Focus,0.2,Healing,,new@0x1421a2767
+preparefood,Prepare Food,root,1,heal,MaxHP,0.1,Healing,,new@0x1421a274e
+preparefood,Prepare Food,root,2,inc_damage,,0.65,,,adjustIncDamageEffect@0x142a48efc
+preparefood,Prepare Food,root,3,inc_damage,,0.65,,,adjustIncDamageEffect@0x142a48efc
+prescribe,Prescribe,defend,1,scaling,MaxHP,0.1,,,onTurnEndEffect@0x14256749e
+protect,Protect,defend,2,inc_damage,,0.75,,,adjustIncDamageEffect@0x14375ca51
+protect,Protect,defend,3,inc_damage,,0.75,,,adjustIncDamageEffect@0x14375ca51
+psiwave,Psi Wave,enemy,1,damage,Focus,1,Dark,,new@0x140fa8e7c
+pummel,Pummel,root,1,damage,Power,0.45,Physical,,new@0x1402f8a73
+pupate,Pupate,enemy,1,effect,,1,,,_handleTarget@0x1434cc3f0
+pupate,Pupate,enemy,2,effect,,1,,,_handleTarget@0x1434cc3f0
+pupate,Pupate,enemy,3,effect,,1,,,_handleTarget@0x1434cc3f0
+pupate,Pupate,enemy,1,inc_damage,,0.05,,,adjustIncDamageEffect@0x1434cd2fd
+purge,purge.exe,enemy,1,damage,Focus,1.25,Lightning,,new@0x1400f8d16
+queensbite,Queen's Bite,enemy,1,damage,Power,0.75,Physical,,new@0x140718833
+queensbite,Queen's Bite,enemy,1,added_damage,Power,0.5,Poison,,new@0x140718852
+queensbite,Queen's Bite,enemy,1,scaling,MaxHP,0.25,,,onTurnEndEffect@0x14071a600
+quickshot,Quick Shot,fight,1,damage,Power,0.75,Physical,,new@0x1416f92b5
+quickshot,Quick Shot,fight,3,damage_mult,,1.5,,,calculateDamage@0x1416f9e31
+radioactivesludge,Radioactive Sludge,map,1,scaling,MaxHP,0.05,,,onTurnEndEffect@0x141959612
+railcannon,Rail Cannon,fight,1,damage,Power,2,Physical,,new@0x140bbe69d
+rake,Rake,fight,1,damage,Power,0.45,Physical,,new@0x1428cd888
+rake,Rake,fight,2,crit,,1.5,,,adjustCritChancePassive@0x1428cf694
+rake,Rake,fight,3,crit,,1.5,,,adjustCritChancePassive@0x1428cf694
+ravenous,Ravenous,enemy,1,effect,,3,,,_handleTarget@0x1410db150
+ravenous,Ravenous,enemy,2,effect,,3,,,_handleTarget@0x1410db150
+ravenous,Ravenous,enemy,3,effect,,3,,,_handleTarget@0x1410db150
+ravenous,Ravenous,enemy,1,stat_mod,Power,x0.25,,,adjustAttributeEffect@0x1410dc5bd
+ravenous,Ravenous,enemy,2,stat_mod,Power,x0.25,,,adjustAttributeEffect@0x1410dc5bd
+ravenous,Ravenous,enemy,3,stat_mod,Power,x0.25,,,adjustAttributeEffect@0x1410dc5bd
+ravenous,Ravenous,enemy,1,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x1410dc676
+ravenous,Ravenous,enemy,2,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x1410dc676
+ravenous,Ravenous,enemy,3,stat_mod,Speed,x0.5,,,adjustAttributeEffect@0x1410dc676
+reap,Reap,root,1,damage,Focus,1,Physical,,new@0x142d03318
+recklessattack,Reckless Attack,fight,1,damage,Power,1.5,Physical,,new@0x14373569b
+recklessattack,Reckless Attack,fight,1,inc_damage,,0.35,,,adjustIncDamageEffect@0x14373635d
+regenerate,Regenerate,root,1,heal,MaxHP,0.33,Healing,,new@0x14323d684
+regrowth,Regrowth,root,1,heal,Focus,0.75,Healing,,new@0x14121203a
+regrowth,Regrowth,root,3,damage_mult,,0.5,,,calculateDamage@0x141212ec6
+regrowth,Regrowth,root,1,stat_mod,Endurance,x1.35,,1,adjustAttributeEffect@0x141212a0a
+regrowth,Regrowth,root,2,stat_mod,Endurance,x1.35,,1,adjustAttributeEffect@0x141212a0a
+regrowth,Regrowth,root,3,stat_mod,Endurance,x1.35,,1,adjustAttributeEffect@0x141212a0a
+rend,Rend,fight,1,damage,Power,0.66,Physical,,new@0x140ebf8e5
+rend,Rend,fight,1,effect,,1,,,_handleTarget@0x140ec0280
+rend,Rend,fight,2,effect,,1,,,_handleTarget@0x140ec0280
+rend,Rend,fight,3,effect,,1,,,_handleTarget@0x140ec0280
+renewal,Renewal,root,1,heal,Focus,0.5,Healing,,new@0x1421fc76a
+renewal,Renewal,root,1,effect,,3,,,_handleTarget@0x1421fcc40
+renewal,Renewal,root,2,effect,,3,,,_handleTarget@0x1421fcc40
+renewal,Renewal,root,3,effect,,3,,,_handleTarget@0x1421fcc40
+renewal,Renewal,root,1,buff,,1,,,animateTarget@0x1421fd3c0
+renewal,Renewal,root,1,effect,,3,,,onEffectEnd@0x1421fe620
+renewal,Renewal,root,2,effect,,3,,,onEffectEnd@0x1421fe620
+renewal,Renewal,root,3,effect,,3,,,onEffectEnd@0x1421fe620
+repair,Repair,enemy,1,heal,Focus,3,Healing,,new@0x140d76ed2
+repel,repel.exe,enemy,1,damage,Focus,0.75,Lightning,,new@0x1403b6622
+reprogram,Reprogram,root,1,inc_damage,,0.8,,,adjustIncDamageEffect@0x14041eb5b
+reprogram,Reprogram,root,1,out_damage,,0.2,,,adjustOutDamageEffect@0x14041ede0
+reprogram,Reprogram,root,1,stat_mod,Speed,+15,,1,addAttributeEffect@0x14041e02a
+reprogram,Reprogram,root,2,stat_mod,Speed,+15,,1,addAttributeEffect@0x14041e02a
+reprogram,Reprogram,root,3,stat_mod,Speed,+15,,1,addAttributeEffect@0x14041e02a
+reprogram,Reprogram,root,1,stat_mod,Endurance,+15,,1,addAttributeEffect@0x14041e12d
+reprogram,Reprogram,root,2,stat_mod,Endurance,+15,,1,addAttributeEffect@0x14041e12d
+reprogram,Reprogram,root,3,stat_mod,Endurance,+15,,1,addAttributeEffect@0x14041e12d
+reprogram,Reprogram,root,1,stat_mod,Wisdom,+15,,1,addAttributeEffect@0x14041e228
+reprogram,Reprogram,root,2,stat_mod,Wisdom,+15,,1,addAttributeEffect@0x14041e228
+reprogram,Reprogram,root,3,stat_mod,Wisdom,+15,,1,addAttributeEffect@0x14041e228
+reprogram,Reprogram,root,1,scaling,MaxHP,0.1,,,onTurnEndEffect@0x14042097b
+rest,Rest,enemy,1,heal,MaxHP,0.3,Healing,,new@0x1425fb2fa
+restrainingorder,Restraining Order,root,2,stat_mod,Speed,x0.65,,1,adjustAttributeEffect@0x14117eb73
+restrainingorder,Restraining Order,root,3,stat_mod,Speed,x0.65,,1,adjustAttributeEffect@0x14117eb73
+retch,Retch,enemy,1,damage,Focus,1,Poison,,new@0x142563de3
+rete,Rete,root,1,damage,Power,1,Stun,,new@0x142dd2575
+retreat,Retreat,defend,1,damage_mult,,0.2,,,calculateDamage@0x140c8c5fc
+revitalizer,Revitalizer,inventions,1,buff,,1,,,_handleTarget@0x143a8b0d0
+riff,Riff,root,1,damage,Technique,1,Sonic,,new@0x142006aa2
+rip,Rip,fight,1,damage,Power,0.3,Physical,,new@0x1405c9e45
+risingflame,Rising Flame,fight,1,damage,Power,1,Physical,,new@0x140fae731
+ritual,Ritual,enemy,1,damage,Focus,1,Dark,,new@0x1435d1feb
+rocketburst,Rocket Burst,enemy,1,damage,Power,0.8,Physical,,new@0x1428168f3
+rolldice,Roll Dice,defend,2,out_damage,,0.25,,,adjustOutDamagePassive@0x142aa83c3
+rolldice,Roll Dice,defend,3,out_damage,,0.25,,,adjustOutDamagePassive@0x142aa83c3
+rolldice,Roll Dice,defend,1,scaling,MaxHP,0.25,,,effect3@0x142aa606e
+rolldice,Roll Dice,defend,1,scaling,Technique,3,,,effect10@0x142aa8c91
+rolldice,Roll Dice,defend,1,scaling,MaxHP,0.5,,,effect6@0x142aac5f9
+rolldice,Roll Dice,defend,1,scaling,Technique,1.25,,,effect7@0x142aad0ab
+rum,Rum,root,2,dodge,,1.15,,,adjustDodgeChanceEffect@0x1412271b3
+rum,Rum,root,3,dodge,,1.15,,,adjustDodgeChanceEffect@0x1412271b3
+rum,Rum,root,3,out_damage,,0.15,,,adjustOutDamageEffect@0x141227374
+rum,Rum,root,1,stat_mod,Agility,x1.15,,1,adjustAttributeEffect@0x141227045
+rum,Rum,root,2,stat_mod,Agility,x1.15,,1,adjustAttributeEffect@0x141227045
+rum,Rum,root,3,stat_mod,Agility,x1.15,,1,adjustAttributeEffect@0x141227045
+rum,Rum,root,1,stat_mod,Toughness,x1.15,,1,adjustAttributeEffect@0x141227045
+rum,Rum,root,2,stat_mod,Toughness,x1.15,,1,adjustAttributeEffect@0x141227045
+rum,Rum,root,3,stat_mod,Toughness,x1.15,,1,adjustAttributeEffect@0x141227045
+runeenergy,Energy,root,1,damage,Focus,1.5,Energy,,new@0x14226775f
+runeheal,Heal,root,1,heal,Focus,1.5,Healing,,new@0x1435edf58
+runeshape,Blank,root,2,inc_damage,,0.9,,,adjustIncDamageEffect@0x14080366d
+runeshape,Blank,root,3,inc_damage,,0.9,,,adjustIncDamageEffect@0x14080366d
+runeshape,Blank,root,2,out_damage,,0.35,,,adjustOutDamageEffect@0x140803931
+runeshape,Blank,root,3,out_damage,,0.35,,,adjustOutDamageEffect@0x140803931
+runeshape,Blank,root,3,out_damage,,0.1,,,adjustOutDamageEffect@0x140803b50
+runesonic,Sonic,root,1,damage,Focus,1.5,Sonic,,new@0x14309108f
+runestrike,Rune Strike,fight,1,damage,Power,0.8,Physical,,new@0x14139d241
+runestun,Stun,root,1,damage,Focus,1.5,Stun,,new@0x142e4e19f
+sacrifice,Offering,defend,1,out_damage,,0.25,,,adjustOutDamageEffect@0x1414eefeb
+salvation,Salvation,defend,1,scaling,MaxHP,0.35,,,activate@0x141bd42a4
+sandstorm,Sandstorm,root,1,damage,Focus,0.45,Physical,,new@0x141a066a0
+sandstorm,Sandstorm,root,1,stat_mod,Technique,x0.65,,1,adjustAttributeEffect@0x141a093aa
+sandstorm,Sandstorm,root,2,stat_mod,Technique,x0.65,,1,adjustAttributeEffect@0x141a093aa
+sandstorm,Sandstorm,root,3,stat_mod,Technique,x0.65,,1,adjustAttributeEffect@0x141a093aa
+sawcleave,Saw Cleave,enemy,1,damage,Power,2,Physical,,new@0x141a684cc
+screech,Screech,fight,1,damage,Focus,1,Sonic,,new@0x141b3ec79
+searingheat,Searing Heat,map,1,scaling,MaxHP,0.2,,,onTurnEndEffect@0x1413d0e9a
+selfrepair,Self-Repair,root,1,heal,MaxHP,0.5,Healing,,new@0x14247e335
+seversoul,Sever Soul,root,1,damage,Power,1.35,MP,,new@0x1418fdfc9
+seversoul,Sever Soul,root,1,stat_mod,Discipline,x0.65,,,adjustAttributeEffect@0x1418ffb94
+seversoul,Sever Soul,root,2,stat_mod,Discipline,x0.65,,,adjustAttributeEffect@0x1418ffb94
+seversoul,Sever Soul,root,3,stat_mod,Discipline,x0.65,,,adjustAttributeEffect@0x1418ffb94
+shadowdriver,Shadow Driver,enemy,1,damage,Power,1.5,Physical,,new@0x14037bded
+shakeoff,Shake Off,root,1,damage_mult,,0.15,,,calculateDamage@0x142c731c9
+shakeoff,Shake Off,root,1,damage_mult,,0.5,,,calculateDamage@0x142c7325a
+shatter,Shatter,root,1,damage,Focus,0.75,Energy,,new@0x143256ffc
+shield,Shield,drone,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x142a57840
+shield,Shield,drone,1,inc_damage,,0.25,,,adjustIncDamageEffect@0x142a57888
+shield,Shield,drone,1,inc_damage,,0.1,,,adjustIncDamageEffect@0x142a57898
+shield,Shield,drone,1,inc_damage,,2.0,,,adjustIncDamageEffect@0x142a578a8
+shield,Shield,drone,1,buff,,1,,,animate@0x142a57cf0
+shieldbash,Shield Bash,root,1,damage,Power,1,Physical,,new@0x141fa682b
+shieldbash,Shield Bash,root,1,added_damage,Power,1.5,Stun,,new@0x141fa684a
+shock,Shock,root,1,damage,Focus,1.5,Lightning,,new@0x141870288
+shoot,Shoot,fight,1,damage,Power,1,Physical,,new@0x14085fd7e
+shotgunblast,Shotgun Blast,root,1,damage,Power,1.25,Physical,,new@0x142ef098d
+showoff,Show Off,enemy,1,damage,Focus,1,Holy,,new@0x140c2ec48
+showoff,Show Off,enemy,1,effect,,3,,,_handleTarget@0x140c2f670
+showoff,Show Off,enemy,2,effect,,3,,,_handleTarget@0x140c2f670
+showoff,Show Off,enemy,3,effect,,3,,,_handleTarget@0x140c2f670
+showoff,Show Off,enemy,1,buff,,1,,,_handleTarget@0x140c2f670
+showoff,Show Off,enemy,1,stat_mod,Technique,x0.75,,1,adjustAttributeEffect@0x140c31d9a
+showoff,Show Off,enemy,2,stat_mod,Technique,x0.75,,1,adjustAttributeEffect@0x140c31d9a
+showoff,Show Off,enemy,3,stat_mod,Technique,x0.75,,1,adjustAttributeEffect@0x140c31d9a
+shuriken,Shuriken,fight,1,damage,Power,0.45,Physical,,new@0x14207e8d0
+sicem,Sic 'em,root,2,out_damage,,0.35,,,adjustOutDamageEffect@0x1414147a3
+sicem,Sic 'em,root,3,out_damage,,0.35,,,adjustOutDamageEffect@0x1414147a3
+silvernet,Silver Net,root,1,damage,Power,1,Stun,,new@0x142451655
+simmeringrage,Simmering Rage,enemy,1,stat_mod,Focus,+20,,,addAttributeEffect@0x141f73429
+simmeringrage,Simmering Rage,enemy,2,stat_mod,Focus,+20,,,addAttributeEffect@0x141f73429
+simmeringrage,Simmering Rage,enemy,3,stat_mod,Focus,+20,,,addAttributeEffect@0x141f73429
+siphonpunch,Siphon Punch,enemy,1,damage,Power,1,Physical,,new@0x1419a3230
+slash,Slash,fight,1,damage,Power,1,Physical,,new@0x14032eba5
+slash,Slash,fight,1,effect,,3,,,_handleTarget@0x14032ef90
+slash,Slash,fight,2,effect,,3,,,_handleTarget@0x14032ef90
+slash,Slash,fight,3,effect,,3,,,_handleTarget@0x14032ef90
+slash,Slash,fight,3,crit,,1.5,,,adjustCritChancePassive@0x14032f6b4
+sleepinggiant,Sleeping Giant,enemy,1,heal,MaxHP,0.01,Healing,,new@0x1400b7d06
+sleepinggiant,Sleeping Giant,enemy,1,buff,,1,,,_handleTarget@0x1400b8130
+sleepinggiant,Sleeping Giant,enemy,1,stat_mod,Endurance,+80,,,addAttributeEffect@0x1400b8ae4
+sleepinggiant,Sleeping Giant,enemy,2,stat_mod,Endurance,+80,,,addAttributeEffect@0x1400b8ae4
+sleepinggiant,Sleeping Giant,enemy,3,stat_mod,Endurance,+80,,,addAttributeEffect@0x1400b8ae4
+sleetstorm,Sleet Storm,root,1,damage,Focus,0.5,Ice,,new@0x142be2759
+sliceanddice,Slice and Dice,enemy,1,damage,Power,1,Physical,,new@0x143262b7d
+slimebomb,Slime Bomb,enemy,1,damage,Power,1,Physical,,new@0x140119f2b
+slimebomb,Slime Bomb,enemy,1,added_damage,Power,2,Stun,,new@0x140119f4a
+slimebomb,Slime Bomb,enemy,1,stat_mod,Speed,x0.75,,,adjustAttributeEffect@0x140121519
+slimebomb,Slime Bomb,enemy,2,stat_mod,Speed,x0.75,,,adjustAttributeEffect@0x140121519
+slimebomb,Slime Bomb,enemy,3,stat_mod,Speed,x0.75,,,adjustAttributeEffect@0x140121519
+sloth,Dk Word: Sloth,root,1,stat_mod,Speed,x0.75,,,adjustAttributeEffect@0x141aef257
+sloth,Dk Word: Sloth,root,2,stat_mod,Speed,x0.75,,,adjustAttributeEffect@0x141aef257
+sloth,Dk Word: Sloth,root,3,stat_mod,Speed,x0.75,,,adjustAttributeEffect@0x141aef257
+sloth,Dk Word: Sloth,root,2,stat_mod,Agility,x0.75,,1,adjustAttributeEffect@0x141aef2ba
+sloth,Dk Word: Sloth,root,3,stat_mod,Agility,x0.75,,1,adjustAttributeEffect@0x141aef2ba
+smash,Smash,root,1,damage,Power,1.35,Physical,,new@0x14269b423
+smite,Smite,fight,1,damage,Power,1,Physical,,new@0x14358bfe3
+smite,Smite,fight,1,added_damage,Focus,0.5,Holy,,new@0x14358c002
+smite,Smite,fight,3,added_damage_mult,,0.5,,,calculateAddedDamage@0x14358cac0
+smite,Smite,fight,3,damage_mult,,0.5,,,calculateDamage@0x14358cc8a
+smog,Smog,enemy,1,damage,Focus,0.5,Physical,,new@0x14008221d
+smog,Smog,enemy,1,effect,,3,,,_handleTarget@0x140082900
+smog,Smog,enemy,2,effect,,3,,,_handleTarget@0x140082900
+smog,Smog,enemy,3,effect,,3,,,_handleTarget@0x140082900
+smog,Smog,enemy,1,stat_mod,Technique,x0.5,,,adjustAttributeEffect@0x140084524
+smog,Smog,enemy,2,stat_mod,Technique,x0.5,,,adjustAttributeEffect@0x140084524
+smog,Smog,enemy,3,stat_mod,Technique,x0.5,,,adjustAttributeEffect@0x140084524
+snakeoil,Snake Oil,root,1,heal,MaxHP,0.5,Healing,,new@0x1404b403f
+snowstorm,Snow Storm,enemy,1,damage,Focus,1,Ice,,new@0x142c998d7
+solidify,Solidify,enemy,1,stat_mod,Toughness,+20,,,addAttributeEffect@0x141721d79
+solidify,Solidify,enemy,2,stat_mod,Toughness,+20,,,addAttributeEffect@0x141721d79
+solidify,Solidify,enemy,3,stat_mod,Toughness,+20,,,addAttributeEffect@0x141721d79
+soulblast,Soul Blast,enemy,1,damage,Power,1,Physical,,new@0x143852beb
+soulbomb,Soul Bomb,enemy,1,damage,Focus,0.8,Dark,,new@0x14309a0cc
+soullance,Soul Lance,fight,1,damage,Power,1.25,Dark,,new@0x142af6b6c
+soulflay,Soulflay,root,1,damage,Power,1.35,MP,,new@0x1418fdfc9
+sparkbomb,Spark Bomb,enemy,1,damage,Focus,1,Lightning,,new@0x14149aa18
+spawntentacle,Endless Arms,enemy,1,scaling,MaxHP,0.35,,,handleCounterPassive@0x141483e20
+spellscreen,Spellscreen,root,1,buff,,1,,,animateTarget@0x1424f6640
+spiderlingbite,Spiderling Bite,enemy,1,damage,Power,0.75,Poison,,new@0x141777d95
+spiderlingbite,Spiderling Bite,enemy,1,effect,,5,,,_handleTarget@0x141778660
+spiderlingbite,Spiderling Bite,enemy,2,effect,,5,,,_handleTarget@0x141778660
+spiderlingbite,Spiderling Bite,enemy,3,effect,,5,,,_handleTarget@0x141778660
+spiderlingbite,Spiderling Bite,enemy,1,scaling,Focus,0.33,,,onTurnEndEffect@0x141779752
+spikebomb,Spike Bomb,inventions,1,effect,,3,,,_handleTarget@0x14371bc70
+spikebomb,Spike Bomb,inventions,2,effect,,3,,,_handleTarget@0x14371bc70
+spikebomb,Spike Bomb,inventions,3,effect,,3,,,_handleTarget@0x14371bc70
+spinattack,Spin Attack,root,1,damage,Power,0.5,Physical,,new@0x1438bd114
+spinningblade,Spinning Blade,root,1,damage,Power,1.5,Physical,,new@0x1404802ae
+spiritshield,Spirit Shield,root,3,inc_damage,,0.5,,,adjustIncDamageEffect@0x14208e15c
+spiritwalk,Spirit Walk,root,1,effect,,1,,,_handleTarget@0x140e31cc0
+spiritwalk,Spirit Walk,root,2,effect,,1,,,_handleTarget@0x140e31cc0
+spiritwalk,Spirit Walk,root,3,effect,,1,,,_handleTarget@0x140e31cc0
+spitpoison,Poison Sting,enemy,1,damage,Power,0.66,Poison,,new@0x142151456
+spitpoison,Poison Sting,enemy,1,damage,MaxHP,0.1,Poison,,new@0x142151445
+spitpoison,Poison Sting,enemy,1,effect,,3,,,_handleTarget@0x142151a80
+spitpoison,Poison Sting,enemy,2,effect,,3,,,_handleTarget@0x142151a80
+spitpoison,Poison Sting,enemy,3,effect,,3,,,_handleTarget@0x142151a80
+splash,Splash,fight,1,damage,Focus,1,Physical,,new@0x143247190
+splash,Splash,fight,2,stat_mod,Technique,x0.85,,1,adjustAttributeEffect@0x14324b0a1
+splash,Splash,fight,3,stat_mod,Technique,x0.85,,1,adjustAttributeEffect@0x14324b0a1
+splash,Splash,fight,3,stat_mod,Speed,x0.85,,1,adjustAttributeEffect@0x14324b100
+splitarrow,Split Arrow,root,1,damage,Power,0.75,Physical,,new@0x1425c25b1
+stakebolt,Stakebolt,root,1,damage,Power,1.5,Physical,,new@0x14217326a
+stakebolt,Stakebolt,root,2,damage_mult,,1.5,,,calculateDamage@0x1421738e2
+stakebolt,Stakebolt,root,3,damage_mult,,1.5,,,calculateDamage@0x1421738e2
+stampedefight,Stampede,root,1,damage,Power,1,Physical,,new@0x14085fd7e
+starfury,Star Fury,root,1,damage,Focus,1.5,Physical,,new@0x140812c97
+stasis,Stasis,tbreak,1,effect,,1,,,proc@0x142162630
+stasis,Stasis,tbreak,2,effect,,1,,,proc@0x142162630
+stasis,Stasis,tbreak,3,effect,,1,,,proc@0x142162630
+steammech,Steam Mech,root,2,inc_damage,,0.5,,,adjustIncDamageEffect@0x1427be7f7
+steammech,Steam Mech,root,3,inc_damage,,0.5,,,adjustIncDamageEffect@0x1427be7f7
+steroids,Steroids,root,1,stat_mod,Power,x1.35,,1,adjustAttributeEffect@0x140accbe5
+steroids,Steroids,root,2,stat_mod,Power,x1.35,,1,adjustAttributeEffect@0x140accbe5
+steroids,Steroids,root,3,stat_mod,Power,x1.35,,1,adjustAttributeEffect@0x140accbe5
+steroids,Steroids,root,1,stat_mod,Speed,x1.35,,1,adjustAttributeEffect@0x140accbe5
+steroids,Steroids,root,2,stat_mod,Speed,x1.35,,1,adjustAttributeEffect@0x140accbe5
+steroids,Steroids,root,3,stat_mod,Speed,x1.35,,1,adjustAttributeEffect@0x140accbe5
+stimulants,Stimulants,root,1,stat_mod,Focus,x1.35,,1,adjustAttributeEffect@0x1426025a5
+stimulants,Stimulants,root,2,stat_mod,Focus,x1.35,,1,adjustAttributeEffect@0x1426025a5
+stimulants,Stimulants,root,3,stat_mod,Focus,x1.35,,1,adjustAttributeEffect@0x1426025a5
+stimulants,Stimulants,root,1,stat_mod,Speed,x1.35,,1,adjustAttributeEffect@0x1426025a5
+stimulants,Stimulants,root,2,stat_mod,Speed,x1.35,,1,adjustAttributeEffect@0x1426025a5
+stimulants,Stimulants,root,3,stat_mod,Speed,x1.35,,1,adjustAttributeEffect@0x1426025a5
+sting,Sting,enemy,1,damage,Power,2,Physical,,new@0x141fdc6ac
+stomp,Stomp,enemy,1,damage,Power,1,Physical,,new@0x14391e0dd
+strafe,Strafe,root,1,damage,Power,1,Physical,,new@0x141a2cb3e
+strangemoonlight,Strange Moonlight,map,1,inc_damage,,0.8,,,adjustIncDamageEffect@0x14071242a
+strangemoonlight,Strange Moonlight,map,1,out_damage,,0.2,,,adjustOutDamageEffect@0x1407125cd
+strangemoonlight,Strange Moonlight,map,1,stat_mod,Speed,x1.25,,,adjustAttributePassive@0x140712239
+strangemoonlight,Strange Moonlight,map,2,stat_mod,Speed,x1.25,,,adjustAttributePassive@0x140712239
+strangemoonlight,Strange Moonlight,map,3,stat_mod,Speed,x1.25,,,adjustAttributePassive@0x140712239
+strangespores,Strange Spores,enemy,1,effect,,1,,,proc@0x1402d2020
+strangespores,Strange Spores,enemy,2,effect,,1,,,proc@0x1402d2020
+strangespores,Strange Spores,enemy,3,effect,,1,,,proc@0x1402d2020
+strategize,Strategize,root,2,inc_damage,,0.75,,,adjustIncDamageEffect@0x1409e9f40
+strategize,Strategize,root,3,inc_damage,,0.75,,,adjustIncDamageEffect@0x1409e9f40
+strategize,Strategize,root,3,inc_damage,,0.75,,,adjustIncDamageEffect@0x1409e9ff9
+strikefear,Strike Fear,fight,1,damage,Focus,1.5,Stun,,new@0x1420f412b
+stunburst,Stun Burst,enemy,1,damage,Power,0.75,Energy,,new@0x141695cf4
+stunshot,Stun Laser,enemy,1,damage,Power,1,Energy,,new@0x1400652f5
+stunshot,Stun Laser,enemy,1,scaling,Power,2,,,_handleAddedDamage@0x14006592f
+subsume,Subsume,enemy,1,damage,Power,2,Physical,,new@0x142143069
+suggestion,Suggestion,root,1,effect,,2,,,proc@0x142050840
+suggestion,Suggestion,root,2,effect,,2,,,proc@0x142050840
+suggestion,Suggestion,root,3,effect,,2,,,proc@0x142050840
+summonhusks,Summon Husks,enemy,1,buff,,1,,,proc@0x1410b18f0
+summonimp,Summon Imp,root,1,summon,summon,,,,trigger@0x141715410
+sunbeam,Sunbeam,root,1,damage,Focus,0.35,Fire,,new@0x1436450ec
+sunder,Sunder,enemy,1,damage,Focus,3,Dark,,new@0x142778378
+sunsrage,Sun's Rage,enemy,1,damage,Focus,1,Fire,,new@0x140f671c3
+suppressingfire,Suppressing Fire,root,1,damage,Power,0.65,Physical,,new@0x141864bd3
+suppressingfire,Suppressing Fire,root,1,stat_mod,Technique,x1,,1,adjustAttributeEffect@0x1418670ed
+suppressingfire,Suppressing Fire,root,2,stat_mod,Technique,x1,,1,adjustAttributeEffect@0x1418670ed
+suppressingfire,Suppressing Fire,root,3,stat_mod,Technique,x1,,1,adjustAttributeEffect@0x1418670ed
+suppressingfire,Suppressing Fire,root,3,stat_mod,Agility,x1,,1,adjustAttributeEffect@0x14186718d
+suppressingfire,Suppressing Fire,root,3,stat_mod,Speed,x1,,1,adjustAttributeEffect@0x14186718d
+sweep,Sweep,root,1,damage,Power,1,Physical,,new@0x140067feb
+sweepattack,Sweep Attack,root,1,damage,Power,1,Physical,,new@0x14149573d
+sweepkick,Sweep Kick,root,1,damage,Power,2,Stun,,new@0x14126791f
+swipe_enemy,Shield Swipe,enemy,1,damage,Power,1,Physical,,new@0x14172caef
+swipe,Swipe,fight,1,damage,Power,1,Physical,,new@0x140896d4c
+synchronize,Sychronize,fight,1,buff,,1,,,_handlePostProc@0x140b1b8c0
+synchronize,Sychronize,fight,1,stat_mod,Speed,+15,,,addAttributeEffect@0x140b1cb94
+synchronize,Sychronize,fight,2,stat_mod,Speed,+15,,,addAttributeEffect@0x140b1cb94
+synchronize,Sychronize,fight,3,stat_mod,Speed,+15,,,addAttributeEffect@0x140b1cb94
+syrette,Syrette,root,3,inc_damage,,100.0,,,adjustIncDamageEffect@0x141ef5d19
+syrette,Syrette,root,3,inc_damage,,50.0,,,adjustIncDamageEffect@0x141ef5deb
+syrette,Syrette,root,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x141ef5e71
+tackle,Tackle,root,1,damage,Power,0.7,Physical,,new@0x1422254b2
+takeroot,Take Root,defend,1,scaling,MaxHP,0.15,,,onTurnEndEffect@0x142d14ff5
+takedown,Takedown,root,1,damage,Power,2.5,Physical,,new@0x14296ee03
+takedown,Takedown,root,1,damage,MaxHP,0.1,Physical,,new@0x14296edf2
+tarpit,Tar Pit,root,1,damage,Power,1,Physical,,new@0x14336f427
+tarpit,Tar Pit,root,2,stat_mod,Speed,x0.5,,1,adjustAttributeEffect@0x1433731b3
+tarpit,Tar Pit,root,3,stat_mod,Speed,x0.5,,1,adjustAttributeEffect@0x1433731b3
+taunt,Taunt,defend,2,out_damage,,0.5,,,adjustOutDamageEffect@0x141caa7bf
+taunt,Taunt,defend,3,out_damage,,0.5,,,adjustOutDamageEffect@0x141caa7bf
+tear,Tear,root,1,damage,Power,1.35,Physical,,new@0x14119ba23
+telekinesis,Telekinesis,enemy,1,damage,Focus,1.33,Physical,,new@0x1405a10e0
+temper,Temper,root,1,scaling,Power,0.5,,,_handleTarget@0x140303044
+terrify,Terrify,root,1,damage,Focus,2,Stun,,new@0x1400a498a
+terrorbite,Terror Bite,enemy,1,damage,Power,1.5,Physical,,new@0x142692bb6
+terrorbite,Terror Bite,enemy,1,effect,,3,,,_handleTarget@0x141cb51a0
+terrorbite,Terror Bite,enemy,2,effect,,3,,,_handleTarget@0x141cb51a0
+terrorbite,Terror Bite,enemy,3,effect,,3,,,_handleTarget@0x141cb51a0
+terrorbite,Terror Bite,enemy,1,scaling,Power,0.2,,,_handleTarget@0x141cb52f3
+terrorspit,Terror Spit,enemy,1,damage,Power,2,Poison,,new@0x1439773ee
+terrorspit,Terror Spit,enemy,1,added_damage,Power,2,Stun,,new@0x143977403
+teslabuildup,Build Up,enemy,1,damage,Focus,0.25,Physical,,new@0x14145f137
+thaw,Thaw,enemy,1,scaling,MaxHP,0.1,,,_handleTarget@0x1420a1c8e
+thrash,Thrash,root,1,damage,Power,0.75,Physical,,new@0x1423f0cad
+throwaxe,Throw Axe,root,1,damage,Power,0.75,Physical,,new@0x143a8f755
+throwblade,Throw Blade,fight,1,damage,Power,1,Physical,,new@0x141cbba84
+throwblade,Throw Blade,fight,2,out_damage,,0.5,,,adjustOutDamagePassive@0x141cbddef
+throwblade,Throw Blade,fight,3,out_damage,,0.5,,,adjustOutDamagePassive@0x141cbddef
+throwknife,Throw Knife,root,1,damage,Power,1,Physical,,new@0x142d3b18e
+throwknife,Throw Knife,root,2,pierce,,0.5,,,onTargetingPassive@0x142d3e8b9
+throwknife,Throw Knife,root,3,pierce,,0.5,,,onTargetingPassive@0x142d3e8b9
+throwknife,Throw Knife,root,3,pierce,,0.25,,,onTargetingPassive@0x142d3e979
+throwskull,Throw Skull,root,1,damage,Power,0.8,Physical,,new@0x140a5fa35
+throwspear,Throw Spear,root,1,damage,Power,1.35,Physical,,new@0x1412c0677
+throwspear,Throw Spear,root,2,out_damage,,0.5,,,adjustOutDamagePassive@0x1412c26ce
+throwspear,Throw Spear,root,3,out_damage,,0.5,,,adjustOutDamagePassive@0x1412c26ce
+thunderhammer,Thunder Hammer,root,1,damage,Power,1,Physical,,new@0x1419c386b
+timedcharge,Timed Charge,root,1,effect,,2,,,proc@0x140955040
+timedcharge,Timed Charge,root,2,effect,,2,,,proc@0x140955040
+timedcharge,Timed Charge,root,3,effect,,2,,,proc@0x140955040
+tinker,Tinker,root,1,effect,,3,,,_handleTarget@0x142a3f520
+tinker,Tinker,root,2,effect,,3,,,_handleTarget@0x142a3f520
+tinker,Tinker,root,3,effect,,3,,,_handleTarget@0x142a3f520
+tinker,Tinker,root,1,out_damage,,0.25,,,adjustOutDamageEffect@0x142a400b0
+toss,Toss,defend,1,damage,Power,2.5,Physical,,new@0x141421bfe
+toss,Toss,defend,1,damage,Power,1.5,Physical,,calculateDamage@0x14142bcf9
+toxicbomb,Toxic Bomb,enemy,1,damage,Focus,0.5,Poison,,new@0x140572300
+toxicbomb,Toxic Bomb,enemy,1,damage,MaxHP,0.1,Poison,,new@0x1405722ef
+toxicbomb,Toxic Bomb,enemy,1,effect,,3,,,_handleTarget@0x140573700
+toxicbomb,Toxic Bomb,enemy,2,effect,,3,,,_handleTarget@0x140573700
+toxicbomb,Toxic Bomb,enemy,3,effect,,3,,,_handleTarget@0x140573700
+toxicmist,Toxic Mist,enemy,1,damage,Focus,0.33,Physical,,new@0x14255018f
+toxicmist,Toxic Mist,enemy,1,effect,,3,,,_handleTarget@0x142550860
+toxicmist,Toxic Mist,enemy,2,effect,,3,,,_handleTarget@0x142550860
+toxicmist,Toxic Mist,enemy,3,effect,,3,,,_handleTarget@0x142550860
+toxicslam,Toxic Slam,enemy,1,damage,Power,1.3,Poison,,new@0x14018cb64
+toxicspores,Toxic Spores,enemy,1,damage,Focus,0.75,Poison,,new@0x14123504a
+toxicspores,Toxic Spores,enemy,1,inc_damage,,0.5,,,adjustIncDamageEffect@0x141237efd
+track,Track,root,2,inc_damage,,0.15,,,adjustIncDamageEffect@0x14209ed90
+track,Track,root,3,inc_damage,,0.15,,,adjustIncDamageEffect@0x14209ed90
+track,Track,root,3,inc_damage,,0.25,,,adjustIncDamageEffect@0x14209ee15
+trample,Trample,enemy,1,damage,Power,0.8,Physical,,new@0x1427cbc55
+tremor,Tremor,enemy,1,damage,Power,0.65,Physical,,new@0x140cc12c7
+trilaser,Tri Laser,enemy,1,damage,Power,1,Energy,,new@0x140cd38c9
+trilaser,Tri Laser,enemy,1,scaling,Power,0.5,,,_handleAddedDamage@0x140cd3f2f
+tuneup,Tune Up,enemy,1,effect,,3,,,_handleTarget@0x141b9ec60
+tuneup,Tune Up,enemy,2,effect,,3,,,_handleTarget@0x141b9ec60
+tuneup,Tune Up,enemy,3,effect,,3,,,_handleTarget@0x141b9ec60
+tuneup,Tune Up,enemy,1,stat_mod,Power,x1.5,,,adjustAttributeEffect@0x141b9fbe4
+tuneup,Tune Up,enemy,2,stat_mod,Power,x1.5,,,adjustAttributeEffect@0x141b9fbe4
+tuneup,Tune Up,enemy,3,stat_mod,Power,x1.5,,,adjustAttributeEffect@0x141b9fbe4
+tuneup,Tune Up,enemy,1,stat_mod,Endurance,x1.5,,,adjustAttributeEffect@0x141b9fc1b
+tuneup,Tune Up,enemy,2,stat_mod,Endurance,x1.5,,,adjustAttributeEffect@0x141b9fc1b
+tuneup,Tune Up,enemy,3,stat_mod,Endurance,x1.5,,,adjustAttributeEffect@0x141b9fc1b
+ultralaser,Ultra Laser,enemy,1,damage,Power,1.5,Energy,,new@0x14073f954
+undeath,Undeath,enemy,1,stat_mod,Endurance,x0.666,,,adjustAttributeEffect@0x141ea1cb4
+undeath,Undeath,enemy,2,stat_mod,Endurance,x0.666,,,adjustAttributeEffect@0x141ea1cb4
+undeath,Undeath,enemy,3,stat_mod,Endurance,x0.666,,,adjustAttributeEffect@0x141ea1cb4
+unload,Unload,root,1,damage,Power,0.75,Physical,,new@0x140fbee9c
+uppercut,Uppercut,root,1,damage,Power,1.5,Physical,,new@0x14086ab21
+uppercut,Uppercut,root,2,crit,,1.5,,,adjustCritChancePassive@0x14086bd54
+uppercut,Uppercut,root,3,crit,,1.5,,,adjustCritChancePassive@0x14086bd54
+vampirebite,Bite,fight,1,damage,Power,0.5,Physical,,new@0x141001c19
+vengeance,Vengeance,enemy,1,damage,Focus,1.25,Lightning,,new@0x141f9e877
+venombite,Venom Bite,root,1,damage,Power,0.5,Physical,,new@0x1431c4135
+venombite,Venom Bite,root,2,inc_damage,,0.15,,,adjustIncDamageEffect@0x1431c55a8
+venombite,Venom Bite,root,3,inc_damage,,0.15,,,adjustIncDamageEffect@0x1431c55a8
+venomlibrary,Venom Library,city,1,effect,,3,,,_handleTarget@0x1406adab0
+venomlibrary,Venom Library,city,2,effect,,3,,,_handleTarget@0x1406adab0
+venomlibrary,Venom Library,city,3,effect,,3,,,_handleTarget@0x1406adab0
+venomlibrary,Venom Library,city,1,stat_mod,Endurance,x0.99,,,adjustAttributeEffect@0x1406ae454
+venomlibrary,Venom Library,city,2,stat_mod,Endurance,x0.99,,,adjustAttributeEffect@0x1406ae454
+venomlibrary,Venom Library,city,3,stat_mod,Endurance,x0.99,,,adjustAttributeEffect@0x1406ae454
+venomspray,Venom Spray,enemy,1,damage,Focus,0.4,Poison,,new@0x141a64b0e
+venomspray,Venom Spray,enemy,1,effect,,3,,,_handleTarget@0x141a65330
+venomspray,Venom Spray,enemy,2,effect,,3,,,_handleTarget@0x141a65330
+venomspray,Venom Spray,enemy,3,effect,,3,,,_handleTarget@0x141a65330
+venomspray,Venom Spray,enemy,1,inc_damage,,0.25,,,adjustIncDamageEffect@0x141a663fc
+ventsteam,Vent Steam,root,1,heal,MaxHP,0.5,Healing,,new@0x1403fe4d4
+vinegrasp,Vine Grasp,root,1,damage,Focus,0.75,Physical,,new@0x1414e6c35
+vinegrasp,Vine Grasp,root,1,effect,,3,,,_handleTarget@0x1414e73a0
+vinegrasp,Vine Grasp,root,2,effect,,3,,,_handleTarget@0x1414e73a0
+vinegrasp,Vine Grasp,root,3,effect,,3,,,_handleTarget@0x1414e73a0
+vinegrasp,Vine Grasp,root,2,stat_mod,Agility,x0.65,,1,adjustAttributeEffect@0x1414e9c01
+vinegrasp,Vine Grasp,root,3,stat_mod,Agility,x0.65,,1,adjustAttributeEffect@0x1414e9c01
+vinegrasp,Vine Grasp,root,3,stat_mod,Speed,x0.65,,1,adjustAttributeEffect@0x1414e9c60
+vinelash,Vine Lash,enemy,1,damage,Power,1.2,Physical,,new@0x142097191
+vinespear,Vine Spear,root,1,damage,Power,1.35,Physical,,new@0x1412c0677
+vinewhip,Vine Whip,enemy,1,damage,Power,1.2,Physical,,new@0x142097191
+voidbite,Void Bite,enemy,1,damage,Power,1,Dark,,new@0x143a84c05
+voidblast,Void Blast,enemy,1,damage,Focus,1,Dark,,new@0x1403da34b
+voidstrike,Void Strike,enemy,1,damage,Power,1.2,Physical,,new@0x142aba243
+voidstrike,Void Strike,enemy,1,scaling,Focus,1.2,,,_handleTarget@0x142aba933
+wail,Wail,root,1,damage,Focus,0.25,Sonic,,new@0x141828a3a
+wallop,Wallop,enemy,1,damage,Power,1.33,Physical,,new@0x143654366
+wandstrike,Wand Strike,enemy,1,damage,Power,1,Physical,,new@0x1439741da
+war,War,fight,3,damage_mult,,1.35,,,calculateDamage@0x14229fe29
+war,War,fight,2,pierce,,1.5,,,onTargetingPassive@0x1422a00b4
+war,War,fight,3,pierce,,1.5,,,onTargetingPassive@0x1422a00b4
+warmup,Warm Up,enemy,1,stat_mod,Focus,+15,,,addAttributeEffect@0x1413d3cbe
+warmup,Warm Up,enemy,2,stat_mod,Focus,+15,,,addAttributeEffect@0x1413d3cbe
+warmup,Warm Up,enemy,3,stat_mod,Focus,+15,,,addAttributeEffect@0x1413d3cbe
+warmup,Warm Up,enemy,1,stat_mod,Speed,+15,,,addAttributeEffect@0x1413d3cbe
+warmup,Warm Up,enemy,2,stat_mod,Speed,+15,,,addAttributeEffect@0x1413d3cbe
+warmup,Warm Up,enemy,3,stat_mod,Speed,+15,,,addAttributeEffect@0x1413d3cbe
+warmonger,Warmonger,root,3,out_damage,,0.35,,,adjustOutDamageEffect@0x1434c09db
+weakness,Dk Word: Weakness,root,1,out_damage,,0.85,,,adjustOutDamageEffect@0x14290bfad
+weaponsplatform,Weapons Platform,fight,2,out_damage,,0.25,,,adjustOutDamagePassive@0x14333f10b
+weaponsplatform,Weapons Platform,fight,3,out_damage,,0.25,,,adjustOutDamagePassive@0x14333f10b
+weaponsplatform,Weapons Platform,fight,3,out_damage,,0.5,,,adjustOutDamagePassive@0x14333f19b
+whetstone,Whetstone,root,1,effect,,3,,,_handleTarget@0x1422bfcc0
+whetstone,Whetstone,root,2,effect,,3,,,_handleTarget@0x1422bfcc0
+whetstone,Whetstone,root,3,effect,,3,,,_handleTarget@0x1422bfcc0
+whetstone,Whetstone,root,2,crit,,1.5,,,adjustCritChancePassive@0x1422c11fb
+whetstone,Whetstone,root,3,crit,,1.5,,,adjustCritChancePassive@0x1422c11fb
+whetstone,Whetstone,root,1,out_damage,,0.35,,,adjustOutDamageEffect@0x1422c13f0
+whetstone,Whetstone,root,3,pierce,,0.5,,,onTargetingPassive@0x1422c27f7
+whip,Whip,fight,1,damage,Power,1.2,Physical,,new@0x141c44534
+whipshot,Whip Shot,root,1,damage,Power,0.75,Physical,,new@0x14199d736
+whirlwind,Whirlwind,root,1,damage,Power,0.5,Lightning,,new@0x140a4216c
+whiskey,Whiskey,root,2,inc_damage,,0.75,,,adjustIncDamageEffect@0x1401196a8
+whiskey,Whiskey,root,3,inc_damage,,0.75,,,adjustIncDamageEffect@0x1401196a8
+whiskey,Whiskey,root,1,stat_mod,Power,x1.15,,1,adjustAttributeEffect@0x1401194c5
+whiskey,Whiskey,root,2,stat_mod,Power,x1.15,,1,adjustAttributeEffect@0x1401194c5
+whiskey,Whiskey,root,3,stat_mod,Power,x1.15,,1,adjustAttributeEffect@0x1401194c5
+whiskey,Whiskey,root,1,stat_mod,Toughness,x1.15,,1,adjustAttributeEffect@0x1401194c5
+whiskey,Whiskey,root,2,stat_mod,Toughness,x1.15,,1,adjustAttributeEffect@0x1401194c5
+whiskey,Whiskey,root,3,stat_mod,Toughness,x1.15,,1,adjustAttributeEffect@0x1401194c5
+whitewind,White Wind,root,1,damage_mult,,0.25,,,calculateDamage@0x1414d112f
+whitewind,White Wind,root,1,damage_mult,,0.25,,,calculateDamage@0x1414d11f1
+wildswing,Wild Swing,fight,1,damage,Power,1,Physical,,new@0x14381906c
+windcutter,Wind Cutter,fight,1,damage,Power,1,Physical,,new@0x140759b81
+wither,Wither,fight,1,damage,Focus,1,Dark,,new@0x141637c3d
+wither,Wither,fight,3,inc_damage,,0.1,,,adjustIncDamageEffect@0x14163961c
+wither,Wither,fight,1,damage_mult,,1.3,,,calculateDamage@0x14163a517
+wither,Wither,fight,2,stat_mod,Focus,x0.8,,1,adjustAttributeEffect@0x141639433
+wither,Wither,fight,3,stat_mod,Focus,x0.8,,1,adjustAttributeEffect@0x141639433
+wither,Wither,fight,2,stat_mod,Power,x0.8,,1,adjustAttributeEffect@0x141639433
+wither,Wither,fight,3,stat_mod,Power,x0.8,,1,adjustAttributeEffect@0x141639433
+wound,Wound,root,1,damage,Power,1.35,Physical,,new@0x14119ba23
+wound,Wound,root,1,inc_damage,,0.6,,,adjustIncDamageEffect@0x14119d64d
+wound,Wound,root,3,stat_mod,Endurance,x0.85,,1,adjustAttributeEffect@0x14119d49b
+wraithstrike,Wraith Strike,fight,1,damage,Power,0.75,Physical,,new@0x141143265
+wrench,Wrench,fight,1,damage,Power,1,Physical,,new@0x14022b61e
+wrench,Wrench,fight,2,damage_mult,,1.35,,,calculateDamage@0x14022c07e
+wrench,Wrench,fight,3,damage_mult,,1.35,,,calculateDamage@0x14022c07e
+wristlaser,Wrist Laser,fight,1,damage,Power,1,Energy,,new@0x141b60a9f
+wristlaser,Wrist Laser,fight,1,scaling,Power,0.3,,,_handleAddedDamage@0x141b61224
+xcannon,X-Cannon,enemy,1,damage,Power,2,Energy,,new@0x1402c311a
+xendrossnap,Snap,enemy,1,damage,Focus,1.5,Dark,,new@0x14217f917
+yawn,Yawn,enemy,1,damage,Focus,4,Sleep,,new@0x1404b1f2c
+yawn,Yawn,enemy,1,scaling,Focus,2,,,_handlePostProc@0x1404b261d
+zappunch,Zap Punch,enemy,1,damage,Focus,0.5,Physical,,new@0x141f654be
+zapshot,Zap Shot,enemy,1,damage,Focus,1.25,Lightning,,new@0x14123ad75
+zentrance,Zen Trance,defend,2,inc_damage,,0.65,,,adjustIncDamageEffect@0x141b84dcc
+zentrance,Zen Trance,defend,3,inc_damage,,0.65,,,adjustIncDamageEffect@0x141b84dcc
+zentrance,Zen Trance,defend,1,out_damage,,0.5,,,adjustOutDamageEffect@0x141b84f1b
+zentrance,Zen Trance,defend,1,stat_mod,Speed,x0.65,,,adjustAttributeEffect@0x141b84ba6
+zentrance,Zen Trance,defend,2,stat_mod,Speed,x0.65,,,adjustAttributeEffect@0x141b84ba6
+zentrance,Zen Trance,defend,3,stat_mod,Speed,x0.65,,,adjustAttributeEffect@0x141b84ba6
+zombiebite,Zombie Bite,root,1,damage,Power,1,Physical,,new@0x143969f1b
+zonedefense,Zone Defense,root,2,inc_damage,,0.5,,,adjustIncDamageEffect@0x1439fdfb1
+zonedefense,Zone Defense,root,3,inc_damage,,0.5,,,adjustIncDamageEffect@0x1439fdfb1
+zonedefense,Zone Defense,root,1,out_damage,,0.65,,,adjustOutDamageEffect@0x1439fe14b

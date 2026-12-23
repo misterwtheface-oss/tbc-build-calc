@@ -122,6 +122,20 @@ if (!existsSync(dataPath)) {
   const ids = new Set(D.skills.map(s => s.id));
   ok('every skillModifier resolves to a skill',
     D.skillModifiers.every(m => !m.skillId || ids.has(m.skillId)));
+  // C1 skill modifiers + tags from code (_tbc_extract/tbc_re_skill_effects.py)
+  const smods = id => D.skillModifiers.filter(m => m.skillId === id);
+  const sk = id => D.skills.find(s => s.id === id) || {};
+  // Bash.new 0x14201da73: +0x198 = 1.35 (x Attribute.Power, Skill.new default +0x1a0), +0x1c0 = DamageType.Physical;
+  // AddedDamageSkill +0x280 = 1.0 Power, +0x248 = DamageType.Stun; SkillType list Attack/Melee/Physical/Stun
+  const bd = smods('bash').find(m => m.type === 'damage') || {};
+  ok('Bash 1.35x Power Physical (Bash.new +0x198)', bd.stat === 'Power' && bd.value === '1.35' && bd.element === 'Physical', JSON.stringify(bd));
+  ok('Bash added Stun damage (+0x248)', smods('bash').some(m => m.type === 'added_damage' && m.element === 'Stun'));
+  eq('Bash skill types from its constructor list', (sk('bash').skillTypes || []).join(','), 'Attack,Melee,Physical,Stun');
+  // Clothesline.adjustAttributeEffect 0x1406def8f: xmm6 = 0.85 for Toughness only at level >= 2 (getter cmp 2)
+  ok('Clothesline Toughness x0.85 from L2, not L1', smods('clothesline').some(m => m.type === 'stat_mod' && m.stat === 'Toughness' && m.level === 2)
+    && !smods('clothesline').some(m => m.type === 'stat_mod' && m.stat === 'Toughness' && m.level === 1));
+  ok('every code modifier cites a site', D.skillModifiers.every(m => /@0x[0-9a-f]+$/.test(m.site || '')));
+  ok('every skill has a computation', D.skills.every(s => s.computation), D.skills.filter(s => !s.computation).length);
   // relic stat mods decoded from add/adjustAttributePassive code (tbc_re_attr_mods.py) landed in data.js
   const modeled = D.relics.filter(r => r.effectModeled).length;
   ok('≥40 relics stat-modeled', modeled >= 40, modeled);
