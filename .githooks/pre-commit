@@ -1,4 +1,7 @@
 #!/bin/sh
-# cache-bust stamp (rule A-cache-bust): re-stamp asset URLs and stage what it changed
-node tools/stamp-cache.mjs >/dev/null || exit 1
-git add -- index.html app.js
+# Cache-bust stamp (rule A-cache-bust) with the shared kit ../tools/app/stamp_cache.py: re-stamps ?v= on
+# index.html refs and the app.js -> engine.mjs import, and stages what it changed. Never commit with --no-verify.
+S="$(git rev-parse --show-toplevel)/../tools/app/stamp_cache.py"
+[ -f "$S" ] || { echo "pre-commit: $S not found (A-cache-bust)"; exit 1; }
+python "$S" . --git-add || { echo "pre-commit: stamp_cache failed"; exit 1; }
+exit 0
