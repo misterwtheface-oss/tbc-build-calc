@@ -20,13 +20,22 @@ export const STAT_NAME_TO_KEY = {
 export const RESIST = { A: 155.4, K: 206.6, C: 3.4 };
 export const resist = s => Math.max(0, Math.round(RESIST.A * s / (s + RESIST.K) - RESIST.C));
 
-// [empirical] hp = round(6.543·END + 165); mp = round(4·WIS + 5)
+// [confirmed, code] max-HP calc 0x142372870: trunc(7.5·L + 15 + 4.5·L^0.125·END), ×3 for bosses,
+// enemies above L20 (not on easy) ×(1 + (L−20)/70); max-MP calc 0x142373b50: trunc(4·WIS + 5).
+// L = character level; the data's base stats are the game's default level 20.
+export const REF_LEVEL = 20;
+export function maxHP(end, { level = REF_LEVEL, boss = false, enemy = false, easy = false } = {}) {
+  let hp = 7.5 * level + 15 + 4.5 * level ** 0.125 * end;
+  if (boss) hp *= 3;
+  if (enemy && level > 20 && !easy) hp *= 1 + (level - 20) / 70;
+  return Math.min(Math.trunc(hp), 999999);
+}
 export function deriveStats(base) {
   const tghPct = resist(base.tgh);
   const dscPct = resist(base.dsc);
   return {
-    hp: Math.round(6.543 * base.end + 165),
-    mp: Math.round(4 * base.wis + 5),
+    hp: maxHP(base.end),
+    mp: Math.trunc(4 * base.wis + 5),
     tghPct, dscPct,
     elePct: Math.round((tghPct + dscPct) / 2),   // [confirmed] elemental = avg(TGH,DSC)
   };
@@ -128,9 +137,15 @@ export function skillModifierDamage(row, ctx) {
   return { raw, mitigated, crit, expected: expectedDamage(mitigated, crit) };
 }
 
-// Parse a param cell like "[0.8]" or "[0.1;0.2;1.35]" → number[].
+// Parse a param cell `method:op=value[@L2/3];..` (per method + level, _tbc_extract/tbc_re_method_params.py):
+// op = SSE use (mulsd/addsd/movsd..), a field the constructor sets (+0x198), an int compare (cmp) or a struct key
+// (durationTurns); no levels = every level. → [{ method, op, value, levels? }]
 export function parseParam(cell) {
   if (!cell || cell === '-') return [];
-  return String(cell).replace(/[[\]]/g, '').split(';')
-    .map(x => Number(x.trim())).filter(Number.isFinite);
+  return String(cell).split(';').map(x => {
+    const m = x.match(/^([^:]+):([^=]+)=([^@]*)(?:@L([\d/]+))?$/);
+    if (!m) return null;
+    const v = m[3] === 'True' ? true : m[3] === 'False' ? false : Number(m[3]);
+    return { method: m[1], op: m[2], value: v, ...(m[4] ? { levels: m[4].split('/').map(Number) } : {}) };
+  }).filter(Boolean);
 }

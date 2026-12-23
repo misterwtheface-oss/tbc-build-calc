@@ -10,6 +10,11 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { parseParam } from '../engine.mjs';
+// Per-method / per-level params (param column of the reference CSVs) stay out of data.js until a feature reads them
+// (phase C: modifiers + tags from code); shipping them now adds ~470 KB for nothing on phones.
+const SHIP_PARAMS = false;
+const params = r => SHIP_PARAMS ? { param: parseParam(r.param) } : {};
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const REF = join(ROOT, 'data', 'references');
@@ -42,42 +47,25 @@ function table(file) {
 }
 const num = v => (v === '' || v == null || v === '-' ? null : Number(v));
 const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-const parseParam = c => (!c || c === '-') ? []
-  : String(c).replace(/[[\]]/g, '').split(';').map(x => Number(x.trim())).filter(Number.isFinite);
 
-// Parse a relic's freeform `effect` text into structured stat modifiers so the engine
-// can fold them into the effective-stat stack. Covers the high-confidence patterns only
-// ("Increases X [and Y] by +N and +M%", "but decreases Z by K%", "Increases X by C.Cx Y");
-// everything else is left situational (equipped + shown, not applied to stats).
+// A relic's stat modifiers come decoded from its addAttributePassive / adjustAttributePassive code
+// (_tbc_extract/tbc_re_attr_mods.py → relic.csv `stat_mods`): `key+N` flat, `key*M` multiplier,
+// `key+CxSRC` adds C × SRC. Battle-state bonuses (HP, stacks, boss fights) are left out upstream, so
+// those relics stay situational (equipped + shown, not applied to stats).
 const STAT_WORD = { power: 'pow', focus: 'foc', speed: 'spd', toughness: 'tgh', discipline: 'dsc',
   agility: 'agi', endurance: 'end', wisdom: 'wis', technique: 'tec' };
-const ALL_KEYS = Object.values(STAT_WORD);
-function parseRelicStatMods(effectRaw) {
-  const e = String(effectRaw || '').replace(/SkillType\./g, '');
-  const byKey = {};                                  // key -> { flat, pct }
-  const scaleMods = [];
-  const bump = (key, flat, pct) => { const m = byKey[key] ??= { flat: 0, pct: 0 }; m.flat += flat || 0; m.pct += pct || 0; };
-  const keysOf = word => word.toLowerCase() === 'all attributes' ? ALL_KEYS : [STAT_WORD[word.toLowerCase()]];
-  const STAT = 'Power|Focus|Speed|Toughness|Discipline|Agility|Endurance|Wisdom|Technique';
-  // "Increases X [and Y] by +N[%] [and +M[%]]" — a number may be flat or percent (trailing %).
-  const incr = new RegExp(`Increases (${STAT}|all attributes)(?: and (${STAT}))? by \\+?(\\d+)(%?)(?: and \\+?(\\d+)(%?))?`, 'gi');
-  for (let m; (m = incr.exec(e));) {
-    const stats = [...keysOf(m[1]), ...(m[2] ? keysOf(m[2]) : [])].filter(Boolean);
-    const apply = (n, isPct) => { for (const k of stats) isPct ? bump(k, 0, n) : bump(k, n, 0); };
-    apply(Number(m[3]), m[4] === '%');
-    if (m[5] != null) apply(Number(m[5]), m[6] === '%');
+function relicStatMods(cell) {
+  const byKey = {}, scaleMods = [];
+  for (const c of String(cell || '').split(';').filter(c => c && c !== '-')) {
+    const m = c.match(/^([a-z]{3})(?:\+(-?[\d.]+)x([a-z]{3})|([+-][\d.]+)|\*([\d.]+))$/);
+    if (!m) { err(`relic stat_mods cell "${c}" unreadable`); continue; }
+    const [, stat, coef, fromStat, flat, mult] = m;
+    if (coef != null) { scaleMods.push({ stat, fromStat, coef: Number(coef) }); continue; }
+    const v = byKey[stat] ??= { stat, flat: 0, pct: 0 };
+    if (flat != null) v.flat += Number(flat);
+    else v.pct += Math.round((Number(mult) - 1) * 1e4) / 100;
   }
-  // "[but] decreases Z by K[%]"
-  const dec = new RegExp(`decreases (${STAT}) by \\+?(\\d+)(%?)`, 'gi');
-  for (let m; (m = dec.exec(e));) {
-    const k = STAT_WORD[m[1].toLowerCase()], n = Number(m[2]);
-    m[3] === '%' ? bump(k, 0, -n) : bump(k, -n, 0);
-  }
-  // "Increases X by C.Cx Y" — stat-from-stat scaling (adds coef × base(Y) to X).
-  const scale = new RegExp(`Increases (${STAT}) by (\\d*\\.?\\d+)x (${STAT})`, 'gi');
-  for (let m; (m = scale.exec(e));)
-    scaleMods.push({ stat: STAT_WORD[m[1].toLowerCase()], fromStat: STAT_WORD[m[3].toLowerCase()], coef: Number(m[2]) });
-  const statMods = Object.entries(byKey).map(([stat, v]) => ({ stat, flat: v.flat, pct: v.pct }));
+  const statMods = Object.values(byKey);
   return { statMods, scaleMods, effectModeled: statMods.length > 0 || scaleMods.length > 0 };
 }
 
@@ -153,8 +141,8 @@ function tagRelic(relic, skillTagsByNorm, validTags) {
   for (const s of relic.scaleMods || []) { tags.add(`attribute:${s.stat}`); tags.add(`attribute:${s.fromStat}`); }
   for (const tm of String(relic.effect || '').matchAll(/SkillType\.(\w+)/g)) { tags.add(`skill_type:${tm[1]}`); tags.add(`damage_type:${tm[1]}`); }
   if (/\bResist\b/.test(relic.effect || '')) tags.add('status:Resist');
-  if (relic.grantedSkill && relic.grantedSkill !== '-') {
-    const st = skillTagsByNorm.get(norm(relic.grantedSkill));
+  for (const g of relic.grants || []) {
+    const st = skillTagsByNorm.get(norm(g));
     if (st) for (const t of st) tags.add(t);
   }
   return [...tags].filter(t => validTags.has(t));
@@ -243,7 +231,7 @@ const skills = table('skill_master.csv').map(r => ({
   id: r.skill_id, codename: r.codename, name: r.name, short: r.short_name,
   category: r.category, nLevels: num(r.n_levels),
   levels: [r.level_1, r.level_2, r.level_3, r.level_4, r.level_5].filter(x => x && x !== '-'),
-  param: parseParam(r.param), textSource: r.text_source,
+  ...params(r), textSource: r.text_source,
   computation: r.computation, nModifiers: num(r.n_modifiers), modSummary: r.mod_summary,
 }));
 const skillIds = new Set(skills.map(s => s.id));
@@ -258,13 +246,17 @@ for (const m of skillModifiers)
   if (m.skillId && !skillIds.has(m.skillId))
     err(`skill_modifier "${m.name}" → skill_id "${m.skillId}" (no such skill)`);
 
+const list = cell => String(cell || '').split(';').filter(x => x && x !== '-');
 // Relics / gems — flat/percent stat boosts + conditional effects (§4.16), some grant a skill.
 const relics = table('relic.csv').map(r => ({
   id: r.relic_id, type: r.type, name: r.name, short: r.short_name,
-  effect: r.effect, effectShort: r.effect_short, grantedSkill: r.granted_skill,
+  effect: r.effect, effectShort: r.effect_short,
+  // granted abilities + per-battle random pool, read from the relic constructor (_tbc_extract/tbc_re_gem_fields.py)
+  grants: list(r.granted_skill), grantPool: list(r.grant_pool),
+  grantedSkill: list(r.granted_skill).join(', ') || '-',
   unlockClass: r.unlock_class_id, source: r.source_method, availability: r.availability,
-  sprite: r.sprite_path, param: parseParam(r.param),
-  ...parseRelicStatMods(r.effect),
+  sprite: r.sprite_path, ...params(r),
+  ...relicStatMods(r.stat_mods),
 }));
 const modeledRelics = relics.filter(r => r.effectModeled).length;
 const classIds = new Set(classes.map(c => c.id));
@@ -273,14 +265,15 @@ for (const r of relics) {
   if (r.unlockClass && r.unlockClass !== '-' && !classIds.has(r.unlockClass))
     warn(`relic "${r.id}" → unlock_class_id "${r.unlockClass}" (no such class)`);
   // granted ability = a skill or a trait ("Grants X passive"); trait names read straight from trait.csv here
-  if (r.grantedSkill && r.grantedSkill !== '-' && !skillByNorm.has(norm(r.grantedSkill)) && !traitNames.has(norm(r.grantedSkill)))
-    warn(`relic "${r.id}" → granted_skill "${r.grantedSkill}" (unresolved to a skill or trait)`);
+  for (const g of [...r.grants, ...r.grantPool])
+    if (!skillByNorm.has(norm(g)) && !traitNames.has(norm(g)))
+      warn(`relic "${r.id}" → granted "${g}" (unresolved to a skill or trait)`);
 }
 
-// Enemies — targets for the damage sim; base stats code/extrapolated (§enemy tiers).
+// Enemies — targets for the damage sim; base stats + max HP from code at level 20 (CALC_SPEC §4.14).
 const enemies = table('enemy.csv').map(r => ({
   id: r.enemy_id, name: r.name, category: r.category, mechanics: r.category_mechanics,
-  sprite: r.sprite_path, nEncounters: num(r.n_encounters), baseSource: r.base_source,
+  sprite: r.sprite_path, nEncounters: num(r.n_encounters), baseSource: r.base_source, boss: r.is_boss === 'yes',
   base: { hp: num(r.hp), pow: num(r.power), foc: num(r.focus), tgh: num(r.toughness),
           dsc: num(r.discipline), spd: num(r.speed), agi: num(r.agility), end: num(r.endurance),
           wis: num(r.wisdom), tec: num(r.technique) },
@@ -289,16 +282,16 @@ const enemies = table('enemy.csv').map(r => ({
 // Supporting reference tables (shipped for later features; light-touch).
 const traits = table('trait.csv').map(r => ({ id: r.trait_id, name: r.name, short: r.short_name,
   type: r.type, rarity: num(r.rarity), negative: r.negative,
-  levels: [r.level_1, r.level_2, r.level_3].filter(x => x && x !== '-'), param: parseParam(r.param) }));
+  levels: [r.level_1, r.level_2, r.level_3].filter(x => x && x !== '-'), ...params(r) }));
 const distortions = table('distortion.csv').map(r => ({ id: r.distortion_id, name: r.name, short: r.short_name,
   type: r.type, rarity: num(r.rarity), negative: r.negative,
-  levels: [r.level_1, r.level_2, r.level_3].filter(x => x && x !== '-'), param: parseParam(r.param) }));
+  levels: [r.level_1, r.level_2, r.level_3].filter(x => x && x !== '-'), ...params(r) }));
 // Items (item.csv, from code: Item.new + subclass constructor text). Shown in the Items browser;
 // category 'modifier' = bundle mission modifiers, 'item' = usable items.
 const dash = v => (v && v !== '-' ? v : '');
 const items = table('item.csv').map(r => ({ id: r.item_id, name: dash(r.name) || r.item_id, short: dash(r.short_name),
   effect: dash(r.effect), category: r.category, sprite: r.sprite_path, grantedSkill: dash(r.granted_skill),
-  param: parseParam(r.param) }));
+  ...params(r) }));
 const glossary = table('glossary.csv').map(r => ({ category: r.category, term: r.term, definition: r.definition }));
 
 // Per-character LEARNSET — learnset.csv (class_id → skills/fight/defend/traits), extracted

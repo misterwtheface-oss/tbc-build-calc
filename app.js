@@ -358,7 +358,8 @@ function openDetail(kind, id) {
         <div><h3>${esc(r.name || r.id)}</h3><div class="sub">${r.type === 'gem' ? 'Gem' : 'Relic'}${r.unlockClass && r.unlockClass !== '-' ? ' · unlocks: ' + esc(r.unlockClass) : ''}</div>
         ${r.tags && r.tags.length ? `<div class="chips">${tagChips(r.tags)}</div>` : ''}</div></div>
       <p class="reff">${esc(r.effect || '')}</p>
-      ${r.grantedSkill && r.grantedSkill !== '-' ? `<div class="rt-section">GRANTS SKILL</div><div class="detail-skills">${esc(r.grantedSkill)}</div>` : ''}`;
+      ${r.grantedSkill && r.grantedSkill !== '-' ? `<div class="rt-section">GRANTS SKILL</div><div class="detail-skills">${esc(r.grantedSkill)}</div>` : ''}
+      ${r.grantPool && r.grantPool.length ? `<div class="rt-section">GRANTS ONE EACH BATTLE</div><div class="detail-skills">${esc(r.grantPool.join(', '))}</div>` : ''}`;
   }
   root.innerHTML = `<div class="overlay-panel" role="dialog" aria-modal="true">
       <div class="overlay-header"><h2>${esc(title)}</h2><button class="overlay-close" data-action="close-detail" aria-label="Close">&times;</button></div>

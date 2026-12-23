@@ -42,8 +42,10 @@ eq('resist(101) → 48', E.resist(101), 48);
 eq('resist(0) → 0 (clamped ≥0)', E.resist(0), 0);
 {
   const d = E.deriveStats({ tgh: 131, dsc: 70, end: 101, wis: 70 });
-  eq('hp = round(6.543·101+165) → 826', d.hp, 826);
-  eq('mp = round(4·70+5) → 285', d.mp, 285);
+  eq('hp = trunc(7.5·20+15+4.5·20^0.125·101) → 825 (0x142372870)', d.hp, 825);
+  eq('mp = trunc(4·70+5) → 285 (0x142373b50)', d.mp, 285);
+  eq('boss HP ×3: END 203 → 3·1493.4 → 4480', E.maxHP(203, { boss: true, enemy: true }), 4480);
+  eq('enemy L27 ×(1+7/70)', E.maxHP(101, { level: 27, enemy: true }), Math.trunc((7.5*27+15+4.5*27**0.125*101)*1.1));
   eq('elePct = round((tgh%+dsc%)/2)', d.elePct, Math.round((E.resist(131) + E.resist(70)) / 2));
 }
 
@@ -77,9 +79,13 @@ eq('resist(0) → 0 (clamped ≥0)', E.resist(0), 0);
 }
 
 // parseParam
-eq('parseParam "[0.8]" length', E.parseParam('[0.8]').length, 1);
 eq('parseParam "-" → empty', E.parseParam('-').length, 0);
-near('parseParam "[0.1;0.2;1.35]"[2]', E.parseParam('[0.1;0.2;1.35]')[2], 1.35);
+{ // Gladius (code): L1 coefficient 1.25 at +0x198 (Gladius.new 1435e7076); L2/3 piercing ×0.5 (onTargetingPassive 1435e936b)
+  const p = E.parseParam('new:+0x198=1.25;onTargetingPassive:mulsd=0.5@L2/3;_handlePostProc:stackable=True');
+  eq('parseParam field coefficient', p[0].value, 1.25);
+  eq('parseParam level guard', p[1].levels.join('/'), '2/3');
+  eq('parseParam struct bool', p[2].value, true);
+}
 
 console.log(`\nDATA — generated data.js integrity`);
 const dataPath = join(ROOT, 'data', 'data.js');
@@ -98,13 +104,42 @@ if (!existsSync(dataPath)) {
   // engine ⇄ data smoke: derive stats for a real class without throwing.
   const zeke = D.classes.find(c => /wrestler|zeke/i.test(c.id + c.character));
   if (zeke) ok('derive real class stats', E.deriveStats(zeke.base).hp > 0, E.deriveStats(zeke.base).hp);
+  // B1 (code): base stat at level 20 from descriptor value t — Character.new 0x142367a10 + handleLevelUp 0x14238d020:
+  // t + Σ_{l=1..19} floor(0.75t + (l odd ? 0 : 0.5) + 0.5). Zeke: basePower 8 → 131, baseFocus 2 → 40.
+  const statAt = t => t + Array.from({ length: 19 }, (_, i) => Math.floor(0.75 * t + ((i + 1) % 2 ? 0 : 0.5) + 0.5))
+    .reduce((a, b) => a + b, 0);
+  if (zeke) eq('Zeke POW = statAt(8) (level-up code)', zeke.base.pow, statAt(8));
+  if (zeke) eq('Zeke FOC = statAt(2)', zeke.base.foc, statAt(2));
+  // B4 (code): CityState._handleFormUnlocks 0x1421cd070 — Frozen form after Act 1 (isTierComplete(1)), Hacker after Act 4.
+  const form = id => D.classes.find(c => c.id === id)?.act;
+  ok('Claire Frozen form unlocks after Act 1', /^After Act One/.test(form('genius_frozen') || ''), form('genius_frozen'));
+  ok('Claire Hacker form unlocks after Act 4', /^After Act Four/.test(form('genius_hacker') || ''), form('genius_hacker'));
+  // B2 (code): enemy HP = max-HP calc at level 20, bosses ×3 (isBoss descriptor flag).
+  const boss = D.enemies.find(e => e.boss), mob = D.enemies.find(e => !e.boss && e.base.end);
+  if (boss) eq(`boss ${boss.id} HP = maxHP(END, boss)`, boss.base.hp, E.maxHP(boss.base.end, { boss: true, enemy: true }));
+  if (mob) eq(`enemy ${mob.id} HP = maxHP(END)`, mob.base.hp, E.maxHP(mob.base.end, { enemy: true }));
   // every skill_modifier resolves to a skill (integrity mirror of the build guardrail).
   const ids = new Set(D.skills.map(s => s.id));
   ok('every skillModifier resolves to a skill',
     D.skillModifiers.every(m => !m.skillId || ids.has(m.skillId)));
-  // relic stat-mod parser landed in data.js
+  // relic stat mods decoded from add/adjustAttributePassive code (tbc_re_attr_mods.py) landed in data.js
   const modeled = D.relics.filter(r => r.effectModeled).length;
   ok('≥40 relics stat-modeled', modeled >= 40, modeled);
+  const rel = id => D.relics.find(r => r.id === id) || { statMods: [], scaleMods: [] };
+  const mod = (r, stat) => r.statMods.find(m => m.stat === stat) || {};
+  // Apollo.adjustAttributePassive 0x14140dd37/0x14140dd5e: `Focus jne BODY; Discipline je SKIP; BODY: x1.15` covers both
+  ok('Apollo ×1.15 on Focus and Discipline (OR chain)', mod(rel('Apollo'), 'foc').pct === 15 && mod(rel('Apollo'), 'dsc').pct === 15);
+  // GelatinousGoo 0x14263ee4d / 0x14263eeb3: END += 0.8 × calculatedToughness / Discipline; 0x14263f03e (!= helper): ×0.2
+  const goo = rel('GelatinousGoo');
+  ok('Gelatinous Goo converts 80% TGH+DSC into END', goo.scaleMods.length === 2 && goo.scaleMods.every(s => s.stat === 'end' && s.coef === 0.8)
+    && mod(goo, 'tgh').pct === -80 && mod(goo, 'dsc').pct === -80);
+  // grants from the relic constructor: +0x1f0 pushes (SinnersMask.new 0x14382c0be..: Boast, Claim, Show Off; text-less)
+  // and the +0x288 pool one skill is drawn from each battle (Toolbox.new 0x142ef72b0..: 13 gadgets)
+  ok("Sinner's Mask grants Boast, Claim, Show Off", JSON.stringify(rel('SinnersMask').grants) === '["Boast","Claim","Show Off"]');
+  ok('Toolbox draws from a 13-skill pool', (rel('Toolbox').grantPool || []).length === 13 && !(rel('Toolbox').grants || []).length);
+  // BardsFocus 0x141be39b5: x(1 + 0.5 × HP ratio) is computed, HerosHeart counts downed allies: situational, not applied
+  ok('battle-state relics stay situational', !rel('BardsFocus').effectModeled && !rel('HerosHeart').effectModeled
+    && !rel('BlackBeret').effectModeled);
   const ares = D.relics.find(r => r.id === 'Ares');
   if (ares) {
     ok('Ares parsed to pow+tgh statMods', ares.statMods.length === 2 &&
@@ -118,7 +153,7 @@ if (!existsSync(dataPath)) {
     const r = E.computeEffective(genius.base, [ares, zeus]);
     eq('Physicist+Ares+Zeus: effective POW → 96', Math.round(r.effective.pow), 96);
     eq('Physicist+Zeus: effective WIS → 143', Math.round(r.effective.wis), 143);
-    eq('…derived HP → 756', r.derived.hp, 756);
+    eq('…derived HP → 755 (code max-HP calc, trunc)', r.derived.hp, 755);
     eq('…derived MP → 576', r.derived.mp, 576);
     eq('…TGH% → 50', r.derived.tghPct, 50);
   }

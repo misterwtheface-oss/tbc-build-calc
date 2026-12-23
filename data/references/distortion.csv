@@ -1,160 +1,160 @@
 distortion_id,codename,name,short_name,type,rarity,negative,exclusions,level_1,level_2,level_3,param,link_method,candidates
-adrenalboost,AdrenalBoost,Adrenal Boost,Adr. Boost,party,3,False,-,Allies lose 25% less stamina.,-,-,[0.75],file,-
-anomalylastgasp,AnomalyLastGasp,Call of the Void,Call of Void,party,0,True,-,Anomaly enemies gain Last Gasp at start of battle: Automatically take an extra turn when downed.,-,-,[3;2;7],file,-
-anomalyskull,AnomalySkull,Unstoppable Anomalies,ThickAnomaly,party,0,True,-,Anomaly enemies gain Thick Skull trait: Immune to SkillType.Stun damage.,-,-,[2;7;3],file,-
-antivenom,Antivenom,Antivenom,Shield,party,3,False,-,Allies take 40% decreased SkillType.Poison damage.,-,-,[0.6],file,-
-apathy,Apathy,Apathy,Apathy,party,0,True,-,Focus and Discipline are decreased by -5.,-,-,[5.0],file,-
-archaeologist,Archaeologist,Archaeologist,Archaeologist,party,3,False,-,"20% increased chance to find relics in battle rewards, but receive 10% fewer particles from battles.",-,-,[0.9;1.0;20.0],file,-
-battlehardened,BattleHardened,Battle Hardened,Battle Hardened,party,0,False,-,The first damage taken by the party each battle is negated.,-,-,-,file,-
-battleready,BattleReady,Battle Ready,Battle Ready,party,0,False,-,The first damage an ally deals in each battle is increased by 50%.,-,-,[1.5],file,-
-beacon,Beacon,Particle Beacon,Beacon,party,3,False,-,"Enemy attributes are increased, but gain 20% more particles from battle rewards.",-,-,[1.2],file,-
-beastallforone,BeastAllForOne,Pack Hunters,Pack Hnt,party,0,True,-,Beast enemies gain All For One trait: Gain 5% of all attributes from all allies.,-,-,[2;7;3],file,-
-beastfrenzy,BeastFrenzy,Enraged Beasts,Enraged Beasts,party,0,True,-,Beast enemies Frenzy at start of battle: Increases Speed by 50% and damage by 35% for 3 turns.,-,-,[3;2;7],file,-
-beastshield,BeastShield,Beast Shield,Beast Shield,party,0,True,-,Beast enemies gain Ancient Shield: Take 50% decreased damage when at critical HP.,-,-,[2;7;3],file,-
-beastslayer,BeastSlayer,Beast Slayer,Beast Slayer,party,3,False,-,"Deal 25% increased damage to Beast enemies, but 15% reduced damage to Mechanical and Undead enemies.",-,-,[0.25;0.85],file,-
-berserk,Berserk,Berserker's Rage,Berserk,party,3,False,-,"A random ally gains HP regeneration and +25 Power, but 50% chance to lose control. Resets every battle.",-,-,[25.0;50.0],file,-
-blessedblade,BlessedBlade,Blessed Blade,Blessed,party,2,False,-,Allies deal 0.3x Focus added SkillType.Holy damage with direct SkillType.Melee attacks.,-,-,[0.3],file,-
-bloodbond,BloodBond,Blood Bond,Blood Bond,ally,3,False,-,"Take 10% HP SkillType.Physical damage after every turn, but fully restore HP and gain a Free Turn when scoring a killing blow.",-,-,[0.1],file,-
-bloodlust,Bloodlust,Bloodlust,Bloodlust,party,3,False,-,Restore 30% HP when scoring a killing blow.,-,-,[0.3],file,-
-bluntammo,BluntAmmo,Blunted Ammo,Blunt Ammo,party,1,True,SharpAmmo,Allies suffer 50% decreased critical hit chance with SkillType.Ranged skills.,-,-,[0.5],file,-
-bluntweaponry,BluntWeaponry,Blunted Weaponry,Blunt Weaponry,party,1,True,HonedEdge,Allies suffer 50% decreased critical hit chance with SkillType.Melee attacks.,-,-,[0.5],file,-
+adrenalboost,AdrenalBoost,Adrenal Boost,Adr. Boost,party,3,False,-,Allies lose 25% less stamina.,-,-,adjustStaminaModifier:mulsd=0.75,file,-
+anomalylastgasp,AnomalyLastGasp,Call of the Void,Call of Void,party,0,True,-,Anomaly enemies gain Last Gasp at start of battle: Automatically take an extra turn when downed.,-,-,onBattleStart:cmp=3,file,-
+anomalyskull,AnomalySkull,Unstoppable Anomalies,ThickAnomaly,party,0,True,-,Anomaly enemies gain Thick Skull trait: Immune to SkillType.Stun damage.,-,-,onBattleStart:cmp=3,file,-
+antivenom,Antivenom,Antivenom,Shield,party,3,False,-,Allies take 40% decreased SkillType.Poison damage.,-,-,adjustIncDamagePassive:movsd=0.6,file,-
+apathy,Apathy,Apathy,Apathy,party,0,True,-,Focus and Discipline are decreased by -5.,-,-,addAttributePassive:subsd=5.0,file,-
+archaeologist,Archaeologist,Archaeologist,Archaeologist,party,3,False,-,"20% increased chance to find relics in battle rewards, but receive 10% fewer particles from battles.",-,-,adjustRewardList:movsd=100.0;adjustRewardList:movsd=20.0;adjustSupplyModifier:mulsd=0.9,file,-
+battlehardened,BattleHardened,Battle Hardened,Battle Hardened,party,0,False,-,The first damage taken by the party each battle is negated.,-,-,new:+0x290=0;onBattleStart:dispellable=False;onBattleStart:debuff=False,file,-
+battleready,BattleReady,Battle Ready,Battle Ready,party,0,False,-,The first damage an ally deals in each battle is increased by 50%.,-,-,new:+0x290=0;adjustOutDamagePassive:movsd=1.5;onBattleStart:dispellable=False;onBattleStart:debuff=False,file,-
+beacon,Beacon,Particle Beacon,Beacon,party,3,False,-,"Enemy attributes are increased, but gain 20% more particles from battle rewards.",-,-,adjustSupplyModifier:mulsd=1.2,file,-
+beastallforone,BeastAllForOne,Pack Hunters,Pack Hnt,party,0,True,-,Beast enemies gain All For One trait: Gain 5% of all attributes from all allies.,-,-,onBattleStart:cmp=3,file,-
+beastfrenzy,BeastFrenzy,Enraged Beasts,Enraged Beasts,party,0,True,-,Beast enemies Frenzy at start of battle: Increases Speed by 50% and damage by 35% for 3 turns.,-,-,onBattleStart:cmp=3,file,-
+beastshield,BeastShield,Beast Shield,Beast Shield,party,0,True,-,Beast enemies gain Ancient Shield: Take 50% decreased damage when at critical HP.,-,-,onBattleStart:cmp=3,file,-
+beastslayer,BeastSlayer,Beast Slayer,Beast Slayer,party,3,False,-,"Deal 25% increased damage to Beast enemies, but 15% reduced damage to Mechanical and Undead enemies.",-,-,adjustOutDamagePassive:movsd=0.25;adjustOutDamagePassive:movsd=0.85,file,-
+berserk,Berserk,Berserker's Rage,Berserk,party,3,False,-,"A random ally gains HP regeneration and +25 Power, but 50% chance to lose control. Resets every battle.",-,-,addAttributeEffect:addsd=25.0;canControlEffect:movsd=100.0;canControlEffect:movsd=50.0,file,-
+blessedblade,BlessedBlade,Blessed Blade,Blessed,party,2,False,-,Allies deal 0.3x Focus added SkillType.Holy damage with direct SkillType.Melee attacks.,-,-,addedDamagePassive:mulsd=0.3,file,-
+bloodbond,BloodBond,Blood Bond,Blood Bond,ally,3,False,-,"Take 10% HP SkillType.Physical damage after every turn, but fully restore HP and gain a Free Turn when scoring a killing blow.",-,-,onTurnEnd:mulsd=0.1,file,-
+bloodlust,Bloodlust,Bloodlust,Bloodlust,party,3,False,-,Restore 30% HP when scoring a killing blow.,-,-,onEnemyDownedPassive:mulsd=0.3,file,-
+bluntammo,BluntAmmo,Blunted Ammo,Blunt Ammo,party,1,True,SharpAmmo,Allies suffer 50% decreased critical hit chance with SkillType.Ranged skills.,-,-,adjustCritChancePassive:mulsd=0.5,file,-
+bluntweaponry,BluntWeaponry,Blunted Weaponry,Blunt Weaponry,party,1,True,HonedEdge,Allies suffer 50% decreased critical hit chance with SkillType.Melee attacks.,-,-,adjustCritChancePassive:mulsd=0.5,file,-
 breakroulette,BreakRoulette,Time Break Roulette,Break Roulette,party,1,False,-,Time Break Techs have a 10% chance to take 0 particles.,-,-,-,file,-
-breaktechnician,BreakTechnician,Time Break Technician,Break Technician,party,2,False,Wastefulness,Time Break Techs cost 25% fewer particles.,-,-,[0.5;0.75],file,-
-bruiser,Bruiser,Bruiser,Bruiser,party,3,False,Elementalist,"SkillType.Physical and SkillType.Stun damage dealt is increased by 50%, but SkillType.Fire SkillType.Lightning SkillType.Ice SkillType.Dark and SkillType.Holy damage dealt is reduced by 30%.",-,-,[0.5;0.7],file,-
-bumbling,Bumbling,Bumbling,Bumbling,ally,0,True,-,"Technique is decreased by -10, and Skills cost 25% more MP.",-,-,[1.25;10.0],file,-
-burnbright,BurnBright,Burn Bright,Burn Bright,ally,3,False,-,"All attributes are increased by +50%, but hero dies immediately if downed, instead of bleeding out.",-,-,[1.5],file,-
+breaktechnician,BreakTechnician,Time Break Technician,Break Technician,party,2,False,Wastefulness,Time Break Techs cost 25% fewer particles.,-,-,adjustSupplyCost:mulsd=0.75;adjustSupplyCost:addsd=0.5,file,-
+bruiser,Bruiser,Bruiser,Bruiser,party,3,False,Elementalist,"SkillType.Physical and SkillType.Stun damage dealt is increased by 50%, but SkillType.Fire SkillType.Lightning SkillType.Ice SkillType.Dark and SkillType.Holy damage dealt is reduced by 30%.",-,-,adjustOutDamagePassive:movsd=0.5;adjustOutDamagePassive:movsd=0.7,file,-
+bumbling,Bumbling,Bumbling,Bumbling,ally,0,True,-,"Technique is decreased by -10, and Skills cost 25% more MP.",-,-,addAttributePassive:subsd=10.0;adjustMPCost:mulsd=1.25,file,-
+burnbright,BurnBright,Burn Bright,Burn Bright,ally,3,False,-,"All attributes are increased by +50%, but hero dies immediately if downed, instead of bleeding out.",-,-,adjustAttributePassive:mulsd=1.5,file,-
 cache,Cache,Cache,Cache,party,0,False,-,Immediately gain 50 particles.,-,-,-,file,-
-capacitor,Capacitor,Capacitor,Capacitor,party,1,False,-,"Every tenth ally skill used costs 1 MP, if it would usually cost more.",-,-,-,file,-
+capacitor,Capacitor,Capacitor,Capacitor,party,1,False,-,"Every tenth ally skill used costs 1 MP, if it would usually cost more.",-,-,new:+0x290=0,file,-
 chargedarmor,ChargedArmor,Charged Armor,Chg Armor,ally,3,False,-,"When hit by a SkillType.Melee Attack, return SkillType.Lightning damage to attacker based on Toughness that can jump to adjacent enemies.",-,-,-,file,-
-chargedfield,ChargedField,Charged Field,Charged Field,all,1,False,-,All SkillType.Lightning damage is doubled.,-,-,[2.0],file,-
-cloudedvision,CloudedVision,Clouded Vision,Clouded Vision,party,2,True,-,Allies suffer 25% decreased hit chance with SkillType.Ranged attacks.,-,-,[0.25],file,-
-clumsy,Clumsy,Clumsy,Clumsy,ally,1,True,-,"Agility is decreased by -10, and have a 6% chance to stumble when acting in battle.",-,-,[6.0;10.0;2;7],file,-
-crusher,Crusher,Crusher,Crusher,party,2,False,-,Deal double SkillType.Stun damage.,-,-,[1.0],file,-
-crystalhunter,CrystalHunter,Crystal Hunter,Crystal Hunter,party,1,False,-,Gain 25% more particles from confluence crystals.,-,-,[0.5;1.25],file,-
-cultistbarkskin,CultistBarkskin,All Bark,All Bark,party,0,True,-,Cultist enemies gain Barkskin at start of battle: Blocks up to 0.5x Focus SkillType.Physical damage taken for 3 turns.,-,-,[3;2;7],file,-
-cultistdemon,CultistDemon,Demonic Cult,Demonic Cult,party,0,True,-,Cultist enemies gain Demon type bonuses.,-,-,[3;2;7],file,-
-cultistdischarge,CultistDischarge,Elecrified Cultists,Electric Cult,enemy,0,True,-,Cultists cast Discharge when downed: Deal SkillType.Lightning damage to all enemies.,-,-,[3;2;7],file,-
-cultistethereal,CultistEthereal,Ghostly Cult,Ghostly Cult,party,0,True,-,Cultist enemies gain Ethereal at start of battle: Immune to damage until first turn.,-,-,[3;2;7],file,-
-cultistlastgasp,CultistLastGasp,Last Gasp,Last Gasp,party,0,True,-,Cultist enemies gain Last Gasp at start of battle: Automatically take an extra turn when downed.,-,-,[3;2;7],file,-
-cultistshroud,CultistShroud,Cultist Shroud,Cultist Shroud,party,0,True,-,Cultist enemies gain Dark Shroud at start of battle: Increased dodge chance and HP regen for 2 turns.,-,-,[3;2;7],file,-
-cultisttoxic,CultistToxic,Toxic Cultists,Toxic Cult,party,0,True,-,"Cultist enemies gain Toxic Skin: When hit by a SkillType.Melee Attack, poison the attacker.",-,-,[3;2;7],file,-
-cultistvinearmor,CultistVineArmor,Herbiculture,Herbiculture,party,0,True,-,Cultist enemies gain Vine Armor trait: Increases Toughness by 50% of Focus.,-,-,[3;2;7],file,-
-darkinfusion,DarkInfusion,Dark Infusion,Dark Infusion,ally,3,False,-,"No longer lose stamina, but max HP is reduced by 30%.",-,-,[0.7],file,-
-demonflamewreath,DemonFlameWreath,Sulfuric Air,Sulfuric Air,enemy,0,True,-,Demons gain Flame Wreath: Blocks SkillType.Melee damage and deals SkillType.Fire damage to attackers. Activates at less than 50% HP.,-,-,[2;7;3],file,-
-demonshield,DemonShield,Demon Shield,Demon Shield,enemy,0,True,-,Demon enemies gain Ancient Shield: Take 50% decreased damage when at critical HP.,-,-,[2;7;3],file,-
+chargedfield,ChargedField,Charged Field,Charged Field,all,1,False,-,All SkillType.Lightning damage is doubled.,-,-,adjustIncDamagePassive:movsd=2.0,file,-
+cloudedvision,CloudedVision,Clouded Vision,Clouded Vision,party,2,True,-,Allies suffer 25% decreased hit chance with SkillType.Ranged attacks.,-,-,adjustMissChancePassive:addsd=0.25,file,-
+clumsy,Clumsy,Clumsy,Clumsy,ally,1,True,-,"Agility is decreased by -10, and have a 6% chance to stumble when acting in battle.",-,-,addAttributePassive:subsd=10.0;handleAIOverridePassive:movsd=100.0;handleAIOverridePassive:movsd=6.0,file,-
+crusher,Crusher,Crusher,Crusher,party,2,False,-,Deal double SkillType.Stun damage.,-,-,-,file,-
+crystalhunter,CrystalHunter,Crystal Hunter,Crystal Hunter,party,1,False,-,Gain 25% more particles from confluence crystals.,-,-,adjustSupplyModifier:mulsd=1.25;adjustSupplyModifier:addsd=0.5,file,-
+cultistbarkskin,CultistBarkskin,All Bark,All Bark,party,0,True,-,Cultist enemies gain Barkskin at start of battle: Blocks up to 0.5x Focus SkillType.Physical damage taken for 3 turns.,-,-,onBattleStart:cmp=3,file,-
+cultistdemon,CultistDemon,Demonic Cult,Demonic Cult,party,0,True,-,Cultist enemies gain Demon type bonuses.,-,-,onBattleStart:cmp=3,file,-
+cultistdischarge,CultistDischarge,Elecrified Cultists,Electric Cult,enemy,0,True,-,Cultists cast Discharge when downed: Deal SkillType.Lightning damage to all enemies.,-,-,onBattleStart:cmp=3,file,-
+cultistethereal,CultistEthereal,Ghostly Cult,Ghostly Cult,party,0,True,-,Cultist enemies gain Ethereal at start of battle: Immune to damage until first turn.,-,-,onBattleStart:cmp=3,file,-
+cultistlastgasp,CultistLastGasp,Last Gasp,Last Gasp,party,0,True,-,Cultist enemies gain Last Gasp at start of battle: Automatically take an extra turn when downed.,-,-,onBattleStart:cmp=3,file,-
+cultistshroud,CultistShroud,Cultist Shroud,Cultist Shroud,party,0,True,-,Cultist enemies gain Dark Shroud at start of battle: Increased dodge chance and HP regen for 2 turns.,-,-,onBattleStart:cmp=3,file,-
+cultisttoxic,CultistToxic,Toxic Cultists,Toxic Cult,party,0,True,-,"Cultist enemies gain Toxic Skin: When hit by a SkillType.Melee Attack, poison the attacker.",-,-,onBattleStart:cmp=3,file,-
+cultistvinearmor,CultistVineArmor,Herbiculture,Herbiculture,party,0,True,-,Cultist enemies gain Vine Armor trait: Increases Toughness by 50% of Focus.,-,-,onBattleStart:cmp=3,file,-
+darkinfusion,DarkInfusion,Dark Infusion,Dark Infusion,ally,3,False,-,"No longer lose stamina, but max HP is reduced by 30%.",-,-,adjustMaxHPPassive:mulsd=0.7,file,-
+demonflamewreath,DemonFlameWreath,Sulfuric Air,Sulfuric Air,enemy,0,True,-,Demons gain Flame Wreath: Blocks SkillType.Melee damage and deals SkillType.Fire damage to attackers. Activates at less than 50% HP.,-,-,onBattleStart:cmp=3,file,-
+demonshield,DemonShield,Demon Shield,Demon Shield,enemy,0,True,-,Demon enemies gain Ancient Shield: Take 50% decreased damage when at critical HP.,-,-,onBattleStart:cmp=3,file,-
 depreciation,Depreciation,Depreciation,Depreciation,party,0,True,-,Immediately lose 25 particles.,-,-,-,file,-
 divineinspiration,DivineInspiration,Divine Inspiration,Divine Insp.,party,2,False,-,All allied SkillType.Holy skills gain +1 level for this mission.,-,-,-,file,-
-efficient,Efficient,Efficient,Efficent,random,2,False,Malaise,Skills cost 25% less MP.,-,-,[0.75],file,-
-elementalshield,ElementalShield,Elemental Shield,Shield,party,3,False,-,Allies take 25% decreased SkillType.Fire SkillType.Lightning and SkillType.Ice damage.,-,-,[0.75],file,-
-elementalist,Elementalist,Elementalist,Elementalist,party,3,False,Bruiser,"SkillType.Fire SkillType.Lightning and SkillType.Ice damage dealt is doubled, but SkillType.Physical damage dealt is reduced by 25%.",-,-,[0.75;1.0],file,-
-elusive,Elusive,Elusive,Elusive,ally,3,False,-,"30% chance for incoming damage to miss, but max HP is reduced by 15%.",-,-,[0.85;30.0],file,-
-empowered,Empowered,Empowered,Empowered,ally,3,False,-,All attributes increased by 10%.,-,-,[1.1],file,-
-energized,Energized,Energized,Energized,party,2,False,-,Allies deal 0.25x Focus added SkillType.Energy damage with SkillType.Attack skills.,-,-,[0.25],file,-
-ennui,Ennui,Ennui,Ennui,ally,2,True,-,Focus and Discipline are decreased by -15.,-,-,[15.0],file,-
+efficient,Efficient,Efficient,Efficent,random,2,False,Malaise,Skills cost 25% less MP.,-,-,adjustMPCost:mulsd=0.75,file,-
+elementalshield,ElementalShield,Elemental Shield,Shield,party,3,False,-,Allies take 25% decreased SkillType.Fire SkillType.Lightning and SkillType.Ice damage.,-,-,adjustIncDamagePassive:movsd=0.75,file,-
+elementalist,Elementalist,Elementalist,Elementalist,party,3,False,Bruiser,"SkillType.Fire SkillType.Lightning and SkillType.Ice damage dealt is doubled, but SkillType.Physical damage dealt is reduced by 25%.",-,-,adjustOutDamagePassive:movsd=0.75,file,-
+elusive,Elusive,Elusive,Elusive,ally,3,False,-,"30% chance for incoming damage to miss, but max HP is reduced by 15%.",-,-,adjustMaxHPPassive:mulsd=0.85;onBeingHitPassive:movsd=100.0;onBeingHitPassive:movsd=30.0,file,-
+empowered,Empowered,Empowered,Empowered,ally,3,False,-,All attributes increased by 10%.,-,-,adjustAttributePassive:mulsd=1.1,file,-
+energized,Energized,Energized,Energized,party,2,False,-,Allies deal 0.25x Focus added SkillType.Energy damage with SkillType.Attack skills.,-,-,addedDamagePassive:mulsd=0.25,file,-
+ennui,Ennui,Ennui,Ennui,ally,2,True,-,Focus and Discipline are decreased by -15.,-,-,addAttributePassive:subsd=15.0,file,-
 extinguished,Extinguished,Extinguished,Extinguished,party,1,True,SoulFire,All allied SkillType.Fire skills lose -1 level for this mission.,-,-,-,file,-
-feeble,Feeble,Feeble,Feeble,ally,2,True,-,Power and Toughness are decreased by -15.,-,-,[15.0],file,-
-fireeater,FireEater,Fire Eater,Fire Eater,ally,3,False,-,SkillType.Fire damage taken is decreased by 50% and converted into SkillType.Healing.,-,-,[0.5],file,-
-fizzle,Fizzle,Fizzle,Fizzle,party,0,True,Sapper,Disintegration Bombs deal 50% damage in battle.,-,-,[0.5],file,-
-focused,Focused,Focused,Focused,party,0,False,-,Focus is increased by +8.,-,-,[8.0],file,-
-frailty,Frailty,Frailty,Frailty,enemy,2,True,-,Enemies gain 25% increased critical hit chance.,-,-,[0.25],file,-
-frozenarmor,FrozenArmor,Frozen Armor,Frz Armor,ally,3,False,-,Start battle with a shield that blocks 300 damage and deals 100-150 SkillType.Ice damage to all enemies when it breaks. Speed is decreased by 35% while active.,-,-,[0.65;1.0;2;3;4],file,-
-fury,Fury,Fury,Fury,random,3,False,-,25% chance to attack a random melee target after using an SkillType.Attack skill.,-,-,[25.0;2;7],file,-
-gadgeteer,Gadgeteer,Gadgeteer,Gadgeteer,party,3,False,-,SkillType.Gadget skills deal 25% increased damage and healing.,-,-,[0.25],file,-
-gauntletrunner,GauntletRunner,Gauntlet Runner,G'let Runner,all,3,False,-,"Allied Speed and Agility are increased by +40 and +10%, but enemies gain +10% increased Power and Focus.",-,-,[1.1;40.0],file,-
-glasscannon,GlassCannon,Glass Cannon,Glass Cannon,ally,3,False,-,"Power and Focus are increased by +30 and +25%, but Toughness and Discipline are decreased by -50%.",-,-,[0.5;1.25;30.0],file,-
-glutton,Glutton,Glutton,Glutton,party,0,True,Gourmet,Snacks restore half of their usual amount of MP.,-,-,[0.5],file,-
+feeble,Feeble,Feeble,Feeble,ally,2,True,-,Power and Toughness are decreased by -15.,-,-,addAttributePassive:subsd=15.0,file,-
+fireeater,FireEater,Fire Eater,Fire Eater,ally,3,False,-,SkillType.Fire damage taken is decreased by 50% and converted into SkillType.Healing.,-,-,splitTakenDamagePassive:mulsd=0.5,file,-
+fizzle,Fizzle,Fizzle,Fizzle,party,0,True,Sapper,Disintegration Bombs deal 50% damage in battle.,-,-,adjustIncDamagePassive:movsd=0.5,file,-
+focused,Focused,Focused,Focused,party,0,False,-,Focus is increased by +8.,-,-,addAttributePassive:addsd=8.0,file,-
+frailty,Frailty,Frailty,Frailty,enemy,2,True,-,Enemies gain 25% increased critical hit chance.,-,-,adjustCritChancePassive:addsd=0.25,file,-
+frozenarmor,FrozenArmor,Frozen Armor,Frz Armor,ally,3,False,-,Start battle with a shield that blocks 300 damage and deals 100-150 SkillType.Ice damage to all enemies when it breaks. Speed is decreased by 35% while active.,-,-,new:+0x14a=1;new:+0x171=1;adjustAttributeEffect:mulsd=0.65;getEffectDescription:cmp=2;getEffectDescription:cmp=3;getEffectDescription:cmp=4,file,-
+fury,Fury,Fury,Fury,random,3,False,-,25% chance to attack a random melee target after using an SkillType.Attack skill.,-,-,new:+0x290=256;onSkillFinishPassive:movsd=100.0;onSkillFinishPassive:movsd=25.0,file,-
+gadgeteer,Gadgeteer,Gadgeteer,Gadgeteer,party,3,False,-,SkillType.Gadget skills deal 25% increased damage and healing.,-,-,adjustOutDamagePassive:movsd=0.25,file,-
+gauntletrunner,GauntletRunner,Gauntlet Runner,G'let Runner,all,3,False,-,"Allied Speed and Agility are increased by +40 and +10%, but enemies gain +10% increased Power and Focus.",-,-,addAttributePassive:addsd=40.0;adjustAttributePassive:mulsd=1.1,file,-
+glasscannon,GlassCannon,Glass Cannon,Glass Cannon,ally,3,False,-,"Power and Focus are increased by +30 and +25%, but Toughness and Discipline are decreased by -50%.",-,-,addAttributePassive:addsd=30.0;adjustAttributePassive:mulsd=0.5;adjustAttributePassive:mulsd=1.25;adjustAttributePassive:addsd=1.25,file,-
+glutton,Glutton,Glutton,Glutton,party,0,True,Gourmet,Snacks restore half of their usual amount of MP.,-,-,adjustMPModifierPassive:mulsd=0.5,file,-
 gourmet,Gourmet,Gourmet,Gourmet,party,0,False,Glutton,Snacks restore double their usual amount of MP.,-,-,-,file,-
-healthyaura,HealthyAura,Healthy Aura,Healthy Aura,party,3,False,-,"All allies gain HP regen in battle, but enemies gain +25 increased Power.",-,-,[0.03;0.04;25.0],file,-
+healthyaura,HealthyAura,Healthy Aura,Healthy Aura,party,3,False,-,"All allies gain HP regen in battle, but enemies gain +25 increased Power.",-,-,addAttributePassive:addsd=25.0;onTurnEnd:mulsd=0.04;onTurnEnd:mulsd=0.03;onTurnEnd:damage=True,file,-
 heavyfist,HeavyFist,Heavy Fist,Heavy Fist,ally,1,False,-,Grants Wallop skill in battle: Deals 1.33x Power SkillType.Physical damage and sends target to the back row. Also deals 66% damage to back row target.,-,-,-,file,-
-hemophilia,Hemophilia,Hemophilia,Hemophilia,party,2,True,-,Enemy critical hits have a 40% chance to cause SkillType.Physical damage over time for 3 turns.,-,-,[0.1;40.0;3],file,-
+hemophilia,Hemophilia,Hemophilia,Hemophilia,party,2,True,-,Enemy critical hits have a 40% chance to cause SkillType.Physical damage over time for 3 turns.,-,-,onBeingHitPassive:movsd=100.0;onBeingHitPassive:movsd=40.0;onBeingHitPassive:cmp=3;onBeingHitPassive:durationTurns=3;onBeingHitPassive:debuff=True;onTurnEndEffect:mulsd=0.1,file,-
 hemorrhage,Hemorrhage,Hemorrhage,Hemorrhage,ally,3,True,-,HP is only restored to 80% after a battle.,-,-,-,file,-
-highdensity,HighDensity,High Density,High Density,party,3,False,-,"Toughness and Endurance are increased by +15 and +10%, but Speed and Agility are decreased by 10%.",-,-,[0.9;1.1;15.0],file,-
+highdensity,HighDensity,High Density,High Density,party,3,False,-,"Toughness and Endurance are increased by +15 and +10%, but Speed and Agility are decreased by 10%.",-,-,addAttributePassive:addsd=15.0;adjustAttributePassive:mulsd=0.9;adjustAttributePassive:mulsd=1.1,file,-
 hightoxicity,HighToxicity,High Toxicity,High Toxicity,party,2,False,-,All allied SkillType.Poison skills gain +1 level for this mission.,-,-,-,file,-
-honededge,HonedEdge,Honed Edge,Honed Edge,party,0,False,BluntWeaponry,Allies gain 15% increased critical hit chance with SkillType.Melee skills.,-,-,[0.15],file,-
-impallforone,ImpAllForOne,Imp Army Tactics,Imp Army,party,0,True,-,Imp enemies gain All For One trait: Gain 5% of all attributes from all allies.,-,-,[2;7;3],file,-
-ineffectual,Ineffectual,Ineffectual,Ineffectual,enemy,2,True,-,Enemies have a 5% chance to survive a killing blow with 1 HP.,-,-,[5.0],file,-
-infected,Infected,Infected,Infected,ally,3,True,-,Receive 60% decreased healing in combat.,-,-,[0.4],file,-
+honededge,HonedEdge,Honed Edge,Honed Edge,party,0,False,BluntWeaponry,Allies gain 15% increased critical hit chance with SkillType.Melee skills.,-,-,adjustCritChancePassive:addsd=0.15,file,-
+impallforone,ImpAllForOne,Imp Army Tactics,Imp Army,party,0,True,-,Imp enemies gain All For One trait: Gain 5% of all attributes from all allies.,-,-,onBattleStart:cmp=3,file,-
+ineffectual,Ineffectual,Ineffectual,Ineffectual,enemy,2,True,-,Enemies have a 5% chance to survive a killing blow with 1 HP.,-,-,onBeingHitPassive:movsd=100.0;onBeingHitPassive:movsd=5.0,file,-
+infected,Infected,Infected,Infected,ally,3,True,-,Receive 60% decreased healing in combat.,-,-,adjustIncDamagePassive:movsd=0.4,file,-
 initiative,Initiative,Initiative,Initiative,party,3,False,-,One random ally gains a free turn at the start of every battle.,-,-,-,file,-
 innertalent,InnerTalent,Inner Talent,Inner Talent,party,1,False,-,Skills have a 10% chance to cost 0 MP on use.,-,-,-,file,-
-insulated,Insulated,Insulated,Insulated,ally,3,False,-,Decrease SkillType.Lightning and SkillType.Ice damage taken by 25%.,-,-,[0.75],file,-
+insulated,Insulated,Insulated,Insulated,ally,3,False,-,Decrease SkillType.Lightning and SkillType.Ice damage taken by 25%.,-,-,adjustIncDamagePassive:movsd=0.75,file,-
 invigorated,Invigorated,Invigorated,Invigorated,ally,0,False,-,Restore some HP and MP when gaining a free turn.,-,-,-,file,-
-ionizedmetal,IonizedMetal,Ionized Metal,IonMetal,party,0,True,-,Mechanical enemies take 50% less non-SkillType.Physical damage.,-,-,[0.5;3],file,-
-jaggededge,JaggedEdge,Jagged Edge,Jagged Edge,party,1,False,-,Critical hits dealt by allies gain an additional 50% increased damage.,-,-,[0.5],file,-
-lessdamage,LessDamage,Ancient's Protection,Ancient Prt,party,0,True,-,Enemies take 15% decreased damage.,-,-,[0.85],file,-
-lethargy,Lethargy,Lethargy,Lethargy,ally,2,True,-,Speed and Agility are decreased by -15.,-,-,[15.0],file,-
-librarian,Librarian,Scholar,Scholar,party,3,False,-,"XP gained is increased by 25%, but receive 15% fewer particles from battles.",-,-,[0.85;1.25],file,-
-lionheart,LionHeart,Lion Heart,Lion Heart,ally,3,False,-,All attributes increased by 15% in Extreme Danger battles.,-,-,[1.15],file,-
-madness,Madness,Madness,Madness,ally,3,False,-,"All attributes increased by +15%, but hero has a 20% chance to lose control and attack a random target, including allies.",-,-,[1.15;20.0;2;7],file,-
-magical,Magical,Magical,Magical,party,0,False,Skeptical,Allies gain 25% increased SkillType.Spell skill damage.,-,-,[0.25],file,-
-magnetic,Magnetic,Magnetic,Magnetic,party,3,False,-,Gain 15% more particles from entering conduit space portals.,-,-,[0.5;1.15],file,-
-malaise,Malaise,Malaise,Malaise,party,1,True,Efficient,Skills cost 50% extra MP.,-,-,[1.5],file,-
-malpractice,Malpractice,Malpractice,Malpractice,party,1,True,Onslaught,All allied healing reduced by 35% for this mission.,-,-,[0.65],file,-
-mechmerciless,MechMerciless,Merciless Mechs,MeanMechs,party,0,True,-,Mechanical enemies gain Merciless trait: Deal 50% increased damage against critical HP enemies.,-,-,[2;7;3],file,-
-metallicbody,MetallicBody,Metallic Body,Metallic Body,ally,3,False,-,"Take 50% decreased SkillType.Physical and SkillType.Stun damage, but 50% increased damage from SkillType.Lightning SkillType.Fire and SkillType.Ice.",-,-,[0.5],file,-
-moredamage,MoreDamage,Ancient's Power,Ancient Pwr,party,0,True,-,Enemies deal 15% increased damage and healing.,-,-,[1.15],file,-
-neuralenhancer,NeuralEnhancer,Neural Enhancer,Enhancer,party,3,False,-,Allies gain 25% more XP.,-,-,[1.25],file,-
-ogre,Ogre,Ogre,Ogre,ally,3,False,-,"Power and Endurance are increased by +40 and +10%, but 10% chance to stumble when acting in battle.",-,-,[1.1;10.0;40.0;2;7],file,-
-onslaught,Onslaught,Onslaught,Onslaught,party,3,False,Transcendent,"All allied SkillType.Attack skills gain +1 level for this mission and Power is increased by +15%, but Focus is decreased by -10%.",-,-,[0.9;1.15],file,-
-overburdened,Overburdened,Overburdened,Overburdened,party,0,True,-,Lose 5% more stamina when traveling through portals in conduit space.,-,-,[1.05],file,-
-particlereaction,ParticleReaction,Particle Reaction,Part. Reaction,party,3,False,-,Immediately gain a bonus of 50% of collected particles.,-,-,[0.5],file,-
-pestilence,Pestilence,Pestilence,Pestilence,party,3,True,Pharmacist,Medicine and Nano-Medkits heal for 50% of their usual amount in battle.,-,-,[0.5],file,-
-pharmacist,Pharmacist,Pharmacist,Pharmacist,party,2,False,Infected,Medicine and Nano-Meds heal for double their usual amount in battle.,-,-,[2.0],file,-
+ionizedmetal,IonizedMetal,Ionized Metal,IonMetal,party,0,True,-,Mechanical enemies take 50% less non-SkillType.Physical damage.,-,-,adjustIncDamagePassive:cmp=3;adjustIncDamagePassive:movsd=0.5,file,-
+jaggededge,JaggedEdge,Jagged Edge,Jagged Edge,party,1,False,-,Critical hits dealt by allies gain an additional 50% increased damage.,-,-,adjustOutDamagePassive:movsd=0.5,file,-
+lessdamage,LessDamage,Ancient's Protection,Ancient Prt,party,0,True,-,Enemies take 15% decreased damage.,-,-,adjustIncDamagePassive:movsd=0.85,file,-
+lethargy,Lethargy,Lethargy,Lethargy,ally,2,True,-,Speed and Agility are decreased by -15.,-,-,addAttributePassive:subsd=15.0,file,-
+librarian,Librarian,Scholar,Scholar,party,3,False,-,"XP gained is increased by 25%, but receive 15% fewer particles from battles.",-,-,adjustSupplyModifier:mulsd=0.85;adjustXPModifier:mulsd=1.25,file,-
+lionheart,LionHeart,Lion Heart,Lion Heart,ally,3,False,-,All attributes increased by 15% in Extreme Danger battles.,-,-,adjustAttributePassive:mulsd=1.15,file,-
+madness,Madness,Madness,Madness,ally,3,False,-,"All attributes increased by +15%, but hero has a 20% chance to lose control and attack a random target, including allies.",-,-,adjustAttributePassive:mulsd=1.15;onTurnStart:movsd=100.0;onTurnStart:movsd=20.0;onTurnStart:noResist=False;onTurnStart:stackable=False;onTurnStart:dispellable=False;onTurnStart:durationTurns=1,file,-
+magical,Magical,Magical,Magical,party,0,False,Skeptical,Allies gain 25% increased SkillType.Spell skill damage.,-,-,adjustIncDamagePassive:movsd=0.25,file,-
+magnetic,Magnetic,Magnetic,Magnetic,party,3,False,-,Gain 15% more particles from entering conduit space portals.,-,-,adjustSupplyModifier:mulsd=1.15;adjustSupplyModifier:addsd=0.5,file,-
+malaise,Malaise,Malaise,Malaise,party,1,True,Efficient,Skills cost 50% extra MP.,-,-,adjustMPCost:mulsd=1.5,file,-
+malpractice,Malpractice,Malpractice,Malpractice,party,1,True,Onslaught,All allied healing reduced by 35% for this mission.,-,-,adjustOutDamagePassive:movsd=0.65,file,-
+mechmerciless,MechMerciless,Merciless Mechs,MeanMechs,party,0,True,-,Mechanical enemies gain Merciless trait: Deal 50% increased damage against critical HP enemies.,-,-,onBattleStart:cmp=3,file,-
+metallicbody,MetallicBody,Metallic Body,Metallic Body,ally,3,False,-,"Take 50% decreased SkillType.Physical and SkillType.Stun damage, but 50% increased damage from SkillType.Lightning SkillType.Fire and SkillType.Ice.",-,-,adjustIncDamagePassive:movsd=0.5,file,-
+moredamage,MoreDamage,Ancient's Power,Ancient Pwr,party,0,True,-,Enemies deal 15% increased damage and healing.,-,-,adjustOutDamagePassive:movsd=1.15,file,-
+neuralenhancer,NeuralEnhancer,Neural Enhancer,Enhancer,party,3,False,-,Allies gain 25% more XP.,-,-,adjustXPModifier:mulsd=1.25,file,-
+ogre,Ogre,Ogre,Ogre,ally,3,False,-,"Power and Endurance are increased by +40 and +10%, but 10% chance to stumble when acting in battle.",-,-,addAttributePassive:addsd=40.0;adjustAttributePassive:mulsd=1.1;handleAIOverridePassive:movsd=100.0;handleAIOverridePassive:movsd=10.0,file,-
+onslaught,Onslaught,Onslaught,Onslaught,party,3,False,Transcendent,"All allied SkillType.Attack skills gain +1 level for this mission and Power is increased by +15%, but Focus is decreased by -10%.",-,-,adjustAttributePassive:mulsd=0.9;adjustAttributePassive:mulsd=1.15,file,-
+overburdened,Overburdened,Overburdened,Overburdened,party,0,True,-,Lose 5% more stamina when traveling through portals in conduit space.,-,-,adjustStaminaModifier:mulsd=1.05,file,-
+particlereaction,ParticleReaction,Particle Reaction,Part. Reaction,party,3,False,-,Immediately gain a bonus of 50% of collected particles.,-,-,onAdd:mulsd=0.5;onAdd:addsd=0.5,file,-
+pestilence,Pestilence,Pestilence,Pestilence,party,3,True,Pharmacist,Medicine and Nano-Medkits heal for 50% of their usual amount in battle.,-,-,adjustIncDamagePassive:movsd=0.5,file,-
+pharmacist,Pharmacist,Pharmacist,Pharmacist,party,2,False,Infected,Medicine and Nano-Meds heal for double their usual amount in battle.,-,-,adjustIncDamagePassive:movsd=2.0,file,-
 phaseshifted,PhaseShifted,Phase Shifted,Phase Shifted,ally,1,False,-,Grants Intangible skill in battle: Decreases damage taken by 95% for one turn. One use per battle.,-,-,-,file,-
-plantmerciless,PlantMerciless,Merciless Plants,MeanPlants,party,0,True,-,Plant enemies gain Merciless trait: Deal 50% increased damage against critical HP enemies.,-,-,[2;7;3],file,-
-plantpredator,PlantPredator,Carnivorous Plants,CarnivorePlants,party,0,True,-,Plant enemies gain Predator trait: Increases Power by up to 100% based on current health.,-,-,[2;7;3],file,-
-plantshield,PlantShield,Shielded Plants,Plant Shield,party,0,True,-,Plant enemies gain Ancient Shield: Take 50% decreased damage when at critical HP.,-,-,[2;7;3],file,-
-precision,Precision,Precision,Precision,party,0,False,-,Gain 50% increased hit chance with SkillType.Melee attacks.,-,-,[0.5],file,-
+plantmerciless,PlantMerciless,Merciless Plants,MeanPlants,party,0,True,-,Plant enemies gain Merciless trait: Deal 50% increased damage against critical HP enemies.,-,-,onBattleStart:cmp=3,file,-
+plantpredator,PlantPredator,Carnivorous Plants,CarnivorePlants,party,0,True,-,Plant enemies gain Predator trait: Increases Power by up to 100% based on current health.,-,-,onBattleStart:cmp=3,file,-
+plantshield,PlantShield,Shielded Plants,Plant Shield,party,0,True,-,Plant enemies gain Ancient Shield: Take 50% decreased damage when at critical HP.,-,-,onBattleStart:cmp=3,file,-
+precision,Precision,Precision,Precision,party,0,False,-,Gain 50% increased hit chance with SkillType.Melee attacks.,-,-,adjustMissChancePassive:subsd=0.5,file,-
 protectioncharm,ProtectionCharm,Protection Charm,Protection,party,3,False,-,Allies start battle with 3 Resist.,-,-,-,file,-
 pyromania,Pyromania,Pyromania,Pyromania,party,3,False,-,"Allied SkillType.Fire skills cost 1 MP, but SkillType.Ice and SkillType.Lightning skills cost double MP.",-,-,-,file,-
-redhaze,RedHaze,Red Haze,Red Haze,all,3,False,-,"Allies gain +33% increased Power and Focus, but enemies gain +10% increased Power and Focus.",-,-,[1.1;1.33],file,-
-regenerative,Regenerative,Regenerative,Regenerative,party,3,False,-,"Allies gain a small amount of health regeneration in battle, every turn.",-,-,[0.01;0.02],file,-
-resolute,Resolute,Resolute,Resolute,ally,3,False,WeakHearted,Permanently gain +2 Toughness for the rest of the mission when receiving a critical hit.,-,-,-,file,-
+redhaze,RedHaze,Red Haze,Red Haze,all,3,False,-,"Allies gain +33% increased Power and Focus, but enemies gain +10% increased Power and Focus.",-,-,adjustAttributePassive:mulsd=1.1;adjustAttributePassive:mulsd=1.33,file,-
+regenerative,Regenerative,Regenerative,Regenerative,party,3,False,-,"Allies gain a small amount of health regeneration in battle, every turn.",-,-,onTurnEnd:mulsd=0.02;onTurnEnd:mulsd=0.01;onTurnEnd:damage=True,file,-
+resolute,Resolute,Resolute,Resolute,ally,3,False,WeakHearted,Permanently gain +2 Toughness for the rest of the mission when receiving a critical hit.,-,-,adjustIncDamagePassive:isBuff=True;adjustIncDamagePassive:addArrows=True,file,-
 resourceful,Resourceful,Resourceful,Resourceful,party,1,False,-,SkillType.Gadget skills gain +1 use.,-,-,-,file,-
-restful,Restful,Restful,Restful,party,1,False,Restless,Gain 25% more stamina when using a camp site.,-,-,[1.25],file,-
-restless,Restless,Restless,Restless,party,1,True,Restful,Gain 15% less stamina when using a camp site.,-,-,[0.85],file,-
-ruthless,Ruthless,Ruthless,Ruthless,party,3,False,-,Deal 20% increased damage to enemies afflicted by a SkillType.Debuff.,-,-,[0.2],file,-
-sadistic,Sadistic,Sadistic,Sadistic,ally,3,False,-,15% chance to gain a Free Turn after an enemy has a SkillType.Debuff applied to them.,-,-,[15.0;2;3;4],file,-
-sapper,Sapper,Sapper,Sapper,party,0,False,Fizzle,Disintegration Bombs deal double damage in battle.,-,-,[2.0],file,-
+restful,Restful,Restful,Restful,party,1,False,Restless,Gain 25% more stamina when using a camp site.,-,-,adjustStaminaModifier:mulsd=1.25,file,-
+restless,Restless,Restless,Restless,party,1,True,Restful,Gain 15% less stamina when using a camp site.,-,-,adjustStaminaModifier:mulsd=0.85,file,-
+ruthless,Ruthless,Ruthless,Ruthless,party,3,False,-,Deal 20% increased damage to enemies afflicted by a SkillType.Debuff.,-,-,adjustIncDamagePassive:movsd=0.2,file,-
+sadistic,Sadistic,Sadistic,Sadistic,ally,3,False,-,15% chance to gain a Free Turn after an enemy has a SkillType.Debuff applied to them.,-,-,new:+0x290=0;onNewEnemyBattleEffectPassive:movsd=100.0;onNewEnemyBattleEffectPassive:movsd=15.0;onNewEnemyBattleEffectPassive:cmp=2;onNewEnemyBattleEffectPassive:cmp=3;onNewEnemyBattleEffectPassive:cmp=4,file,-
+sapper,Sapper,Sapper,Sapper,party,0,False,Fizzle,Disintegration Bombs deal double damage in battle.,-,-,adjustIncDamagePassive:movsd=2.0,file,-
 scanlock,ScanLock,Scan Lock,Scan,party,3,False,-,"Enemy HP, MP and attributes are visible in battle.",-,-,-,file,-
-scrounger,Scrounger,Scrounger,Scrounger,party,2,False,-,33% increased chance to find extra items in battle rewards.,-,-,[1.0;33.0],file,-
-searingheat,SearingHeat,Searing Heat,Searing Heat,all,1,False,-,All SkillType.Fire damage is doubled.,-,-,[2.0],file,-
-secondwind,SecondWind,Second Wind,Second Wind,party,3,False,-,All allies immediately gain 15% stamina. Stamina can increase beyond 100% in this way.,-,-,[0.15],file,-
-sharpammo,SharpAmmo,Sharp Ammo,Sharp Ammo,party,0,False,BluntAmmo,Allies gain 15% increased critical hit chance with SkillType.Ranged skills.,-,-,[0.15],file,-
-skeptical,Skeptical,Skeptical,Skeptical,party,0,True,Magical,Allies suffer 20% decreased SkillType.Spell skill damage.,-,-,[0.8],file,-
-slowstarter,SlowStarter,Slow Starter,Slow Starter,ally,3,False,-,"Power and Focus start battle reduced by 30%, but increase by 10% after every turn.",-,-,[0.1;1.0],file,-
-snakeeater,SnakeEater,Snake Eater,Snake Eater,ally,3,False,-,"Resist all resistable SkillType.Poison based SkillType.Debuff effects, and decrease SkillType.Poison damage taken by 70%.",-,-,[0.3;5],file,-
-sniper,Sniper,Sniper,Sniper,party,0,False,-,Gain 50% increased hit chance with SkillType.Ranged attacks.,-,-,[0.5],file,-
+scrounger,Scrounger,Scrounger,Scrounger,party,2,False,-,33% increased chance to find extra items in battle rewards.,-,-,adjustRewardList:movsd=100.0;adjustRewardList:movsd=33.0,file,-
+searingheat,SearingHeat,Searing Heat,Searing Heat,all,1,False,-,All SkillType.Fire damage is doubled.,-,-,adjustIncDamagePassive:movsd=2.0,file,-
+secondwind,SecondWind,Second Wind,Second Wind,party,3,False,-,All allies immediately gain 15% stamina. Stamina can increase beyond 100% in this way.,-,-,onAdd:movsd=0.15,file,-
+sharpammo,SharpAmmo,Sharp Ammo,Sharp Ammo,party,0,False,BluntAmmo,Allies gain 15% increased critical hit chance with SkillType.Ranged skills.,-,-,adjustCritChancePassive:addsd=0.15,file,-
+skeptical,Skeptical,Skeptical,Skeptical,party,0,True,Magical,Allies suffer 20% decreased SkillType.Spell skill damage.,-,-,adjustIncDamagePassive:movsd=0.8,file,-
+slowstarter,SlowStarter,Slow Starter,Slow Starter,ally,3,False,-,"Power and Focus start battle reduced by 30%, but increase by 10% after every turn.",-,-,new:+0x290=0.7;_updateIcons:divsd=0.1;initialize:+0x290=0.7;onTurnEnd:addsd=0.1;onTurnEnd:playSound=True;onTurnEnd:isBuff=True;onTurnEnd:addArrows=True,file,-
+snakeeater,SnakeEater,Snake Eater,Snake Eater,ally,3,False,-,"Resist all resistable SkillType.Poison based SkillType.Debuff effects, and decrease SkillType.Poison damage taken by 70%.",-,-,adjustIncDamagePassive:movsd=0.3;onNewBattleEffectPassive:cmp=5,file,-
+sniper,Sniper,Sniper,Sniper,party,0,False,-,Gain 50% increased hit chance with SkillType.Ranged attacks.,-,-,adjustMissChancePassive:subsd=0.5,file,-
 soulfire,SoulFire,Soul Fire,Soul Fire,party,2,False,Extinguished,All allied SkillType.Fire skills gain +1 level for this mission.,-,-,-,file,-
-soultap,SoulTap,SoulTap,SoulTap,ally,2,False,-,Gain 2% Stamina when scoring a killing blow in battle.,-,-,[0.02],file,-
-sparkingblade,SparkingBlade,Sparking Blade,Sparking,party,2,False,-,Allies deal 0.3x Focus added SkillType.Lightning damage with direct SkillType.Melee attacks.,-,-,[0.3],file,-
-speedster,Speedster,Speedster,Speedster,ally,3,False,Stalwart,"Speed and Agility are increased by +40, but Power and Focus are decreased by -10%.",-,-,[0.9;40.0],file,-
-spoils,Spoils,Spoils of War,Spoils,party,2,False,-,Gain 25% more particles from battles.,-,-,[1.25],file,-
+soultap,SoulTap,SoulTap,SoulTap,ally,2,False,-,Gain 2% Stamina when scoring a killing blow in battle.,-,-,onEnemyDownedPassive:movsd=0.02;onEnemyDownedPassive:playSound=True;onEnemyDownedPassive:isBuff=True;onEnemyDownedPassive:addArrows=True,file,-
+sparkingblade,SparkingBlade,Sparking Blade,Sparking,party,2,False,-,Allies deal 0.3x Focus added SkillType.Lightning damage with direct SkillType.Melee attacks.,-,-,addedDamagePassive:mulsd=0.3,file,-
+speedster,Speedster,Speedster,Speedster,ally,3,False,Stalwart,"Speed and Agility are increased by +40, but Power and Focus are decreased by -10%.",-,-,addAttributePassive:addsd=40.0;adjustAttributePassive:mulsd=0.9,file,-
+spoils,Spoils,Spoils of War,Spoils,party,2,False,-,Gain 25% more particles from battles.,-,-,adjustSupplyModifier:mulsd=1.25,file,-
 stable,Stable,Stable,Stable,party,3,False,-,Instability increases at half the normal rate.,-,-,-,file,-
-stalwart,Stalwart,Stalwart,Stalwart,ally,3,False,Speedster,"Toughness and Discipline are increased by +40, but Power and Focus are decreased by -10%.",-,-,[0.9;40.0],file,-
+stalwart,Stalwart,Stalwart,Stalwart,ally,3,False,Speedster,"Toughness and Discipline are increased by +40, but Power and Focus are decreased by -10%.",-,-,addAttributePassive:addsd=40.0;adjustAttributePassive:mulsd=0.9,file,-
 steadfast,Steadfast,Steadfast,Steadfast,party,3,False,-,Allies gain 1 Resist at the start of every turn.,-,-,-,file,-
-stoneshield,StoneShield,Stone Shield,Stn Shield,party,3,False,-,"All allies take 20% decreased damage, but also deal 10% decreased damage.",-,-,[0.8;0.9],file,-
-stoneskin,StoneSkin,Stone Skin,Stone Skin,ally,3,False,-,"Toughness, Endurance, and Discipline are increased by +50 and +20%, but healing received is decreased by 75%.",-,-,[0.25;1.2;50.0],file,-
-stonesword,StoneSword,Stone Sword,Stn Swrd,party,3,False,-,"All allies deal 20% increased damage, but also take 10% increased damage.",-,-,[0.1;0.2],file,-
-storageleak,StorageLeak,Storage Leak,Storage Leak,party,1,True,-,Immediately lose 25% of collected particles.,-,-,[-0.25;0.5],file,-
-strong,Strong,Strong,Strong,party,0,False,-,Power is increased by +8.,-,-,[8.0],file,-
-supportive,Supportive,Supportive,Supportive,ally,3,False,-,15% chance to gain a Free Turn after an ally has a SkillType.Debuff applied to them.,-,-,[15.0;2;3;4],file,-
+stoneshield,StoneShield,Stone Shield,Stn Shield,party,3,False,-,"All allies take 20% decreased damage, but also deal 10% decreased damage.",-,-,adjustIncDamagePassive:movsd=0.8;adjustOutDamagePassive:movsd=0.9,file,-
+stoneskin,StoneSkin,Stone Skin,Stone Skin,ally,3,False,-,"Toughness, Endurance, and Discipline are increased by +50 and +20%, but healing received is decreased by 75%.",-,-,addAttributePassive:addsd=50.0;adjustAttributePassive:mulsd=1.2;adjustIncDamagePassive:movsd=0.25,file,-
+stonesword,StoneSword,Stone Sword,Stn Swrd,party,3,False,-,"All allies deal 20% increased damage, but also take 10% increased damage.",-,-,adjustIncDamagePassive:movsd=0.1;adjustOutDamagePassive:movsd=0.2,file,-
+storageleak,StorageLeak,Storage Leak,Storage Leak,party,1,True,-,Immediately lose 25% of collected particles.,-,-,onAdd:mulsd=-0.25;onAdd:addsd=0.5,file,-
+strong,Strong,Strong,Strong,party,0,False,-,Power is increased by +8.,-,-,addAttributePassive:addsd=8.0,file,-
+supportive,Supportive,Supportive,Supportive,ally,3,False,-,15% chance to gain a Free Turn after an ally has a SkillType.Debuff applied to them.,-,-,new:+0x290=0;onNewAllyBattleEffectPassive:movsd=100.0;onNewAllyBattleEffectPassive:movsd=15.0;onNewAllyBattleEffectPassive:cmp=2;onNewAllyBattleEffectPassive:cmp=3;onNewAllyBattleEffectPassive:cmp=4,file,-
 surprise,Surprise,Surprise,Surprise,enemy,1,True,-,One random enemy gains a free turn at the start of every battle.,-,-,-,file,-
 talented,Talented,Talented,Talented,ally,1,False,-,Skills have a 25% chance to cost 0 MP on use.,-,-,-,file,-
-thorns,Thorns,Thorns,Thorns,party,1,False,-,Reflect 5% of SkillType.Melee damage received back to the attacker.,-,-,[0.05;0.5],file,-
-tireless,Tireless,Tireless,Tireless,party,0,False,-,Lose 10% less stamina when traveling through portals in conduit space.,-,-,[0.9],file,-
+thorns,Thorns,Thorns,Thorns,party,1,False,-,Reflect 5% of SkillType.Melee damage received back to the attacker.,-,-,onBeingHitPassive:mulsd=0.05;onBeingHitPassive:addsd=0.5,file,-
+tireless,Tireless,Tireless,Tireless,party,0,False,-,Lose 10% less stamina when traveling through portals in conduit space.,-,-,adjustStaminaModifier:mulsd=0.9,file,-
 toxicstrike,ToxicStrike,Toxic Strike,Toxic Strike,party,1,False,-,Deal 40% increased damage to enemies afflicted by a SkillType.Poison effect.,-,-,-,file,-
-transcendent,Transcendent,Transcendent,Transcendent,party,3,False,Onslaught,"All allied SkillType.Spell skills gain +1 level for this mission and Focus is increased by 15%, but Power is decreased by -10%.",-,-,[0.9;1.15],file,-
-transmogrifier,Transmogrifier,Transmitter,Transmitr,party,3,False,-,Transmits 25% of stored particles to Town every encounter.,-,-,[0.25],file,-
-undeadhardkill,UndeadHardKill,Resilient Dead,Resilient Dead,party,0,True,-,Undead enemies gain Hard To Kill trait: Can only be downed by damage over 10% of max HP.,-,-,[3;2;7],file,-
-undeadrage,UndeadRage,Undead Rage,Undead Rage,party,0,True,-,Undead enemies gain Blood Rage trait: Increased Power and decreased Technique when at critical HP.,-,-,[3;2;7],file,-
-undeadsteal,UndeadSteal,Hungry Dead,Hungry Dead,party,0,True,-,Undead enemies gain Life Steal trait: Restore HP based on damage dealt.,-,-,[3;2;7],file,-
-undying,Undying,Undying,Undying,party,2,False,-,Allies have a 10% chance to survive a killing blow with 1 HP.,-,-,[10.0],file,-
-vampiric,Vampiric,Vampiric,Vampiric,ally,2,False,-,20% of SkillType.Physical skill damage dealt is converted into SkillType.Healing on self.,-,-,[0.2],file,-
-venomous,Venomous,Venomous,Venomous,party,2,False,-,SkillType.Attack skills have a 20% chance to apply stacking SkillType.Poison damage over time for 3 turns.,-,-,[0.1;20.0],file,-
-vigor,Vigor,Vigor,Vigor,party,3,False,-,Allies gain +50% increased Power when their HP is full.,-,-,[1.0;1.5],file,-
-volatile,Volatile,Volatile,Volatile,ally,3,False,-,15% chance to lose control and either Stumble or unleash a powerful SkillType.Energy attack that hits all enemies.,-,-,[0.015;0.15;0.5;0.65;1.5;26.0],file,-
-volatilecultists,VolatileCultists,Volatile Cultists,Voltl Cult,enemy,0,True,-,Cultists cast Burnout when downed: Deal SkillType.Fire damage to all enemies.,-,-,[3;2;7],file,-
-wastefulness,Wastefulness,Wastefulness,Wastefulness,party,2,False,BreakTechnician,Time Break Techs cost 50% more particles.,-,-,[0.5;1.5],file,-
-weakhearted,WeakHearted,Weak Hearted,Weak Hearted,ally,3,True,Resolute,Permanently lose -1 Toughness for the rest of the mission when receiving a critical hit.,-,-,-,file,-
-weakness,Weakness,Weakness,Weakness,party,0,True,-,Power and Toughness are decreased by -5.,-,-,[5.0],file,-
-zealous,Zealous,Zealous,Zealous,ally,3,False,-,"MP regeneration in battle is increased by 500%, but 25% chance to lose control.",-,-,[5.0;25.0],file,-
+transcendent,Transcendent,Transcendent,Transcendent,party,3,False,Onslaught,"All allied SkillType.Spell skills gain +1 level for this mission and Focus is increased by 15%, but Power is decreased by -10%.",-,-,adjustAttributePassive:mulsd=0.9;adjustAttributePassive:mulsd=1.15,file,-
+transmogrifier,Transmogrifier,Transmitter,Transmitr,party,3,False,-,Transmits 25% of stored particles to Town every encounter.,-,-,new:+0x271=1;onEncounterEnd:movsd=0.25,file,-
+undeadhardkill,UndeadHardKill,Resilient Dead,Resilient Dead,party,0,True,-,Undead enemies gain Hard To Kill trait: Can only be downed by damage over 10% of max HP.,-,-,onBattleStart:cmp=3,file,-
+undeadrage,UndeadRage,Undead Rage,Undead Rage,party,0,True,-,Undead enemies gain Blood Rage trait: Increased Power and decreased Technique when at critical HP.,-,-,onBattleStart:cmp=3,file,-
+undeadsteal,UndeadSteal,Hungry Dead,Hungry Dead,party,0,True,-,Undead enemies gain Life Steal trait: Restore HP based on damage dealt.,-,-,onBattleStart:cmp=3,file,-
+undying,Undying,Undying,Undying,party,2,False,-,Allies have a 10% chance to survive a killing blow with 1 HP.,-,-,onBeingHitPassive:movsd=100.0;onBeingHitPassive:movsd=10.0,file,-
+vampiric,Vampiric,Vampiric,Vampiric,ally,2,False,-,20% of SkillType.Physical skill damage dealt is converted into SkillType.Healing on self.,-,-,damageLeechPassive:mulsd=0.2;damageLeechPassive:canCrit=False;damageLeechPassive:canMiss=False,file,-
+venomous,Venomous,Venomous,Venomous,party,2,False,-,SkillType.Attack skills have a 20% chance to apply stacking SkillType.Poison damage over time for 3 turns.,-,-,addedDamagePassive:movsd=100.0;addedDamagePassive:movsd=20.0;addedDamagePassive:stackable=True;addedDamagePassive:maxStacks=3;addedDamagePassive:durationTurns=3;onTurnEndEffect:mulsd=0.1,file,-
+vigor,Vigor,Vigor,Vigor,party,3,False,-,Allies gain +50% increased Power when their HP is full.,-,-,adjustAttributePassive:mulsd=1.5,file,-
+volatile,Volatile,Volatile,Volatile,ally,3,False,-,15% chance to lose control and either Stumble or unleash a powerful SkillType.Energy attack that hits all enemies.,-,-,new:+0x14a=1;new:+0x171=0;animate:movsd=1.5;animate:mulsd=0.5;animate:movsd=0.65;animate:subsd=26.0;animate:movsd=60.0;animate:movsd=0.15;animate:movsd=0.015;animate:movsd=0.5,file,-
+volatilecultists,VolatileCultists,Volatile Cultists,Voltl Cult,enemy,0,True,-,Cultists cast Burnout when downed: Deal SkillType.Fire damage to all enemies.,-,-,onBattleStart:cmp=3,file,-
+wastefulness,Wastefulness,Wastefulness,Wastefulness,party,2,False,BreakTechnician,Time Break Techs cost 50% more particles.,-,-,adjustSupplyCost:mulsd=1.5;adjustSupplyCost:addsd=0.5,file,-
+weakhearted,WeakHearted,Weak Hearted,Weak Hearted,ally,3,True,Resolute,Permanently lose -1 Toughness for the rest of the mission when receiving a critical hit.,-,-,adjustIncDamagePassive:isBuff=False;adjustIncDamagePassive:addArrows=True,file,-
+weakness,Weakness,Weakness,Weakness,party,0,True,-,Power and Toughness are decreased by -5.,-,-,addAttributePassive:subsd=5.0,file,-
+zealous,Zealous,Zealous,Zealous,ally,3,False,-,"MP regeneration in battle is increased by 500%, but 25% chance to lose control.",-,-,adjustMPRegenPassive:mulsd=5.0;canControlPassive:movsd=100.0;canControlPassive:movsd=25.0,file,-
