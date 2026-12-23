@@ -1,0 +1,2 @@
+Charybdis (charybdismono.woff2, charybdis.woff2): (C)2001 Tepid Monkey Fonts - www.fontframe.com/tepidmonkey
+Freeware font, as embedded in Time Break Chronicles (assets/fonts/charybdis*.ttf); subset to the characters used.

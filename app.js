@@ -128,7 +128,7 @@ function renderReadout() {
     slotsHtml += r
       ? `<button class="relic-slot filled" data-action="remove-relic" data-slot="${selected}" data-ri="${ri}" title="${esc(r.name)} — remove">
            <img src="${esc(r.sprite)}" alt="${esc(r.name)}" onerror="this.style.visibility='hidden'"></button>`
-      : `<button class="relic-slot empty" data-action="open-relic" data-slot="${selected}" data-ri="${ri}" title="Equip relic/gem"><span>+</span></button>`;
+      : `<button class="relic-slot empty" data-action="open-relic" data-slot="${selected}" data-ri="${ri}" title="Equip relic/gem"><span>No Relic</span></button>`;
   }
 
   const d = eff.derived;
@@ -288,8 +288,9 @@ function skillCard(id) {
   const sk = skillById.get(id) || traitById.get(id); if (!sk) return '';
   const levels = (sk.levels || []).filter(t => t && t !== '-').map((t, i) =>
     `<div class="sk-lvl"><span class="sk-lvl-n">Lv ${i + 1}</span><span class="sk-lvl-t">${esc(String(t).replace(/SkillType\./g, ''))}</span></div>`).join('');
+  const type = (sk.tags || []).map(t => filterByTag.get(t)).find(f => f && f.dimension === 'skill_type' && f.icon);
   return `<div class="hs-card">
-    <div class="hs-card-head"><span class="hs-name">${esc(sk.name)}</span>${traitById.has(id) && !skillById.has(id) ? '<span class="hs-kind">Trait</span>' : ''}</div>
+    <div class="hs-card-head">${type ? `<span class="bsi" title="${esc(type.label)}"><img src="${esc(type.icon)}" alt=""></span>` : ''}<span class="hs-name">${esc(sk.name)}</span>${traitById.has(id) && !skillById.has(id) ? '<span class="hs-kind">Trait</span>' : ''}</div>
     ${sk.tags && sk.tags.length ? `<div class="chips">${tagChips(sk.tags)}</div>` : ''}
     ${levels ? `<div class="sk-levels">${levels}</div>` : '<p class="muted">No description.</p>'}</div>`;
 }

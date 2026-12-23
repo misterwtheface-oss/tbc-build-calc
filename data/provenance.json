@@ -1,0 +1,9 @@
+{
+ "assets/fonts/charybdis.woff2": "reports/ui_survey/fonts/Charybdis_0x5667be4.ttf",
+ "assets/fonts/charybdismono.woff2": "reports/ui_survey/fonts/Charybdis_0x5dd23e4.ttf",
+ "assets/ui/bsi_box.webp": "Source/images/battle_icons.png#980,455,1024,497",
+ "assets/ui/chrome.webp": "reports/ui_survey/png/chrome_default_composite.png",
+ "assets/ui/gem_box.webp": "Source/images/gems.png#2,2,66,66",
+ "assets/ui/gem_box_empty.webp": "Source/images/gems.png#2,68,66,132",
+ "assets/ui/menu_arrow.webp": "Source/images/battle_icons.png#38,601,64,617"
+}
