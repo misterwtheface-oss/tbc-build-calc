@@ -146,6 +146,9 @@ h1,h2{margin:0;font-weight:700;letter-spacing:.02em}
 .hs-card-head{display:flex;align-items:center;gap:8px;margin-bottom:2px}
 .hs-name{font-size:13px;font-weight:800}
 .hs-card .chips{margin:4px 0 2px}
+.hs-kind{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.hs-icon{width:24px;height:24px;image-rendering:pixelated}
+.hs-card .reff{margin:4px 0 0}
 /* ---- items browser (24px icons at exact 2x) ---- */
 .item-card{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start}
 .item-card .reff{margin:2px 0 0}

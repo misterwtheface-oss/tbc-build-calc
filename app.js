@@ -18,6 +18,7 @@ const STAT_LABEL = { pow: 'Power', foc: 'Focus', spd: 'Speed', tgh: 'Toughness',
 const classById = new Map(TBC.classes.map(c => [c.id, c]));
 const relicById = new Map((TBC.relics || []).map(r => [r.id, r]));
 const skillById = new Map((TBC.skills || []).map(s => [s.id, s]));
+const traitById = new Map((TBC.traits || []).map(t => [t.id, t]));
 const modsBySkill = new Map();
 for (const m of (TBC.skillModifiers || [])) (modsBySkill.get(m.skillId) || modsBySkill.set(m.skillId, []).get(m.skillId)).push(m);
 // Class selector order = the emit order of TBC.classes, which build-data.mjs sorts from the
@@ -36,7 +37,13 @@ const tagChip = tag => {
   return `<span class="chip" data-dim="${f.dimension}" title="${esc(f.label)}">` +
     `<img src="${esc(f.icon)}" alt="" loading="lazy" onerror="this.remove()"><span>${esc(f.label)}</span></span>`;
 };
-const tagChips = tags => sortTags(tags).map(tagChip).join('');
+// one chip per word: the code tags a Physical skill with both skill_type:Physical and damage_type:Physical (and
+// Buff / Debuff with status:Buffs too); the data keeps both for the filters, the card shows the first (DIM_ORDER)
+const chipWord = tag => (filterByTag.get(tag)?.label || tag).toLowerCase().replace(/s$/, '');
+const tagChips = tags => {
+  const seen = new Set();
+  return sortTags(tags).filter(t => !seen.has(chipWord(t)) && seen.add(chipWord(t))).map(tagChip).join('');
+};
 
 // ---- state ----
 let _restoreSel = null;
@@ -274,24 +281,36 @@ function closeOverlay(commit) {
 }
 
 // ═══════════════════ HERO SKILLS OVERLAY (#detail-overlay-root) ═══════════════════
-// Full learnset with each skill's per-level descriptive text (accessed via the ⓘ on the readout).
+// Full learnset with each skill's per-level descriptive text (accessed via the ⓘ on the readout), split the way the
+// game's character descriptor builds it: fight + defend skill, what the hero starts with (skills + traits), the pool
+// it can learn from, and its starting relics (_tbc_extract/tbc_extract_learnsets.py).
 function skillCard(id) {
-  const sk = skillById.get(id); if (!sk) return '';
-  const levels = (sk.levels || []).map((t, i) =>
+  const sk = skillById.get(id) || traitById.get(id); if (!sk) return '';
+  const levels = (sk.levels || []).filter(t => t && t !== '-').map((t, i) =>
     `<div class="sk-lvl"><span class="sk-lvl-n">Lv ${i + 1}</span><span class="sk-lvl-t">${esc(String(t).replace(/SkillType\./g, ''))}</span></div>`).join('');
   return `<div class="hs-card">
-    <div class="hs-card-head"><span class="hs-name">${esc(sk.name)}</span></div>
+    <div class="hs-card-head"><span class="hs-name">${esc(sk.name)}</span>${traitById.has(id) && !skillById.has(id) ? '<span class="hs-kind">Trait</span>' : ''}</div>
     ${sk.tags && sk.tags.length ? `<div class="chips">${tagChips(sk.tags)}</div>` : ''}
     ${levels ? `<div class="sk-levels">${levels}</div>` : '<p class="muted">No description.</p>'}</div>`;
 }
+function relicCard(id) {
+  const r = relicById.get(id); if (!r) return '';
+  return `<div class="hs-card">
+    <div class="hs-card-head"><img class="hs-icon" src="${esc(r.sprite)}" alt="" onerror="this.style.display='none'"><span class="hs-name">${esc(r.name || r.id)}</span></div>
+    ${r.tags && r.tags.length ? `<div class="chips">${tagChips(r.tags)}</div>` : ''}
+    <p class="reff">${esc(String(r.effect || '').replace(/SkillType\./g, ''))}</p></div>`;
+}
 function openHeroSkills(classId) {
   const c = classById.get(classId); if (!c) return;
-  const fset = new Set(c.fightSkills || []), dset = new Set(c.defendSkills || []);
-  const root = (c.skills || []).filter(id => !fset.has(id) && !dset.has(id));
-  const section = (label, ids) => (ids && ids.length)
-    ? `<div class="rt-section">${label}</div><div class="hs-group">${ids.map(skillCard).join('')}</div>` : '';
-  const body = (c.skills && c.skills.length)
-    ? section('Fight', c.fightSkills) + section('Defend', c.defendSkills) + section('Skills', root)
+  const fight = c.fightSkills || [], defend = c.defendSkills || [];
+  const start = c.startingIds || [], pool = c.poolIds || [];
+  const placed = new Set([...fight, ...defend, ...start, ...pool]);
+  const other = (c.skills || []).filter(id => !placed.has(id));
+  const section = (label, ids, card = skillCard) => (ids && ids.length)
+    ? `<div class="rt-section">${label}</div><div class="hs-group">${ids.map(card).join('')}</div>` : '';
+  const body = placed.size || other.length
+    ? section('Fight', fight) + section('Defend', defend) + section('Starts with', start)
+      + section('Can learn', pool) + section('Skills', other) + section('Starting relics', c.startingRelics, relicCard)
     : '<p class="muted">No skills.</p>';
   const rt = $('#detail-overlay-root');
   rt.innerHTML = `<div class="overlay-panel" role="dialog" aria-modal="true">
