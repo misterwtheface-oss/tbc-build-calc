@@ -1,0 +1,4 @@
+#!/bin/sh
+# cache-bust stamp (rule A-cache-bust): re-stamp asset URLs and stage what it changed
+node tools/stamp-cache.mjs >/dev/null || exit 1
+git add -- index.html app.js
